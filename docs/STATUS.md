@@ -1,0 +1,61 @@
+# Spanish translation — project status
+
+## Current status
+
+**Phase:** Spanish v1.0 release (`patch/hxh-mngi-esp-v1.0.xdelta`) complete and deterministically verified  
+**GitHub Repository:** [Tralalerotralala-png/hxh-mngi-spanish](https://github.com/Tralalerotralala-png/hxh-mngi-spanish) ([v1.0 Release](https://github.com/Tralalerotralala-png/hxh-mngi-spanish/releases/tag/v1.0))  
+**Text extraction & reinsertion:** clean logical MODE2/2352 extraction across all text regions; **`5,579 / 5,579`** strings translated, reinserted, and binary-verified (`0` overflows, `0` re-decode mismatches, `0` unknown words)  
+**Proportional font & VWF table:** **`16` Spanish glyphs** (`Á É Í Ó Ú Ü Ñ á é í ó ú ü ñ ¿ ¡`) injected cleanly into `FILE.ARC` Slot 2 (`0x001A..0x00B7`) with updated 256-slot widths at `SLPM_866.51 + 0x033918` (`0/100,352` high-2bpp kanji bytes altered)  
+**Validation & tests:** `qa_translation.py` (`Errors: 0, Warnings: 1` benign `<PLAYER> Jenny`), `tests/test_pipeline.py` (`9/9` unittest PASS), `build_spanish_patch.py --verify` PASS  
+**Playable emulator QA:** Ready for user testing in DuckStation (no live PS1 emulator runtime runs in this headless VM)
+
+## Release deliverable (`patch/`)
+
+- **`patch/hxh-mngi-esp-v1.0.xdelta`**: `210,031` bytes (SHA-256 `c539030d1c5305577ed15986d8f630a15df0307d4b2948853f112254fbca863b`) against Redump NTSC-J `SLPM-86651`.
+- **Reconstructed `hxh-mngi-esp-v1.0.bin`**: `129,124,800` bytes (CRC32 `C8943723`, MD5 `440ff3ed8c033171bf97e8937f56b6c5`, SHA-1 `e6bd83126ba1ab67af66b7cbd243985c4619e536`, SHA-256 `90917efae942b71e0cffe4c7777f659014cd6a9391c070cf7f051f93bca71954`).
+- No copyrighted disc image or extracted binary (`SLPM_866.51`, `FILE.ARC`, `3MIN.DAT`) is distributed in the repository, archive bundle, or Drive.
+
+## Target language & scope
+
+- Neutral Latin American Spanish (`tú`/`usted`/`ustedes`; never `vosotros` or *voseo*), covering all executable UI/menus/districts/items/skills/dialogue pools (`Batch 01`–`03`), `Slot 8` creation/score UI & `Slot 9` battle/dungeon messages (`Batch 04`), `Slot 10` hubs/dungeons/quests/shops/dialogue (`Batch 05`–`12`), and `85` changed Event Scripts in `Slots 882..978` (`Batch 13`–`17`).
+- Staff credits remain Japanese (same scope as upstream `hxh-mngi` v1.1).
+
+## Source requirements (`SLPM-86651`)
+
+| Property | Required value (`original.bin`) |
+| --- | --- |
+| Serial | `SLPM-86651` |
+| Size | `129,124,800` bytes (`54,900` `MODE2/2352` sectors) |
+| CRC32 | `AA4F8A5E` |
+| MD5 | `e45f41d921a446d9eeed52c16bbe94e4` |
+| SHA-1 | `af7f343cb4b2f3f5055cef78a5238d490c63c7da` |
+| SHA-256 | `5cfd55a181fa9a453039487a244c8937f6c348b230c14d9b74eec5373195a87b` |
+
+## Completed engineering & localization milestones
+
+1. **MODE2/2352 sector-stride & Form 1 EDC/ECC pipeline (`extract_iso.py`, `rebuild_iso.py`, `unecm.py`)**: Clean 2,048-byte sector extraction/rebuilding with Form 1 sync/subheader validation and regenerated EDC/ECC verified across all `390` modified sectors (`390/54,900`).
+2. **103-glyph dual-mode codec & dual-plane bitmap font (`record_codec.py`, `patch_spanish_font.py`)**:
+   - Extended the verified 87 base glyphs (`0x0000..0x00AF`, including `0x0038='*'`, `0x0039='♥'`, `0x003A='♠'`, `0x003B='♣'`, `0x0056='~'`, `0x0059='◆'`, `0x0001='「'`, `0x0002='」'`, `0x0005='—'`, `0x0009='·'`) with `16` collision-free Spanish glyphs (`0x001A..0x00B7`) compatible with both single-16bit words and packed 2-char-per-word encoding (`< 0xFFDC`).
+   - Preserved `0/100,352` high-2bpp kanji nibble bytes in `FILE.ARC` Slot 2 while updating the 256-slot VWF table at `SLPM_866.51 + 0x033918` (`analysis/GLYPH_MAP.tsv`, `analysis/FONT_WIDTH_TABLE.tsv`).
+3. **Full extraction, hybrid Slack-absorbing reinsertion, & automated validation (`extract_all_text.py`, `reinsert_all_text.py`, `validate_batch.py`, `qa_translation.py`)**:
+   - Extracted `5,579` clean logical strings across `SLPM_866.51`, `Slots 8/9/10`, and `85` event scripts (`Slots 882..978`), keeping control opcodes (`0xFFE8:2`, `0xFFE9:1`, `0xFFFA`, etc.) and pointer tables intact, and cleaning `0x0124` leftover kanji in `Slot 10` `"I see"` lines.
+   - Reinserted `5,579 / 5,579` entries (`0` overflows) using hybrid packed/single slack absorption and placing `0x0000` padding before trailing `0xFFFE` so dialogue boxes never wrap extra blank lines.
+4. **Glossary & full translation catalog (`docs/GLOSSARY.md`, `analysis/SPANISH_TRANSLATION_CATALOG.tsv`)**:
+   - Complete 667-line `GLOSSARY.md` synchronized with Batches 01–05 (districts, 67 dungeons, 66 quest titles, 65 Nen skills, 365 items/weapons/armor/orbs/keys, stats, character registers, and avoid rules).
+   - Full `5,579`-row `analysis/SPANISH_TRANSLATION_CATALOG.tsv` (`en`/`es` pairs with exact targets, logical offsets, caps, and speaker tags).
+5. **End-to-end build, xdelta3 round-trip, visual PNG inspection, & test suite (`build_spanish_patch.py`, `tests/test_pipeline.py`)**:
+   - `xdelta3 -d` reconstruction from `original.bin` + `patch/hxh-mngi-esp-v1.0.xdelta` matches the built ISO SHA-256 bit-for-bit.
+   - `SYSTEM.CNF` and `3MIN.DAT` match `original.bin` bit-for-bit; `FILE.ARC` directory (`866` members) intact; all `5,579` binary records re-decoded directly from `roundtrip.bin` with `0` mismatches and `0` unknown words.
+   - Rendered PNG font comparison and 6 screen panels from `roundtrip.bin` visually inspected for crisp diacritics, kerning, and wrapping; `9/9` `unittest` checks pass in `tests/test_pipeline.py`.
+
+## Progress checklist
+
+- [x] Validate supplied Redump `SLPM-86651` source dump and reproduce English v1.1 baseline.
+- [x] Fix MODE2/2352 sector-stride extraction, rebuild, and Form 1 EDC/ECC recalculation.
+- [x] Solve complete single-16bit and packed-8bit encodings (`record_codec.py`, `GLYPH_MAP.tsv`).
+- [x] Locate Slot 2 dual-plane font, inject `Á É Í Ó Ú Ü Ñ á é í ó ú ü ñ ¿ ¡`, and update `0x033918` VWF widths (`0` kanji bytes altered).
+- [x] Overhaul complete glossary (`docs/GLOSSARY.md`) and translate all `5,579 / 5,579` strings (`batch_01..17`).
+- [x] Build playable Spanish ISO, generate `patch/hxh-mngi-esp-v1.0.xdelta`, verify xdelta3 round-trip / Form 1 ECC / binary re-decode / rendered PNG previews / `9/9` unit tests.
+- [ ] Playtest the patched `.bin` + `.cue` live in DuckStation (user hardware/emulator verification).
+
+Last updated: 2026-12-07

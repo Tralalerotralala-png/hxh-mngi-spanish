@@ -1,0 +1,28 @@
+# Copyrighted disc images, extracted game payloads, and personal saves
+*.bin
+*.cue
+*.iso
+*.img
+*.arc
+*.dat
+*.rar
+*.7z
+*.ecm
+*.chd
+SLPM_866.51
+*.mcr
+*.mcd
+*.srm
+
+# Python & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+work/
+build/
+dist/
+*.log
+.DS_Store
+Thumbs.db

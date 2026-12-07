@@ -1,0 +1,3 @@
+offset_hex	old_codes_hex	new_codes_hex	offset_space	notes
+0x001411DA	004D 004A 003E 0046	004D 004A 003E 003C	legacy-raw-interleaved-reextract-required	Same-length fixture (rock->roca, 4->4 words). Legacy raw offset; regenerate after clean local re-extraction.
+0x001412B2	002E 004B 0040 0040 003F	002B 004D 0044 004E 003C	legacy-raw-interleaved-reextract-required	Same-length fixture (Speed->Prisa, 5->5 words). Legacy raw offset; regenerate after clean local re-extraction.

@@ -1,0 +1,4 @@
+term	codes_hex	record_id	offset_hex	sequence_index	decoded_partial	translation_status	review_notes	evidence_class
+TAR	0041 004A 004D	979	0x0013CBF2	1	<0000>?AR	needs-glyph-resolution		record-bounded-advisory
+TAR	0041 004A 004D	1121	0x0013E30A	1	<0000>?AR<FFFE>I	needs-glyph-resolution		record-bounded-advisory
+MOS	0034 0020 002E	2692	0x0014DB74	3	<FFFE><0000><0000>??S<0000>	needs-glyph-resolution		record-bounded-advisory

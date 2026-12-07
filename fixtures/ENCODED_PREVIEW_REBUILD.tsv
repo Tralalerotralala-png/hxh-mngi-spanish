@@ -1,0 +1,3 @@
+offset_hex	old_codes_hex	new_codes_hex	offset_space	notes
+0x0014114A	002B 004A 004F 004F 0040 004D	001C 0047 0041 003C 004D 0040 004D 004A	legacy-raw-interleaved-reextract-required	Variable-length fixture (Potter->Alfarero, 6->8 words). Legacy raw offset; regenerate after clean local re-extraction.
+0x00144B26	0029 004A 0049 0040	0029 003C 003F 0044 0040	legacy-raw-interleaved-reextract-required	Variable-length fixture (None->Nadie, 4->5 words). Legacy raw offset; regenerate after clean local re-extraction.

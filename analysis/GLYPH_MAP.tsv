@@ -1,0 +1,104 @@
+source_code	candidate_character	status	evidence
+0000	 	working	space; width 6 px (16 px when leading at menu line start); verified across SLPM_866.51 and FILE.ARC
+0001	「	symbol	Japanese opening quote mark 「; width 16 px
+0002	」	symbol	Japanese closing quote mark 」; width 16 px
+0003	?	working	question mark; width 12 px; verified in FILE.ARC Slot 2 and 'Equip?'
+0004	!	working	exclamation mark; width 5 px; verified in FILE.ARC Slot 2 and dialogue
+0005	—	symbol	em-dash / prolonged mark —; width 16 px; verified visually in Slot 2
+0006	.	working	period; width 4 px
+0007	,	working	comma; width 4 px
+0008	/	working	slash; width 14 px
+0009	·	symbol	middle dot ·; width 16 px
+000A	:	working	colon; width 5 px
+000B	0	working	digit '0'; width 13 px
+000C	1	working	digit '1'; width 7 px
+000D	2	working	digit '2'; width 12 px
+000E	3	working	digit '3'; width 12 px
+000F	4	working	digit '4'; width 12 px
+0010	5	working	digit '5'; width 12 px
+0011	6	working	digit '6'; width 12 px
+0012	7	working	digit '7'; width 13 px
+0013	8	working	digit '8'; width 12 px
+0014	9	working	digit '9'; width 12 px
+0015	+	working	plus sign; width 14 px
+0016	-	working	hyphen; width 13 px
+0017	(	working	left parenthesis; width 8 px
+0018	)	working	right parenthesis; width 8 px
+0019	%	working	percent sign; width 15 px
+001A	á	spanish-patched	Spanish glyph 'á'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 10 px; valid in single-16bit and packed-8bit
+001B	é	spanish-patched	Spanish glyph 'é'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 10 px; valid in single-16bit and packed-8bit
+001C	A	working	uppercase 'A'; width 14 px; sequential block 0x001C..0x0035
+001D	B	working	uppercase 'B'; width 12 px; sequential block 0x001C..0x0035
+001E	C	working	uppercase 'C'; width 13 px; sequential block 0x001C..0x0035
+001F	D	working	uppercase 'D'; width 13 px; sequential block 0x001C..0x0035
+0020	E	working	uppercase 'E'; width 11 px; sequential block 0x001C..0x0035
+0021	F	working	uppercase 'F'; width 11 px; sequential block 0x001C..0x0035
+0022	G	working	uppercase 'G'; width 13 px; sequential block 0x001C..0x0035
+0023	H	working	uppercase 'H'; width 12 px; sequential block 0x001C..0x0035
+0024	I	working	uppercase 'I'; width 5 px; sequential block 0x001C..0x0035
+0025	J	working	uppercase 'J'; width 11 px; sequential block 0x001C..0x0035
+0026	K	working	uppercase 'K'; width 12 px; sequential block 0x001C..0x0035
+0027	L	working	uppercase 'L'; width 11 px; sequential block 0x001C..0x0035
+0028	M	working	uppercase 'M'; width 13 px; sequential block 0x001C..0x0035
+0029	N	working	uppercase 'N'; width 12 px; sequential block 0x001C..0x0035
+002A	O	working	uppercase 'O'; width 14 px; sequential block 0x001C..0x0035
+002B	P	working	uppercase 'P'; width 11 px; sequential block 0x001C..0x0035
+002C	Q	working	uppercase 'Q'; width 14 px; sequential block 0x001C..0x0035
+002D	R	working	uppercase 'R'; width 11 px; sequential block 0x001C..0x0035
+002E	S	working	uppercase 'S'; width 12 px; sequential block 0x001C..0x0035
+002F	T	working	uppercase 'T'; width 12 px; sequential block 0x001C..0x0035
+0030	U	working	uppercase 'U'; width 12 px; sequential block 0x001C..0x0035
+0031	V	working	uppercase 'V'; width 14 px; sequential block 0x001C..0x0035
+0032	W	working	uppercase 'W'; width 15 px; sequential block 0x001C..0x0035
+0033	X	working	uppercase 'X'; width 12 px; sequential block 0x001C..0x0035
+0034	Y	working	uppercase 'Y'; width 12 px; sequential block 0x001C..0x0035
+0035	Z	working	uppercase 'Z'; width 11 px; sequential block 0x001C..0x0035
+0036	í	spanish-patched	Spanish glyph 'í'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 6 px; valid in single-16bit and packed-8bit
+0037	ó	spanish-patched	Spanish glyph 'ó'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 11 px; valid in single-16bit and packed-8bit
+0038	*	working	asterisk *; width 11 px; visually verified in Slot 2 (was mislabeled '#' in pre-ROM audit)
+0039	♥	symbol	heart suit ♥; width 16 px; visually verified in Slot 2 & Hisoka dialogue
+003A	♠	symbol	spade suit ♠; width 16 px; visually verified in Slot 2
+003B	♣	symbol	club suit ♣; width 16 px; visually verified in Slot 2
+003C	a	working	lowercase 'a'; width 10 px; sequential block 0x003C..0x0055
+003D	b	working	lowercase 'b'; width 11 px; sequential block 0x003C..0x0055
+003E	c	working	lowercase 'c'; width 10 px; sequential block 0x003C..0x0055
+003F	d	working	lowercase 'd'; width 10 px; sequential block 0x003C..0x0055
+0040	e	working	lowercase 'e'; width 10 px; sequential block 0x003C..0x0055
+0041	f	working	lowercase 'f'; width 8 px; sequential block 0x003C..0x0055
+0042	g	working	lowercase 'g'; width 11 px; sequential block 0x003C..0x0055
+0043	h	working	lowercase 'h'; width 10 px; sequential block 0x003C..0x0055
+0044	i	working	lowercase 'i'; width 5 px; sequential block 0x003C..0x0055
+0045	j	working	lowercase 'j'; width 6 px; sequential block 0x003C..0x0055
+0046	k	working	lowercase 'k'; width 10 px; sequential block 0x003C..0x0055
+0047	l	working	lowercase 'l'; width 4 px; sequential block 0x003C..0x0055
+0048	m	working	lowercase 'm'; width 13 px; sequential block 0x003C..0x0055
+0049	n	working	lowercase 'n'; width 10 px; sequential block 0x003C..0x0055
+004A	o	working	lowercase 'o'; width 11 px; sequential block 0x003C..0x0055
+004B	p	working	lowercase 'p'; width 11 px; sequential block 0x003C..0x0055
+004C	q	working	lowercase 'q'; width 11 px; sequential block 0x003C..0x0055
+004D	r	working	lowercase 'r'; width 7 px; sequential block 0x003C..0x0055
+004E	s	working	lowercase 's'; width 10 px; sequential block 0x003C..0x0055
+004F	t	working	lowercase 't'; width 8 px; sequential block 0x003C..0x0055
+0050	u	working	lowercase 'u'; width 10 px; sequential block 0x003C..0x0055
+0051	v	working	lowercase 'v'; width 10 px; sequential block 0x003C..0x0055
+0052	w	working	lowercase 'w'; width 15 px; sequential block 0x003C..0x0055
+0053	x	working	lowercase 'x'; width 10 px; sequential block 0x003C..0x0055
+0054	y	working	lowercase 'y'; width 11 px; sequential block 0x003C..0x0055
+0055	z	working	lowercase 'z'; width 9 px; sequential block 0x003C..0x0055
+0056	~	symbol	tilde/wave suffix ~; width 16 px; visually verified in Slot 2 ('Pleeease~')
+0057	ú	spanish-patched	Spanish glyph 'ú'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 10 px; valid in single-16bit and packed-8bit
+0058	ü	spanish-patched	Spanish glyph 'ü'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 10 px; valid in single-16bit and packed-8bit
+0059	◆	symbol	diamond suit ◆; width 16 px; visually verified in Slot 2
+00A9	ñ	spanish-patched	Spanish glyph 'ñ'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 10 px; valid in single-16bit and packed-8bit
+00AA	¡	spanish-patched	Spanish glyph '¡'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 5 px; valid in single-16bit and packed-8bit
+00AD	◯	symbol	PlayStation Circle confirm button icon ◯; width 16 px; hardcoded in MIPS 0x80043304 (do not overwrite)
+00AE	'	working	apostrophe '; width 4 px
+00AF	""	working	quotation mark "; width 7 px
+00B0	Á	spanish-patched	Spanish glyph 'Á'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 14 px; valid in single-16bit and packed-8bit
+00B1	É	spanish-patched	Spanish glyph 'É'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 11 px; valid in single-16bit and packed-8bit
+00B2	Í	spanish-patched	Spanish glyph 'Í'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 6 px; valid in single-16bit and packed-8bit
+00B3	Ó	spanish-patched	Spanish glyph 'Ó'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 14 px; valid in single-16bit and packed-8bit
+00B4	Ú	spanish-patched	Spanish glyph 'Ú'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 12 px; valid in single-16bit and packed-8bit
+00B5	Ü	spanish-patched	Spanish glyph 'Ü'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 12 px; valid in single-16bit and packed-8bit
+00B6	Ñ	spanish-patched	Spanish glyph 'Ñ'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 12 px; valid in single-16bit and packed-8bit
+00B7	¿	spanish-patched	Spanish glyph '¿'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 12 px; valid in single-16bit and packed-8bit

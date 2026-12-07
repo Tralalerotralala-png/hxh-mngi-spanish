@@ -1,0 +1,34 @@
+# Hunter × Hunter — Spanish translation
+
+## Project summary
+
+Complete, patch-only neutral Latin American **Spanish translation (`v1.0`)** for *Hunter × Hunter: Maboroshi no Greed Island* (PlayStation NTSC-J, serial `SLPM-86651`), built over the `hxh-mngi` v1.1 English baseline and distributed as a standalone `xdelta3` patch against the clean Redump Japanese retail disc image.
+
+## What has been accomplished
+
+- **Dual-plane PS1 VWF font localization (`patch_spanish_font.py`):** Mapped and verified `FILE.ARC` Slot 2 (`100,352` bytes), where low-2bpp nibbles store proportional glyphs (`0x0000..0x00FF`) and high-2bpp nibbles store Japanese kanji (`0x0100..`). Injected **16 Spanish glyphs** (`Á É Í Ó Ú Ü Ñ á é í ó ú ü ñ ¿ ¡`) into collision-free slots `0x001A..0x00B7` and calibrated the 256-slot VWF advance table at `SLPM_866.51 + 0x033918` while leaving **0 / 100,352** high-2bpp kanji bytes altered (`103` total mapped glyphs).
+- **100% full-game translation (`5,579 / 5,579` records):** Localized every readable string across `SLPM_866.51` (UI menus, 8 districts, 365 items/equipment + un-abbreviated descriptions, 65 Nen skills + descriptions, party/Squala scenes), `FILE.ARC Slot 8` (character creation/ending score UI), `Slot 9` (battle/dungeon system prompts), `Slot 10` (67 dungeons, 66 quests, hub tabs, MemCard/shop/bank/dojo/tavern/password/Cyber Page UI, core story & Informant dialogue), and `85` changed Event Scripts (`Slots 882..978`), fixing leftover kanji artifacts (`0x0124`) and English baseline typos in Spanish.
+- **Overhauled terminology authority (`docs/GLOSSARY.md` & `docs/STYLE.md`):** Rebuilt a synchronized `667`-line neutral Latin American Spanish glossary (`tú`/`usted`/`ustedes`, zero `vosotros`/*voseo*, stats `PS/PA/PN/FUE/CON/AGI/DES/ATQ/DEF/PUN/EVA/RDM`, character register matrix, 67 dungeons, 66 quest titles, 65 Nen skills, 365 items, and avoid rules).
+- **Hybrid slack-absorbing reinsertion & automated QA (`reinsert_all_text.py`, `validate_batch.py`, `qa_translation.py`):** Solved in-place mixed packed-8bit (`((c1+6)<<8)|c2 < 0xFFDC`) / single-16bit fitting with `0` overflows (`5,579 / 5,579` patched), pre-newline `0x0000` padding ordering, pixel-width verification against patched `0x033918` widths, balanced `¿?`/`¡!`, and neutral LATAM dialect checks (`Errors: 0, Warnings: 1` benign `<PLAYER> Jenny`).
+- **Playable ISO rebuild, `.xdelta` patch, & deterministic verification (`build_spanish_patch.py`, `tests/test_pipeline.py`):**
+  - Produced `patch/hxh-mngi-esp-v1.0.xdelta` (`210,031` bytes, SHA-256 `c539030d1c5305577ed15986d8f630a15df0307d4b2948853f112254fbca863b`) against Redump `original.bin`.
+  - Verified bit-identical `xdelta3 -d` round-trip reconstruction (`hxh-mngi-esp-v1.0.bin`, SHA-256 `90917efae942b71e0cffe4c7777f659014cd6a9391c070cf7f051f93bca71954`), `MODE2/2352` Form 1 EDC/ECC validity across all `390 / 54,900` modified sectors, untouched `SYSTEM.CNF`/`3MIN.DAT`, intact `FILE.ARC` (`866` members), `0` high-plane kanji diffs, direct binary re-decoding of all `5,579` records (`0` mismatches, `0` unknown words), visual inspection of rendered PNG font/screen previews, and `9 / 9` `unittest` checks passing.
+
+## Verification boundary
+
+All binary, sector EDC/ECC, `xdelta3` round-trip, codec, font rendering, and `unittest` checks are automated and 100% passing. Live interactive gameplay testing inside DuckStation on the patched `.bin`/`.cue` remains for end-user verification.
+
+## Deliverable set
+
+- Standalone patch (`patch/hxh-mngi-esp-v1.0.xdelta` + `patch/README_PATCH.md`), translation batches (`translation_data/batches/batch_01..17.json`), exported catalog (`analysis/SPANISH_TRANSLATION_CATALOG.tsv`), toolchain (`tools/`), tests (`tests/`), and documentation (`docs/`). Copyrighted disc images and game binaries remain strictly excluded.
+
+## Sources
+
+- [GitHub repository (`hxh-mngi-spanish`)](https://github.com/Tralalerotralala-png/hxh-mngi-spanish) ([v1.0 Release](https://github.com/Tralalerotralala-png/hxh-mngi-spanish/releases/tag/v1.0))
+- [Upstream English patch (`hxh-mngi`)](https://github.com/zerohash/hxh-mngi)
+- [RIBAIAN Japanese walkthrough](https://gaming.main.jp/hxhmaborosi/)
+- [ZeroHash game guide](https://www.zerohash.net/hunter-x-hunter/hunter-x-hunter-maboroshi-no-greed-island-dungeons/)
+- [HxH Wiki terms](https://www.hxhwiki.com/terms)
+- [Drive project folder](https://drive.google.com/drive/folders/1dY8o30Mnroh6vWrx_TlyN0NOlhnHOvuo)
+
+Last updated: 2026-12-07
