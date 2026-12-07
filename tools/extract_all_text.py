@@ -634,6 +634,15 @@ def extract_all(orig_dir: Path, eng_dir: Path, out_dir: Path) -> None:
     ]
     for tag, rs, re, allow_pk in s10_pre_ranges:
         b5.extend(scan_stream_entries(oo10, bytes(eo10_clean), rs, re, "SLOT_010", f"slot10_{tag.lower()}", widths, f"S10_{tag}", allow_packed_dialogue=allow_pk))
+    # Info-source names live in zero-padded fields, outside the script text pools.
+    for index, offset in enumerate((0x18FA4, 0x1909C, 0x19154), 1):
+        entry = make_fixed_entry(
+            f"S10_TAVERN_SOURCE_{index:02}", "SLOT_010", "slot10_tavern_source",
+            eo10, offset, 14, widths, allow_packed=False, max_chars_cap=7,
+            max_px_cap=83, max_lines_cap=1,
+        )
+        if entry:
+            b5.append(entry)
     batches["b05"] = b5
 
     # =========================================================================

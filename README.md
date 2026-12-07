@@ -1,33 +1,33 @@
-# Hunter × Hunter: Maboroshi no Greed Island — Spanish Translation (v1.0)
+# Hunter × Hunter: Maboroshi no Greed Island — Spanish Translation (v1.0.14)
 
-Patch-only neutral Latin American **Spanish translation (`v1.0`)** and full localization toolchain for *Hunter × Hunter: Maboroshi no Greed Island* (PlayStation NTSC-J, serial `SLPM-86651`), built on top of the [`hxh-mngi`](https://github.com/zerohash/hxh-mngi) v1.1 English baseline.
+Patch-only neutral Latin American **Spanish translation (`v1.0.14`)** and full localization toolchain for *Hunter × Hunter: Maboroshi no Greed Island* (PlayStation NTSC-J, serial `SLPM-86651`), built on top of the [`hxh-mngi`](https://github.com/zerohash/hxh-mngi) v1.1 English baseline.
 
 > [!IMPORTANT]
 > **Clean-Room & Patch-Only Distribution:** This repository contains **only** the `xdelta3` binary patch, translation text batches, font/codec/ISO tools, unit tests, and documentation. Copyrighted disc images, extracted game binaries (`SLPM_866.51`, `FILE.ARC`, `3MIN.DAT`), and personal saves are strictly excluded. You must supply your own legally dumped Redump Japanese retail disc image (`SLPM-86651`).
 
 ## Highlights
 
-- **100% Translated (`5,579 / 5,579` strings):** Neutral Latin American Spanish (`tú` / `usted` / `ustedes`; no `vosotros` or *voseo*) covering `SLPM_866.51`, `FILE.ARC` `Slots 8/9/10`, and `85` event scripts (`Slots 882..978`), including all `67` dungeons, `66` quest titles, `65` Nen skills, and `365` items/equipment.
+- **100% Translated (`5,582 / 5,582` strings):** Neutral Latin American Spanish (`tú` / `usted` / `ustedes`; no `vosotros` or *voseo*) covering `SLPM_866.51`, `FILE.ARC` `Slots 8/9/10`, and `85` event scripts (`Slots 882..978`), including all `67` dungeons, `66` quest titles, `65` Nen skills, and `365` items/equipment.
 - **Dual-Plane PS1 VWF Font Extension:** Injects `16` Spanish glyphs (`Á É Í Ó Ú Ü Ñ á é í ó ú ü ñ ¿ ¡`) into collision-free low-2bpp slots (`0x001A..0x00B7`) of `FILE.ARC` Slot 2 and updates the 256-slot advance table at `SLPM_866.51 + 0x033918` while leaving `0 / 100,352` high-2bpp kanji bytes altered (`103` total mapped glyphs).
-- **Deterministic Verification (`9 / 9` unit tests passing):** Verified bit-identical `xdelta3 -d` round-trip reconstruction, `MODE2/2352` Form 1 EDC/ECC integrity across all `390 / 54,900` modified sectors, intact `FILE.ARC` (`866` members), direct binary re-decoding of all `5,579` records (`0` mismatches, `0` overflows, `0` unknown words), and `qa_translation.py` (`0` errors).
+- **Deterministic Verification (`9 / 9` unit tests passing):** Verified bit-identical `xdelta3 -d` round-trip reconstruction, `MODE2/2352` Form 1 EDC/ECC integrity across all `396 / 54,900` modified sectors, intact `FILE.ARC` (`866` members), direct binary re-decoding of all `5,582` records (`0` mismatches, `0` overflows, `0` unknown words), and `qa_translation.py` (`0` errors).
 
 ## Quick Start (Patching)
 
-Download [`patch/hxh-mngi-esp-v1.0.xdelta`](patch/hxh-mngi-esp-v1.0.xdelta) (or grab it from the [v1.0 Release](https://github.com/Tralalerotralala-png/hxh-mngi-spanish/releases/tag/v1.0)) and apply it to a clean Redump `SLPM-86651` single-track `.bin` (`129,124,800` bytes, SHA-256 `5cfd55a181fa9a453039487a244c8937f6c348b230c14d9b74eec5373195a87b`).
+Download [`patch/hxh-mngi-esp-v1.0.14.xdelta`](patch/hxh-mngi-esp-v1.0.14.xdelta) (or grab it from the [v1.0.14 Release](https://github.com/Tralalerotralala-png/hxh-mngi-spanish/releases/tag/v1.0.14)) and apply it to a clean Redump `SLPM-86651` single-track `.bin` (`129,124,800` bytes, SHA-256 `5cfd55a181fa9a453039487a244c8937f6c348b230c14d9b74eec5373195a87b`).
 
 See [`patch/README_PATCH.md`](patch/README_PATCH.md) for full Spanish patching instructions, Delta Patcher steps, `.cue` sheet creation, and checksums.
 
 ```powershell
 # PowerShell 5.1+ (with xdelta3.exe in PATH or current directory)
-xdelta3 -d -s .\original.bin .\patch\hxh-mngi-esp-v1.0.xdelta .\hxh-mngi-esp-v1.0.bin
-(Get-FileHash .\hxh-mngi-esp-v1.0.bin).Hash
-# Expected SHA-256: 90917EFAE942B71E0CFFE4C7777F659014CD6A9391C070CF7F051F93BCA71954
+xdelta3 -d -s .\original.bin .\patch\hxh-mngi-esp-v1.0.14.xdelta .\hxh-mngi-esp-v1.0.14.bin
+(Get-FileHash .\hxh-mngi-esp-v1.0.14.bin).Hash
+# Expected SHA-256: BD26C3E4AA2411FDB94668989315D43AFBE5D26675B777F45801DBF98A08ECC3
 ```
 
 ## Repository Layout
 
-- [`patch/`](patch/) — Standalone `hxh-mngi-esp-v1.0.xdelta` patch (`210,031` bytes) and patching guide (`README_PATCH.md`).
-- [`translation_data/batches/`](translation_data/batches/) — Translated JSON batches (`batch_01`–`batch_17`, `5,579` entries).
+- [`patch/`](patch/) — Standalone `hxh-mngi-esp-v1.0.14.xdelta` patch (`214,341` bytes) and patching guide (`README_PATCH.md`).
+- [`translation_data/batches/`](translation_data/batches/) — Translated JSON batches (`batch_01`–`batch_17`, `5,582` entries).
 - [`tools/`](tools/) — `MODE2/2352` extractor/rebuilder, Form 1 EDC/ECC generator, dual-mode codec, Slot 2 font patcher, reinserter, QA validators, and end-to-end patch builder.
 - [`tests/`](tests/) — Deterministic `unittest` suite (`python -m unittest discover -s tests`).
 - [`analysis/`](analysis/) — Glyph map (`GLYPH_MAP.tsv`), VWF widths (`FONT_WIDTH_TABLE.tsv`), and full bilingual catalog (`SPANISH_TRANSLATION_CATALOG.tsv`).

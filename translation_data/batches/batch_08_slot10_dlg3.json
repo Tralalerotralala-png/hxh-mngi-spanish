@@ -218,7 +218,7 @@
     "max_px_per_line": 236,
     "speaker": "Posadero/Aguas Termales",
     "en": "And I hear of mechanisms\nyou can't get past unless\nseveral of you are along.\n",
-    "es": "También oí de mecanismos\nque no pasará a menos\nque vayan varios juntos.\n"
+    "es": "También oí que hay\nmecanismos que solo se\npueden superar en grupo.\n"
   },
   {
     "id": "S10_DLG_0884",
@@ -252,7 +252,7 @@
     "max_px_per_line": 242,
     "speaker": "Posadero/Aguas Termales",
     "en": "Talk to people in the port.\nYou may pick up advice.\n",
-    "es": "Hable con la gente aquí.\nPuede recibir consejos.\n"
+    "es": "Hable con la gente del\npuerto. Quizá lo orienten.\n"
   },
   {
     "id": "S10_DLG_0886",
@@ -354,7 +354,7 @@
     "max_px_per_line": 243,
     "speaker": "Recepcionista Gremio",
     "en": "Our own jobs are a little\ntroublesome, but they pay\nwithout fail.\n",
-    "es": "Nuestros encargos son algo\ncomplicados, pero pagan\nsin falta.\n"
+    "es": "Nuestros encargos\ncuestan un poco, pero\nel pago es seguro.\n"
   },
   {
     "id": "S10_DLG_0892",
@@ -694,7 +694,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0029",
     "en": "I feel the power that\nwas sealed in me\nreturning...\n",
-    "es": "Siento volver el poder\nque estaba sellado\nen mí...\n"
+    "es": "Siento que regresa\nel poder que me habían\nsellado...\n"
   },
   {
     "id": "S10_DLG_0912",
@@ -711,7 +711,7 @@
     "max_px_per_line": 244,
     "speaker": "ID_0029",
     "en": "This island is a strange\nplace. Someone's powerful\nNen is behind it...\n",
-    "es": "Esta isla es extraña.\nEl poderoso Nen de alguien\nestá detrás...\n"
+    "es": "Esta isla es extraña.\nAlguien con un gran poder\nde Nen está detrás...\n"
   },
   {
     "id": "S10_DLG_0913",
@@ -762,7 +762,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0029",
     "en": "I'm sorry. I could not\ngive you much of use.\n",
-    "es": "Lo siento. No pude darle\nnada muy útil.\n"
+    "es": "Lo siento. No pude\ndarle mucha ayuda.\n"
   },
   {
     "id": "S10_DLG_0916",
@@ -813,7 +813,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0029",
     "en": "Strong enemies appear\nthere, but I think you\nwill manage.\n",
-    "es": "Salen rivales fuertes,\npero creo que podrá\nsuperarlo.\n"
+    "es": "Allí hay enemigos\nfuertes, pero creo\nque podrá con ellos.\n"
   },
   {
     "id": "S10_DLG_0919",
@@ -830,7 +830,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0029",
     "en": "Thank you so much. Do\ntake care out there.\n",
-    "es": "Muchas gracias. Cuídese\nmucho ahí fuera.\n"
+    "es": "Muchas gracias.\nCuídese mucho.\n"
   },
   {
     "id": "S10_DLG_0920",
@@ -1000,7 +1000,7 @@
     "max_px_per_line": 270,
     "speaker": "ID_0022",
     "en": "Truth is, I have a favor\nto ask. Could you track down\nmy Sailor's Crest?\n",
-    "es": "La verdad, tengo un favor:\n¿podrías buscar mi\nEmblema Marino?\n"
+    "es": "Quiero pedirte un favor.\n¿Podrías buscar mi\nEmblema Marino?\n"
   },
   {
     "id": "S10_DLG_0930",
@@ -1051,7 +1051,7 @@
     "max_px_per_line": 230,
     "speaker": "ID_0022",
     "en": "Without it I've no dignity\nleft. I'll see you paid.\nGet it back for me.\n",
-    "es": "Sin él no tengo dignidad.\nTe pagaré por ello.\nRecupéralo para mí.\n"
+    "es": "Sin él, pierdo mi honor.\nRecupéralo y te pagaré.\n"
   },
   {
     "id": "S10_DLG_0933",
@@ -1102,7 +1102,7 @@
     "max_px_per_line": 230,
     "speaker": "ID_0022",
     "en": "Without it I've no dignity\nleft. I'll see you paid.\nI'm counting on you.\n",
-    "es": "Sin él no tengo dignidad.\nTe pagaré bien.\nCuento contigo.\n"
+    "es": "Sin él, pierdo mi honor.\nTe pagaré bien.\nCuento contigo.\n"
   },
   {
     "id": "S10_DLG_0936",
@@ -2173,7 +2173,7 @@
     "max_px_per_line": 249,
     "speaker": "Posadero/Aguas Termales",
     "en": "Many Hunters look into the\nmystery, but they can't\neven find a thread...\n",
-    "es": "Muchos cazadores indagan\nel misterio, pero no\nhallan ni una pista...\n"
+    "es": "Muchos cazadores\nbuscan una respuesta, pero\nno han hallado ni una pista...\n"
   },
   {
     "id": "S10_DLG_0999",
@@ -2326,7 +2326,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0026",
     "en": "Honestly... I am not\nconfident. Myself alone,\nyes, but...\n",
-    "es": "La verdad... no estoy\nseguro. Solo yo, sí,\npero...\n"
+    "es": "La verdad... no estoy\nseguro. Si fuera\nsolo, sí, pero...\n"
   },
   {
     "id": "S10_DLG_1008",
@@ -3108,7 +3108,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0026",
     "en": "Its habitat is unknown. \n",
-    "es": "No se conoce su\nhábitat.\n"
+    "es": "Se desconoce su hábitat.\n"
   },
   {
     "id": "S10_DLG_1054",
@@ -3329,7 +3329,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0025",
     "en": "That is all. Please, every  \n one of them!  \n",
-    "es": "Eso es todo. ¡Por favor,\ntráeme cada una!\n"
+    "es": "Eso es todo.\n¡Tráeme todo, por favor!\n"
   },
   {
     "id": "S10_DLG_1067",
@@ -3703,7 +3703,7 @@
     "max_px_per_line": 261,
     "speaker": "ID_0026",
     "en": "You are a great help, always\nbringing what we ask for.\n",
-    "es": "Es de gran ayuda, siempre\ntrayendo lo que pedimos.\n"
+    "es": "Nos ayuda mucho cada vez\nque trae lo que le pedimos.\n"
   },
   {
     "id": "S10_DLG_1089",
@@ -3737,7 +3737,7 @@
     "max_px_per_line": 266,
     "speaker": "ID_0026",
     "en": "I looked into it once. That\ntower seems to have a lower\nlevel as well as upper ones.\n",
-    "es": "La revisé una vez. Esa torre\nparece tener un nivel inferior\nademás de los pisos altos.\n"
+    "es": "Exploré esa torre una vez.\nParece que también tiene\nun piso subterráneo.\n"
   },
   {
     "id": "S10_DLG_1091",
@@ -3771,7 +3771,7 @@
     "max_px_per_line": 244,
     "speaker": "ID_0045",
     "en": "So you're <VAR><PLAYER>-kun.\nHm. You've got good eyes.\n",
-    "es": "Con que eres <VAR><PLAYER>.\nMm. Tienes buena mirada.\n"
+    "es": "Conque eres <VAR><PLAYER>.\nMm. Tienes buena mirada.\n"
   },
   {
     "id": "S10_DLG_1093",
@@ -3805,7 +3805,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0045",
     "en": "Ask me anything. I'll tell\nyou what I can.\n",
-    "es": "Pregunta lo que sea.\nTe diré lo que sepa.\n"
+    "es": "Tú pregunta.\nTe diré lo que sepa.\n"
   },
   {
     "id": "S10_DLG_1095",
@@ -3822,7 +3822,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0045",
     "en": "First off, the island.\nSpies from every nation\ngather here.\n",
-    "es": "Primero, la isla.\nEspías de todo país se\nreúnen aquí.\n"
+    "es": "Para empezar, a esta\nisla llegan espías\nde todas partes.\n"
   },
   {
     "id": "S10_DLG_1096",
@@ -3856,7 +3856,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0045",
     "en": "Some even say it's an\nalien base...\n",
-    "es": "Otros dicen que es\nbase alienígena...\n"
+    "es": "Dicen hasta que es\nbase alienígena...\n"
   },
   {
     "id": "S10_DLG_1098",
@@ -3890,7 +3890,7 @@
     "max_px_per_line": 230,
     "speaker": "ID_0045",
     "en": "The places with real info\nare hard to miss.\n",
-    "es": "Los sitios con datos\nreales no se pierden.\n"
+    "es": "Los sitios que dan\npistas saltan a la vista.\n"
   },
   {
     "id": "S10_DLG_1100",
@@ -3924,7 +3924,7 @@
     "max_px_per_line": 237,
     "speaker": "ID_0045",
     "en": "Oh, and you'll likely team\nup with others to explore\nthe island.\n",
-    "es": "Ah, y seguro harás equipo\ncon otros para explorar\nla isla.\n"
+    "es": "Ah, seguramente\nharás equipo con otros\npara explorar la isla.\n"
   },
   {
     "id": "S10_DLG_1102",
@@ -3934,14 +3934,14 @@
     "cap_bytes": 48,
     "orig_mode": "packed-8bit",
     "allow_packed": true,
-    "trailing_nl": true,
+    "trailing_nl": false,
     "is_choice": false,
     "max_lines": 3,
     "max_chars_per_line": 32,
     "max_px_per_line": 225,
     "speaker": "ID_0045",
     "en": "Watch for spies, or take\na knife in the back.\n",
-    "es": "Cuídate de espías o\nte apuñalan atrás.\n"
+    "es": "Ojo con los espías o\nte apuñalarán por detrás."
   },
   {
     "id": "S10_DLG_1103",
@@ -3975,7 +3975,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0045",
     "en": "(I'll enjoy the show\nwhile he suffers.)\n",
-    "es": "(Disfrutaré el show\nmientras sufre.)\n"
+    "es": "(Me divertiré\nviéndolo sufrir.)\n"
   },
   {
     "id": "S10_DLG_1105",
@@ -4043,7 +4043,7 @@
     "max_px_per_line": 245,
     "speaker": "Recepcionista Gremio",
     "en": "This is about all the work\nthat has come in just now.\n",
-    "es": "Esto es todo el trabajo\nque ha llegado por ahora.\n"
+    "es": "Por ahora, estos son los\nencargos que han llegado.\n"
   },
   {
     "id": "S10_DLG_1109",
@@ -4247,7 +4247,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0045",
     "en": "You'd have to leave the\nisland to find them, but\ncan't leave unsolved.\n",
-    "es": "Para buscarlos habría que\nsalir, pero no sales sin\nresolver esto.\n"
+    "es": "Habría que salir\na buscarlos, pero no\npodrás irte sin resolverlo.\n"
   },
   {
     "id": "S10_DLG_1121",
@@ -4400,7 +4400,7 @@
     "max_px_per_line": 236,
     "speaker": "ID_0045",
     "en": "Anything you can't carry,\nyou're far better off\nselling right away.\n",
-    "es": "Lo que no puedas llevar,\nes mucho mejor venderlo\nde inmediato.\n"
+    "es": "Si algo no te cabe\nen la bolsa, mejor\nvéndelo de una vez.\n"
   },
   {
     "id": "S10_DLG_1130",
@@ -4774,7 +4774,7 @@
     "max_px_per_line": 243,
     "speaker": "ID_0027",
     "en": "Truth is, I have a favor to\nask. Would you catch me a\nKumoidori?\n",
-    "es": "La verdad, tengo un favor\nque pedir. ¿Atraparías un\nKumoidori?\n"
+    "es": "Quiero pedirte\nun favor. ¿Atraparías\nun Kumoidori para mí?\n"
   },
   {
     "id": "S10_DLG_1152",
@@ -4825,7 +4825,7 @@
     "max_px_per_line": 267,
     "speaker": "ID_0027",
     "en": "I'll pay well. Counting on you.\n",
-    "es": "Pago bien. Cuento contigo.\n"
+    "es": "Te pagaré bien. Cuento\ncontigo.\n"
   },
   {
     "id": "S10_DLG_1155",
@@ -4893,7 +4893,7 @@
     "max_px_per_line": 237,
     "speaker": "ID_0027",
     "en": "Not yet, then. I'll be\nwaiting. Counting on you.\n",
-    "es": "Aún no, ¿eh? Te espero.\nCuento contigo.\n"
+    "es": "¿Todavía no? Bueno, te\nesperaré. Cuento contigo.\n"
   },
   {
     "id": "S10_DLG_1159",
@@ -5301,7 +5301,7 @@
     "max_px_per_line": 256,
     "speaker": "Hanzo",
     "en": "Hm? Looking for a good\nhand, are you? In that case,\nhow about hiring me?\n",
-    "es": "¿Mm? ¿Buscas una mano\ncapaz? En ese caso, ¿por\nqué no me contratas?\n"
+    "es": "¿Mm? ¿Buscas a alguien\nhábil? Podrías contratarme.\n"
   },
   {
     "id": "S10_DLG_1183",
@@ -5896,7 +5896,7 @@
     "max_px_per_line": 247,
     "speaker": "Kurapika",
     "en": "Indeed. We seem caught up\nin something complicated.\n",
-    "es": "Así es. Parece que caímos\nen algo complicado.\n"
+    "es": "Sí. Parece que estamos\nmetidos en un lío.\n"
   },
   {
     "id": "S10_DLG_1218",
@@ -6338,7 +6338,7 @@
     "max_px_per_line": 269,
     "speaker": "Kastro",
     "en": "Indeed. Still, it seems we\nknow each other. That makes\nthis easier.\n",
-    "es": "Cierto. Aun así, nos\nconocemos. Eso hace todo\nmás fácil.\n"
+    "es": "Cierto. Parece\nque nos conocemos.\nEso facilita las cosas.\n"
   },
   {
     "id": "S10_DLG_1244",
@@ -6831,7 +6831,7 @@
     "max_px_per_line": 224,
     "speaker": "Leorio",
     "en": "I-I will pass on that.\n",
-    "es": "Y-yo paso de eso.\n"
+    "es": "Y-yo paso.\n"
   },
   {
     "id": "S10_DLG_1273",
@@ -7120,7 +7120,7 @@
     "max_px_per_line": 224,
     "speaker": "Zushi",
     "en": "I feel like I was on a\ntraining trip with the\ninstructor, but...\n",
-    "es": "Creo que entrenaba de\nviaje junto con mi\nmaestro, pero...\n"
+    "es": "Creo que viajaba\ncon mi maestro\npara entrenar, pero...\n"
   },
   {
     "id": "S10_DLG_1290",

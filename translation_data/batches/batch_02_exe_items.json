@@ -5773,7 +5773,7 @@
     "max_px_per_line": 192,
     "speaker": "Tonkin",
     "en": "Level-up item\nfor Bamboo Rod\n",
-    "es": "Objeto de nivel:\nCaña de bambú\n"
+    "es": "Mejora para\nCaña de bambú\n"
   },
   {
     "id": "EXE_ITEM_184_NAME",
@@ -5805,7 +5805,7 @@
     "max_px_per_line": 192,
     "speaker": "GlassFbr",
     "en": "Level-up item\nfor Fly Rod\n",
-    "es": "Objeto de nivel:\nCaña de mosca\n"
+    "es": "Mejora para\nCaña de mosca\n"
   },
   {
     "id": "EXE_ITEM_185_NAME",
@@ -5837,7 +5837,7 @@
     "max_px_per_line": 192,
     "speaker": "Carbon",
     "en": "Level-up item\nfor Glass Rod\n",
-    "es": "Objeto de nivel:\nCaña de vidrio\n"
+    "es": "Mejora para\nCaña de vidrio\n"
   },
   {
     "id": "EXE_ITEM_186_NAME",
@@ -5869,7 +5869,7 @@
     "max_px_per_line": 192,
     "speaker": "Reel",
     "en": "Level-up item\nfor Carbon Rod\n",
-    "es": "Objeto de nivel:\nCaña de carbono\n"
+    "es": "Mejora para\nCaña de carbono\n"
   },
   {
     "id": "EXE_ITEM_187_NAME",
@@ -5933,7 +5933,7 @@
     "max_px_per_line": 192,
     "speaker": "KlausStl",
     "en": "Level-up item\nfor Steel Claw\n",
-    "es": "Objeto de nivel:\nGarra de acero\n"
+    "es": "Mejora para\nGarra de acero\n"
   },
   {
     "id": "EXE_ITEM_189_NAME",
@@ -5965,7 +5965,7 @@
     "max_px_per_line": 192,
     "speaker": "OniClaw",
     "en": "Level-up item\nfor Rock Claw\n",
-    "es": "Objeto de nivel:\nGarra de roca\n"
+    "es": "Mejora para\nGarra de roca\n"
   },
   {
     "id": "EXE_ITEM_190_NAME",
@@ -5997,7 +5997,7 @@
     "max_px_per_line": 192,
     "speaker": "CutOrb",
     "en": "Level-up item\nfor Oni Wail\n",
-    "es": "Objeto de nivel:\nLamento Oni\n"
+    "es": "Mejora para\nLamento Oni\n"
   },
   {
     "id": "EXE_ITEM_191_NAME",
@@ -6061,7 +6061,7 @@
     "max_px_per_line": 192,
     "speaker": "MeteorIr",
     "en": "Level-up item\nfor Yatagan\n",
-    "es": "Objeto de nivel:\nYatagán\n"
+    "es": "Mejora para\nYatagán\n"
   },
   {
     "id": "EXE_ITEM_193_NAME",
@@ -6093,7 +6093,7 @@
     "max_px_per_line": 192,
     "speaker": "TwinOrb",
     "en": "Level-up item\nfor Kindjal\n",
-    "es": "Objeto de nivel:\nKindjal\n"
+    "es": "Mejora para\nKindjal\n"
   },
   {
     "id": "EXE_ITEM_194_NAME",
@@ -6125,7 +6125,7 @@
     "max_px_per_line": 192,
     "speaker": "Titanium",
     "en": "Level-up item\nfor Main-gauche\n",
-    "es": "Objeto de nivel:\nDaga de mano\n"
+    "es": "Mejora para\nDaga de mano\n"
   },
   {
     "id": "EXE_ITEM_195_NAME",
@@ -6189,7 +6189,7 @@
     "max_px_per_line": 192,
     "speaker": "RedOrb",
     "en": "Level-up item\nfor Stun Edge\n",
-    "es": "Objeto de nivel:\nFilo aturdidor\n"
+    "es": "Mejora para\nFilo aturdidor\n"
   },
   {
     "id": "EXE_ITEM_197_NAME",
@@ -6221,7 +6221,7 @@
     "max_px_per_line": 192,
     "speaker": "PurplEye",
     "en": "Level-up item\nfor Staff\n",
-    "es": "Objeto de nivel:\nBastón\n"
+    "es": "Mejora para\nBastón\n"
   },
   {
     "id": "EXE_ITEM_198_NAME",
@@ -6253,7 +6253,7 @@
     "max_px_per_line": 192,
     "speaker": "GreenHrt",
     "en": "Level-up item\nfor Summon Rod\n",
-    "es": "Objeto de nivel:\nVara invocad.\n"
+    "es": "Mejora para\nVara invocad.\n"
   },
   {
     "id": "EXE_ITEM_199_NAME",
@@ -6285,7 +6285,7 @@
     "max_px_per_line": 192,
     "speaker": "DevilSol",
     "en": "Level-up item\nfor Druid Staff\n",
-    "es": "Objeto de nivel:\nBastón druida\n"
+    "es": "Mejora para\nBastón druida\n"
   },
   {
     "id": "EXE_ITEM_200_NAME",
@@ -6317,7 +6317,7 @@
     "max_px_per_line": 192,
     "speaker": "DragnOrb",
     "en": "Level-up item\nfor Amon Rod\n",
-    "es": "Objeto de nivel:\nVara Amon\n"
+    "es": "Mejora para\nVara Amon\n"
   },
   {
     "id": "EXE_ITEM_201_NAME",
@@ -6349,7 +6349,7 @@
     "max_px_per_line": 192,
     "speaker": "DummyCrd",
     "en": "Level-up item\nfor Cards\n",
-    "es": "Objeto de nivel:\nCartas\n"
+    "es": "Mejora para\nCartas\n"
   },
   {
     "id": "EXE_ITEM_202_NAME",
@@ -6381,7 +6381,7 @@
     "max_px_per_line": 192,
     "speaker": "HexPowdr",
     "en": "Level-up item\nfor Bluff Card\n",
-    "es": "Objeto de nivel:\nCarta engaño\n"
+    "es": "Mejora para\nCarta engaño\n"
   },
   {
     "id": "EXE_ITEM_203_NAME",
@@ -6413,7 +6413,7 @@
     "max_px_per_line": 192,
     "speaker": "DarkFire",
     "en": "Level-up item\nfor Tarot\n",
-    "es": "Objeto de nivel:\nTarot\n"
+    "es": "Mejora para\nTarot\n"
   },
   {
     "id": "EXE_ITEM_204_NAME",
@@ -6445,7 +6445,7 @@
     "max_px_per_line": 192,
     "speaker": "WindOrb",
     "en": "Level-up item\nfor Hell Judge\n",
-    "es": "Objeto de nivel:\nJuez infernal\n"
+    "es": "Mejora para\nJuez infernal\n"
   },
   {
     "id": "EXE_ITEM_205_NAME",
@@ -6509,7 +6509,7 @@
     "max_px_per_line": 192,
     "speaker": "DremCrwn",
     "en": "Level-up item\nfor Steel Fist\n",
-    "es": "Objeto de nivel:\nPuño de acero\n"
+    "es": "Mejora para\nPuño de acero\n"
   },
   {
     "id": "EXE_ITEM_207_NAME",
@@ -6557,7 +6557,7 @@
     "max_px_per_line": 192,
     "speaker": "GarmHand",
     "en": "Level-up item\nfor Thunder Fist\n",
-    "es": "Objeto de nivel:\nPuño trueno\n"
+    "es": "Mejora para\nPuño trueno\n"
   },
   {
     "id": "EXE_ITEM_209_NAME",
@@ -6589,7 +6589,7 @@
     "max_px_per_line": 192,
     "speaker": "BlastRck",
     "en": "Level-up item\nfor Sap\n",
-    "es": "Objeto de nivel:\nCachiporra\n"
+    "es": "Mejora para\nCachiporra\n"
   },
   {
     "id": "EXE_ITEM_210_NAME",
@@ -6621,7 +6621,7 @@
     "max_px_per_line": 192,
     "speaker": "PureSeal",
     "en": "Level-up item\nfor Bomber Glove\n",
-    "es": "Objeto de nivel:\nGuante bomba\n"
+    "es": "Mejora para\nGuante bomba\n"
   },
   {
     "id": "EXE_ITEM_211_NAME",
@@ -6653,7 +6653,7 @@
     "max_px_per_line": 192,
     "speaker": "FlameStn",
     "en": "Level-up item\nfor Seal\nGauntlet",
-    "es": "Objeto de nivel:\nGuantelete sello\n"
+    "es": "Mejora para\nGuantelete sello\n"
   },
   {
     "id": "EXE_ITEM_212_NAME",
@@ -6685,7 +6685,7 @@
     "max_px_per_line": 192,
     "speaker": "PhnixOrb",
     "en": "Level-up item\nfor Ex Glove\n",
-    "es": "Objeto de nivel:\nGuante Ex\n"
+    "es": "Mejora para\nGuante Ex\n"
   },
   {
     "id": "EXE_ITEM_213_NAME",
@@ -6717,7 +6717,7 @@
     "max_px_per_line": 192,
     "speaker": "WolfFang",
     "en": "Level-up item\nfor Steel Fang\n",
-    "es": "Objeto de nivel:\nColmillo acero\n"
+    "es": "Mejora para\nColmillo acero\n"
   },
   {
     "id": "EXE_ITEM_214_NAME",
@@ -6749,7 +6749,7 @@
     "max_px_per_line": 192,
     "speaker": "TigerEye",
     "en": "Level-up item\nfor White Fang\n",
-    "es": "Objeto de nivel:\nColmillo blanco\n"
+    "es": "Mejora para\nColmillo blanco\n"
   },
   {
     "id": "EXE_ITEM_215_NAME",
@@ -6781,7 +6781,7 @@
     "max_px_per_line": 192,
     "speaker": "DragnFng",
     "en": "Level-up item\nfor Tiger Fang\n",
-    "es": "Objeto de nivel:\nColmillo tigre\n"
+    "es": "Mejora para\nColmillo tigre\n"
   },
   {
     "id": "EXE_ITEM_216_NAME",
@@ -6845,7 +6845,7 @@
     "max_px_per_line": 192,
     "speaker": "RakshStl",
     "en": "Level-up item\nfor Shiranui\n",
-    "es": "Objeto de nivel:\nShiranui\n"
+    "es": "Mejora para\nShiranui\n"
   },
   {
     "id": "EXE_ITEM_218_NAME",
@@ -6909,7 +6909,7 @@
     "max_px_per_line": 192,
     "speaker": "MillTree",
     "en": "Level-up item\nfor Short Bow\n",
-    "es": "Objeto de nivel:\nArco corto\n"
+    "es": "Mejora para\nArco corto\n"
   },
   {
     "id": "EXE_ITEM_220_NAME",
@@ -6941,7 +6941,7 @@
     "max_px_per_line": 192,
     "speaker": "SteelStr",
     "en": "Level-up item\nfor Long Bow\n",
-    "es": "Objeto de nivel:\nArco largo\n"
+    "es": "Mejora para\nArco largo\n"
   },
   {
     "id": "EXE_ITEM_221_NAME",
@@ -6973,7 +6973,7 @@
     "max_px_per_line": 192,
     "speaker": "AirBurst",
     "en": "Level-up item\nfor Crossbow\n",
-    "es": "Objeto de nivel:\nBallesta\n"
+    "es": "Mejora para\nBallesta\n"
   },
   {
     "id": "EXE_ITEM_222_NAME",
@@ -7005,7 +7005,7 @@
     "max_px_per_line": 192,
     "speaker": "WindIdol",
     "en": "Level-up item\nfor Aero Bow\n",
-    "es": "Objeto de nivel:\nArco aéreo\n"
+    "es": "Mejora para\nArco aéreo\n"
   },
   {
     "id": "EXE_ITEM_223_NAME",
@@ -7037,7 +7037,7 @@
     "max_px_per_line": 192,
     "speaker": "SheetMtl",
     "en": "Level-up item\nfor Whip\n",
-    "es": "Objeto de nivel:\nLátigo\n"
+    "es": "Mejora para\nLátigo\n"
   },
   {
     "id": "EXE_ITEM_224_NAME",
@@ -7069,7 +7069,7 @@
     "max_px_per_line": 192,
     "speaker": "FlareStn",
     "en": "Level-up item\nfor Chain Whip\n",
-    "es": "Objeto de nivel:\nLátigo cadena\n"
+    "es": "Mejora para\nLátigo cadena\n"
   },
   {
     "id": "EXE_ITEM_225_NAME",
@@ -7101,7 +7101,7 @@
     "max_px_per_line": 192,
     "speaker": "BioChip",
     "en": "Level-up item\nfor Flame Whip\n",
-    "es": "Objeto de nivel:\nLátigo fuego\n"
+    "es": "Mejora para\nLátigo fuego\n"
   },
   {
     "id": "EXE_ITEM_226_NAME",
@@ -7133,7 +7133,7 @@
     "max_px_per_line": 192,
     "speaker": "DHM-666",
     "en": "Level-up item\nfor Tentacle\n",
-    "es": "Objeto de nivel:\nTentáculo\n"
+    "es": "Mejora para\nTentáculo\n"
   },
   {
     "id": "EXE_ITEM_227_NAME",
@@ -7165,7 +7165,7 @@
     "max_px_per_line": 192,
     "speaker": "A-Plate",
     "en": "Level-up item\nfor Hornet\n",
-    "es": "Objeto de nivel:\nAvispón\n"
+    "es": "Mejora para\nAvispón\n"
   },
   {
     "id": "EXE_ITEM_228_NAME",
@@ -7197,7 +7197,7 @@
     "max_px_per_line": 192,
     "speaker": "B-Plate",
     "en": "Level-up item\nfor Edge Bee\n",
-    "es": "Objeto de nivel:\nAbeja filo\n"
+    "es": "Mejora para\nAbeja filo\n"
   },
   {
     "id": "EXE_ITEM_229_NAME",
@@ -7229,7 +7229,7 @@
     "max_px_per_line": 192,
     "speaker": "S-Plate",
     "en": "Level-up item\nfor Killer Bee\n",
-    "es": "Objeto de nivel:\nAbeja asesina\n"
+    "es": "Mejora para\nAbeja asesina\n"
   },
   {
     "id": "EXE_ITEM_230_NAME",
@@ -7261,7 +7261,7 @@
     "max_px_per_line": 192,
     "speaker": "O-Plate",
     "en": "Level-up item\nfor Ancient Bee\n",
-    "es": "Objeto de nivel:\nAbeja ancestral\n"
+    "es": "Mejora para\nAbeja ancestral\n"
   },
   {
     "id": "EXE_ITEM_231_NAME",
@@ -7293,7 +7293,7 @@
     "max_px_per_line": 192,
     "speaker": "Whetston",
     "en": "Level-up item\nfor Veggie Knife\n",
-    "es": "Objeto de nivel:\nCuch. verdura\n"
+    "es": "Mejora para\nCuch. verdura\n"
   },
   {
     "id": "EXE_ITEM_232_NAME",
@@ -7325,7 +7325,7 @@
     "max_px_per_line": 192,
     "speaker": "Diamond",
     "en": "Level-up item\nfor Utility\nKnife",
-    "es": "Objeto de nivel:\nCuch. multiuso\n"
+    "es": "Mejora para\nCuch. multiuso\n"
   },
   {
     "id": "EXE_ITEM_233_NAME",
@@ -7357,7 +7357,7 @@
     "max_px_per_line": 192,
     "speaker": "IceSteel",
     "en": "Level-up item\nfor Tachi\n",
-    "es": "Objeto de nivel:\nTachi\n"
+    "es": "Mejora para\nTachi\n"
   },
   {
     "id": "EXE_ITEM_234_NAME",
@@ -7389,7 +7389,7 @@
     "max_px_per_line": 192,
     "speaker": "AsuraStl",
     "en": "Level-up item\nfor\nKikuichimonji",
-    "es": "Objeto de nivel:\nKikuichimonji\n"
+    "es": "Mejora para\nKikuichimonji\n"
   },
   {
     "id": "EXE_ITEM_235_NAME",

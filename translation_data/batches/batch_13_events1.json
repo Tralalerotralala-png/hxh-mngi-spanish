@@ -218,7 +218,7 @@
     "max_px_per_line": 238,
     "speaker": "Netero",
     "en": "Ho ho ho. Ah well, no help\nfor it. Do your best now.\n",
-    "es": "Jo, jo, jo. Bueno, ni modo.\nHaz tu mejor esfuerzo.\n"
+    "es": "Jo, jo, jo. Bueno, ni\nmodo. Da lo mejor de ti.\n"
   },
   {
     "id": "EV882_0014",
@@ -609,7 +609,7 @@
     "max_px_per_line": 229,
     "speaker": "Ogyu",
     "en": "Hm... I did want that card\nbadly. But so be it.\nI give up for now.\n",
-    "es": "Mm... Quería mucho esa\ncarta. Pero en fin.\nMe rindo por ahora.\n"
+    "es": "Mm... Sí que quería\nesa carta. En fin,\npor ahora lo dejo.\n"
   },
   {
     "id": "EV883_0023",
@@ -932,7 +932,7 @@
     "max_px_per_line": 224,
     "speaker": "Wing",
     "en": "Ah, we meet again.\nHow about it? Will you\ntravel with me?\n",
-    "es": "Ah, nos vemos de nuevo.\n¿Qué opina? ¿Viajaría\nconmigo?\n"
+    "es": "Ah, nos encontramos\notra vez. ¿Quiere\nviajar conmigo?\n"
   },
   {
     "id": "EV884_0011",
@@ -1340,7 +1340,7 @@
     "max_px_per_line": 237,
     "speaker": "ID_0044",
     "en": "Now then, pick whichever\ndoor you like. Die by my\nhand, or walk out quietly.\n",
-    "es": "Ahora elige la puerta que\nquieras. Muere en mis\nmanos o sal en silencio.\n"
+    "es": "Elige la puerta que quieras.\nO te mato yo o te vas\nsin armar escándalo.\n"
   },
   {
     "id": "EV886_0002",
@@ -1510,7 +1510,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0044",
     "en": "Once blood is  \ndrawn I can't  \nstop. \n",
-    "es": "Si derramo\nsangre, no\npuedo parar.\n"
+    "es": "En cuanto corre sangre,\nya no puedo parar.\n"
   },
   {
     "id": "EV886_0012",
@@ -1544,7 +1544,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0044",
     "en": "Fine. Regret it\nin hell.\n",
-    "es": "Bien. Laméntalo\nen el infierno.\n"
+    "es": "Bien. Te arrepentirás\nen el infierno.\n"
   },
   {
     "id": "EV886_0014",
@@ -1629,7 +1629,7 @@
     "max_px_per_line": 232,
     "speaker": "ID_0044",
     "en": "Of course, to go through\nthe left one you'll have\nto put me down first...\n",
-    "es": "Claro, para cruzar la de\nla izquierda primero\ndebes vencerme...\n"
+    "es": "Claro, para pasar por la\nde la izquierda primero\ntendrás que vencerme...\n"
   },
   {
     "id": "EV886_0019",
@@ -1680,7 +1680,7 @@
     "max_px_per_line": 224,
     "speaker": "Kurapika",
     "en": "Is that so... Then I can\nenjoy myself properly.\n",
-    "es": "Ya veo... Así podré\ndisfrutar como se debe.\n"
+    "es": "Ya veo... Así\nsí me divertiré.\n"
   },
   {
     "id": "EV886_0022",
@@ -1697,7 +1697,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0044",
     "en": "I'll say this now. I am\nstrong.\n",
-    "es": "Te lo aviso ya.\nSoy fuerte.\n"
+    "es": "Te lo advierto.\nSoy fuerte.\n"
   },
   {
     "id": "EV886_0023",
@@ -1850,7 +1850,7 @@
     "max_px_per_line": 224,
     "speaker": "Zushi",
     "en": "I feel like I was on a\ntraining trip with the\ninstructor, but...\n",
-    "es": "Creo que estaba en un\nviaje de entrenamiento\ncon el Maestro, pero...\n"
+    "es": "Creo que viajaba\ncon el maestro\npara entrenar, pero...\n"
   },
   {
     "id": "EV888_0005",
@@ -2683,7 +2683,7 @@
     "max_px_per_line": 232,
     "speaker": "Leorio",
     "en": "Heh! What a place. I can't\nmake head nor tail of it.\n",
-    "es": "¡Je! Qué lugar. No le\nencuentro pies ni cabeza.\n"
+    "es": "¡Je! Qué lugar.\nNo le encuentro\nni pies ni cabeza.\n"
   },
   {
     "id": "EV892_0016",
@@ -3176,7 +3176,7 @@
     "max_px_per_line": 264,
     "speaker": "Narrador/Otro",
     "en": "The heat got to him, it\nseems. He drank some water,\nso he should be all right...\n",
-    "es": "Parece que le afectó el\ncalor. Bebió algo de agua,\nasí que estará bien...\n"
+    "es": "Parece que le hizo mal\nel calor. Ya tomó agua,\nasí que se pondrá bien...\n"
   },
   {
     "id": "EV898_0004",

@@ -1,9 +1,16 @@
 # Spanish translation — project status
 
+En v1.0.14, el representante de la Asociación de Cazadores ofrece «asesoría» después de superar las Llanuras de Yuni. Al sugerir que se hable con la gente del puerto, dice «Quizá lo orienten».
+
+En v1.0.13, la advertencia de Tonpa dice «Ojo con los espías o te apuñalarán por detrás.». Para encajar en los 48 bytes de `S10_DLG_1102`, se sustituyó el salto al final del texto por el punto. Se conservan el salto entre las dos líneas visibles y el comando de espera de la escena.
+
+La revisión v1.0.11 aplica 167 cambios de texto. Se buscaron en los 17 lotes promesas y advertencias cuyo tiempo verbal afectaba la intención, así como expresiones calcadas del inglés. En el prólogo se lee «Entiendo lo que pide. Nos encargaremos». Tonpa advierte «Ojo con espías o te apuñalarán por detrás». El menú principal de la isla vuelve a mostrar «Hunters».
+
+La revisión v1.0.10 incorporó 364 ajustes de texto y formato tras cotejar las 5,582 entradas con el XLIFF de DeepL. Consulta el [cotejo y su metodología](COTEJO_DEEPL.md). El resumen histórico de v1.0 se conserva abajo.
+
 ## Current status
 
 **Phase:** Spanish v1.0 release (`patch/hxh-mngi-esp-v1.0.xdelta`) complete and deterministically verified  
-**GitHub Repository:** [Tralalerotralala-png/hxh-mngi-spanish](https://github.com/Tralalerotralala-png/hxh-mngi-spanish) ([v1.0 Release](https://github.com/Tralalerotralala-png/hxh-mngi-spanish/releases/tag/v1.0))  
 **Text extraction & reinsertion:** clean logical MODE2/2352 extraction across all text regions; **`5,579 / 5,579`** strings translated, reinserted, and binary-verified (`0` overflows, `0` re-decode mismatches, `0` unknown words)  
 **Proportional font & VWF table:** **`16` Spanish glyphs** (`Á É Í Ó Ú Ü Ñ á é í ó ú ü ñ ¿ ¡`) injected cleanly into `FILE.ARC` Slot 2 (`0x001A..0x00B7`) with updated 256-slot widths at `SLPM_866.51 + 0x033918` (`0/100,352` high-2bpp kanji bytes altered)  
 **Validation & tests:** `qa_translation.py` (`Errors: 0, Warnings: 1` benign `<PLAYER> Jenny`), `tests/test_pipeline.py` (`9/9` unittest PASS), `build_spanish_patch.py --verify` PASS  
@@ -56,6 +63,8 @@
 - [x] Locate Slot 2 dual-plane font, inject `Á É Í Ó Ú Ü Ñ á é í ó ú ü ñ ¿ ¡`, and update `0x033918` VWF widths (`0` kanji bytes altered).
 - [x] Overhaul complete glossary (`docs/GLOSSARY.md`) and translate all `5,579 / 5,579` strings (`batch_01..17`).
 - [x] Build playable Spanish ISO, generate `patch/hxh-mngi-esp-v1.0.xdelta`, verify xdelta3 round-trip / Form 1 ECC / binary re-decode / rendered PNG previews / `9/9` unit tests.
+- [x] Apply the context pass: `Finalmente` for the early discovery line, list-final `Último / Tipo de Nen` in both fixed affinity panels, and contextual `Así que sí...` for the fake reveal.
+- [x] Patch the title-screen textures for `Presiona START`, `Nueva partida`, `Continuar`, `Configuración`, and `Contraseña` (tracked in `MENU_RESOURCE_REVIEW.md`).
 - [ ] Playtest the patched `.bin` + `.cue` live in DuckStation (user hardware/emulator verification).
 
 Last updated: 2026-12-07

@@ -1306,7 +1306,7 @@
     "max_px_per_line": 227,
     "speaker": "Recepcionista Gremio",
     "en": "A Hunter:\nSolve the switch door in\nYanus Ruins, the desert.\n",
-    "es": "Un Hunter:\nAbre la puerta palanca\nen R. Yanus, Desierto.\n"
+    "es": "Un cazador: Abre la\npuerta de palanca\nen Ruinas de Yanus.\n"
   },
   {
     "id": "S10_DLG_0078",
@@ -1340,7 +1340,7 @@
     "max_px_per_line": 227,
     "speaker": "Recepcionista Gremio",
     "en": "A Hunter:\nSolve the switch door in\nJel Tower, the city.\n",
-    "es": "Un Hunter:\nAbre la puerta palanca\nen Torre Jel, Ciudad.\n"
+    "es": "Un cazador: Abre la\npuerta de palanca\nen Torre de Jel.\n"
   },
   {
     "id": "S10_DLG_0080",
@@ -1374,7 +1374,7 @@
     "max_px_per_line": 243,
     "speaker": "Recepcionista Gremio",
     "en": "A Hunter:\nCount the rooms of Kleido\nManor, the marshes.\n",
-    "es": "Un Hunter:\nCuenta salas de Mansión\nKleido, en Pantano.\n"
+    "es": "Un cazador: Cuenta salas\nde Mansión Kleido,\nen el pantano.\n"
   },
   {
     "id": "S10_DLG_0082",
@@ -1408,7 +1408,7 @@
     "max_px_per_line": 238,
     "speaker": "Recepcionista Gremio",
     "en": "A Hunter:\nCount the floors of Haido\nOasis.\n",
-    "es": "Un Hunter:\nCuenta pisos del\nOasis de Haido.\n"
+    "es": "Un cazador: Cuenta\npisos del Oasis de Haido.\n"
   },
   {
     "id": "S10_DLG_0084",
@@ -1646,7 +1646,7 @@
     "max_px_per_line": 224,
     "speaker": "Recepcionista Gremio",
     "en": "Gourmet Hunter:\nHunt the black stamp.\n",
-    "es": "Hunter Gourmet:\nCaza al sello negro.\n"
+    "es": "Cazador gourmet:\nCaza el sello negro.\n"
   },
   {
     "id": "S10_DLG_0098",
@@ -4060,7 +4060,7 @@
     "max_px_per_line": 224,
     "speaker": "Recepcionista Gremio",
     "en": "This one is rank C.\nIt pays 2000 Jenny.\n",
-    "es": "Este encargo es rango C.\nPaga 2000 Jenny.\n"
+    "es": "Es de rango C.\nPaga 2000 Jenny.\n"
   },
   {
     "id": "S10_DLG_0240",
@@ -4094,7 +4094,7 @@
     "max_px_per_line": 224,
     "speaker": "Recepcionista Gremio",
     "en": "This one is rank C.\nIt pays 2500 Jenny.\n",
-    "es": "Este encargo es rango C.\nPaga 2500 Jenny.\n"
+    "es": "Es de rango C.\nPaga 2500 Jenny.\n"
   },
   {
     "id": "S10_DLG_0242",
@@ -4128,7 +4128,7 @@
     "max_px_per_line": 224,
     "speaker": "Recepcionista Gremio",
     "en": "This one is rank B.\nIt pays 3000 Jenny.\n",
-    "es": "Este encargo es rango B.\nPaga 3000 Jenny.\n"
+    "es": "Es de rango B.\nPaga 3000 Jenny.\n"
   },
   {
     "id": "S10_DLG_0244",
@@ -4162,7 +4162,7 @@
     "max_px_per_line": 224,
     "speaker": "Recepcionista Gremio",
     "en": "This one is rank A.\nIt pays 6000 Jenny.\n",
-    "es": "Este encargo es rango A.\nPaga 6000 Jenny.\n"
+    "es": "Es de rango A.\nPaga 6000 Jenny.\n"
   },
   {
     "id": "S10_DLG_0246",
@@ -4213,7 +4213,7 @@
     "max_px_per_line": 224,
     "speaker": "Recepcionista Gremio",
     "en": "This one is rank C.\nIt pays 3000 Jenny.\n",
-    "es": "Este encargo es rango C.\nPaga 3000 Jenny.\n"
+    "es": "Es de rango C.\nPaga 3000 Jenny.\n"
   },
   {
     "id": "S10_DLG_0249",
@@ -4247,7 +4247,7 @@
     "max_px_per_line": 224,
     "speaker": "Recepcionista Gremio",
     "en": "This one is rank B.\nIt pays 3500 Jenny.\n",
-    "es": "Este encargo es rango B.\nPaga 3500 Jenny.\n"
+    "es": "Es de rango B.\nPaga 3500 Jenny.\n"
   },
   {
     "id": "S10_DLG_0251",
@@ -4298,7 +4298,7 @@
     "max_px_per_line": 224,
     "speaker": "Recepcionista Gremio",
     "en": "This one is rank C.\nIt pays 3000 Jenny.\n",
-    "es": "Este encargo es rango C.\nPaga 3000 Jenny.\n"
+    "es": "Es de rango C.\nPaga 3000 Jenny.\n"
   },
   {
     "id": "S10_DLG_0254",
@@ -4332,7 +4332,7 @@
     "max_px_per_line": 224,
     "speaker": "Recepcionista Gremio",
     "en": "This one is rank C.\nIt pays 3000 Jenny.\n",
-    "es": "Este encargo es rango C.\nPaga 3000 Jenny.\n"
+    "es": "Es de rango C.\nPaga 3000 Jenny.\n"
   },
   {
     "id": "S10_DLG_0256",
@@ -4366,7 +4366,7 @@
     "max_px_per_line": 224,
     "speaker": "Recepcionista Gremio",
     "en": "This one is rank A.\nIt pays 5000 Jenny.\n",
-    "es": "Este encargo es rango A.\nPaga 5000 Jenny.\n"
+    "es": "Es de rango A.\nPaga 5000 Jenny.\n"
   },
   {
     "id": "S10_DLG_0258",
@@ -4400,7 +4400,7 @@
     "max_px_per_line": 224,
     "speaker": "Recepcionista Gremio",
     "en": "This one is rank D.\nIt pays 1500 Jenny.\n",
-    "es": "Este encargo es rango D.\nPaga 1500 Jenny.\n"
+    "es": "Es de rango D.\nPaga 1500 Jenny.\n"
   },
   {
     "id": "S10_DLG_0260",
@@ -4502,7 +4502,7 @@
     "max_px_per_line": 224,
     "speaker": "Recepcionista Gremio",
     "en": "Good luck out there!  \n",
-    "es": "¡Buena suerte allá!\n"
+    "es": "¡Mucha suerte!\n"
   },
   {
     "id": "S10_DLG_0266",
@@ -4570,7 +4570,7 @@
     "max_px_per_line": 246,
     "speaker": "Recepcionista Gremio",
     "en": "...Not enough. I can't put\nanother job your way until\nthe damages are paid.\n",
-    "es": "...No alcanza. No puedo\ndarte otro encargo hasta\nque pagues los daños.\n"
+    "es": "...No alcanza. Sin pagar\nla indemnización, no te\npuedo dar otro encargo.\n"
   },
   {
     "id": "S10_DLG_0270",
@@ -4587,7 +4587,7 @@
     "max_px_per_line": 237,
     "speaker": "Recepcionista Gremio",
     "en": "Pay it next time you're in.\n",
-    "es": "Págalo la próxima vez.\n"
+    "es": "Págalo cuando vuelvas.\n"
   },
   {
     "id": "S10_DLG_0271",
@@ -4672,7 +4672,7 @@
     "max_px_per_line": 224,
     "speaker": "Recepcionista Gremio",
     "en": "Not done yet?\nNo new job until\nyou finish it.\n",
-    "es": "¿Aún no terminas?\nSin nuevo encargo\nhasta que acabes.\n"
+    "es": "¿Aún no terminas?\nNo hay otro encargo\nhasta que acabes.\n"
   },
   {
     "id": "S10_DLG_0276",
@@ -4689,7 +4689,7 @@
     "max_px_per_line": 248,
     "speaker": "Recepcionista Gremio",
     "en": "...Looks like it went wrong.\nThe client is asking for\ndamages...\n",
-    "es": "...Parece que salió mal.\nEl cliente pide pago\npor daños...\n"
+    "es": "...Parece que salió\nmal. El cliente exige\nuna indemnización...\n"
   },
   {
     "id": "S10_DLG_0277",
@@ -4706,7 +4706,7 @@
     "max_px_per_line": 237,
     "speaker": "Recepcionista Gremio",
     "en": "Damages of 8000 Jenny.\nI'll be collecting that...\n",
-    "es": "Daños por 8000 Jenny.\nVoy a cobrártelos...\n"
+    "es": "Te cobraré 8000 Jenny\nde indemnización...\n"
   },
   {
     "id": "S10_DLG_0278",
@@ -4723,7 +4723,7 @@
     "max_px_per_line": 237,
     "speaker": "Recepcionista Gremio",
     "en": "Damages of 4000 Jenny.\nI'll be collecting that...\n",
-    "es": "Daños por 4000 Jenny.\nVoy a cobrártelos...\n"
+    "es": "Te cobraré 4000 Jenny\nde indemnización...\n"
   },
   {
     "id": "S10_DLG_0279",
@@ -4740,7 +4740,7 @@
     "max_px_per_line": 237,
     "speaker": "Recepcionista Gremio",
     "en": "Damages of 2000 Jenny.\nI'll be collecting that...\n",
-    "es": "Daños por 2000 Jenny.\nVoy a cobrártelos...\n"
+    "es": "Te cobraré 2000 Jenny\nde indemnización...\n"
   },
   {
     "id": "S10_DLG_0280",
@@ -4757,7 +4757,7 @@
     "max_px_per_line": 232,
     "speaker": "Recepcionista Gremio",
     "en": "Damages of 1000 Jenny.\nI'll be collecting that...\n",
-    "es": "Daños por 1000 Jenny.\nVoy a cobrártelos...\n"
+    "es": "Te cobraré 1000 Jenny\nde indemnización...\n"
   },
   {
     "id": "S10_DLG_0281",
@@ -4774,7 +4774,7 @@
     "max_px_per_line": 253,
     "speaker": "Recepcionista Gremio",
     "en": "Nothing for it. I can't   \n offer you another job until \n you pay.   \n",
-    "es": "No hay remedio. No puedo\ndarte otro encargo hasta\nque pagues.\n"
+    "es": "No puedo darte otro\nencargo hasta que pagues.\n"
   },
   {
     "id": "S10_DLG_0282",
@@ -4791,7 +4791,7 @@
     "max_px_per_line": 237,
     "speaker": "Recepcionista Gremio",
     "en": "Pay it next time you're in.\n",
-    "es": "Págalo la próxima vez.\n"
+    "es": "Págalo cuando vuelvas.\n"
   },
   {
     "id": "S10_DLG_0283",
@@ -4808,7 +4808,7 @@
     "max_px_per_line": 264,
     "speaker": "Recepcionista Gremio",
     "en": "Do take more care next time. \n",
-    "es": "Ten más cuidado la otra vez.\n"
+    "es": "Más cuidado la próxima vez.\n"
   },
   {
     "id": "S10_DLG_0284",
@@ -4825,7 +4825,7 @@
     "max_px_per_line": 224,
     "speaker": "Recepcionista Gremio",
     "en": "Come again.\n",
-    "es": "Vuelve.\n"
+    "es": "Nos vemos.\n"
   },
   {
     "id": "S10_DLG_0285",
@@ -4961,7 +4961,7 @@
     "max_px_per_line": 224,
     "speaker": "Recepcionista Gremio",
     "en": "Some funding for you.\n",
-    "es": "Unos fondos para ti.\n"
+    "es": "Algo para tus gastos.\n"
   },
   {
     "id": "S10_DLG_0293",
@@ -5063,7 +5063,7 @@
     "max_px_per_line": 228,
     "speaker": "ID_0037",
     "en": "Osu! A new face. This is\nthe Nen dojo.\n",
-    "es": "¡Osu! Alguien nuevo.\nEs el dojo de Nen.\n"
+    "es": "¡Osu! ¿Nuevo?\nEste es el Dojo de Nen."
   },
   {
     "id": "S10_DLG_0299",
@@ -5080,7 +5080,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0037",
     "en": "Here's how Nen\ntraining works.\n",
-    "es": "Así funciona\nentrenar el Nen.\n"
+    "es": "Así funciona el\nentrenamiento."
   },
   {
     "id": "S10_DLG_0300",
@@ -5097,7 +5097,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0037",
     "en": "Learning Nen takes NP.\n",
-    "es": "Aprender Nen usa PN.\n"
+    "es": "Aprender Nen exige PN."
   },
   {
     "id": "S10_DLG_0301",
@@ -5114,7 +5114,7 @@
     "max_px_per_line": 237,
     "speaker": "ID_0037",
     "en": "NP builds as you use Nen.\n",
-    "es": "Ganas PN al usar Nen.\n"
+    "es": "Ganas PN al usar Nen."
   },
   {
     "id": "S10_DLG_0302",
@@ -5131,7 +5131,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0037",
     "en": "The cost varies by\nperson,\n",
-    "es": "El costo varía por\npersona,\n"
+    "es": "El costo depende"
   },
   {
     "id": "S10_DLG_0303",
@@ -5148,7 +5148,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0037",
     "en": "by Nen affinity.\n",
-    "es": "según afinidad.\n"
+    "es": "de tu afinidad."
   },
   {
     "id": "S10_DLG_0304",
@@ -5165,7 +5165,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0037",
     "en": "Same affinity is cheap.\nFurther round the chart,\n",
-    "es": "Misma afinidad es barata.\nMás lejos en la tabla,\n"
+    "es": "Las de tu tipo cuestan\nmenos. A mayor distancia"
   },
   {
     "id": "S10_DLG_0305",
@@ -5182,7 +5182,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0037",
     "en": "the more NP it costs.\n",
-    "es": "más PN cuesta.\n"
+    "es": "en la tabla, más PN."
   },
   {
     "id": "S10_DLG_0306",
@@ -5199,7 +5199,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0037",
     "en": "Specialist Nen needs a\nSpecialist.\n",
-    "es": "Especialización:\nsolo Especialista.\n"
+    "es": "Especialización:\nsolo especialistas"
   },
   {
     "id": "S10_DLG_0307",
@@ -5216,7 +5216,7 @@
     "max_px_per_line": 238,
     "speaker": "ID_0037",
     "en": "Short on NP? No learning.\n",
-    "es": "¿Faltan PN? No aprendes.\n"
+    "es": "Sin PN no se aprende."
   },
   {
     "id": "S10_DLG_0308",
@@ -5250,7 +5250,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0037",
     "en": "Train more?\n",
-    "es": "¿Seguir más?\n"
+    "es": "¿Seguimos?"
   },
   {
     "id": "S10_DLG_0310",
@@ -5267,7 +5267,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0037",
     "en": "Who trains?\n",
-    "es": "¿Quién va?\n"
+    "es": "¿Quién va?"
   },
   {
     "id": "S10_DLG_0311",
@@ -5284,7 +5284,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0037",
     "en": "Nothing more to learn\nhere...\n",
-    "es": "Nada más que aprender\naquí...\n"
+    "es": "Ya aprendiste todo\naquí."
   },
   {
     "id": "S10_DLG_0312",
@@ -5301,7 +5301,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0037",
     "en": "Learn which Nen?\n",
-    "es": "¿Cuál aprendes?\n"
+    "es": "¿Qué técnica?"
   },
   {
     "id": "S10_DLG_0313",
@@ -5318,7 +5318,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0037",
     "en": "Short on NP.\n",
-    "es": "Faltan PN.\n"
+    "es": "Faltan PN."
   },
   {
     "id": "S10_DLG_0314",
@@ -5590,7 +5590,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0030",
     "en": "Welcome...\nOh? A new face, is it.\nI had best explain, then.\n",
-    "es": "Bienvenido...\n¿Oh? Una cara nueva.\nSerá mejor explicarle.\n"
+    "es": "Bienvenido...\n¿Es nuevo por aquí?\nSerá mejor explicarle.\n"
   },
   {
     "id": "S10_DLG_0330",
@@ -5692,7 +5692,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0030",
     "en": "Mind you, not if you are\nshort on Jenny.\n",
-    "es": "Eso sí, no si le falta\nJenny.\n"
+    "es": "Si le falta Jenny,\nno podrá.\n"
   },
   {
     "id": "S10_DLG_0336",
@@ -5930,7 +5930,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0030",
     "en": "Mind you, not if you are\nshort on Jenny.\n",
-    "es": "Eso sí, no si le falta\nJenny.\n"
+    "es": "Si le falta Jenny,\nno podrá.\n"
   },
   {
     "id": "S10_DLG_0350",
@@ -6032,7 +6032,7 @@
     "max_px_per_line": 237,
     "speaker": "ID_0030",
     "en": "Mind you, not if you are\nshort on either the Jenny\nor the item.\n",
-    "es": "Eso sí, no si le falta\nel Jenny o el objeto.\n"
+    "es": "Si le falta el objeto o no le\nalcanza, no se podrá.\n"
   },
   {
     "id": "S10_DLG_0356",
@@ -6253,7 +6253,7 @@
     "max_px_per_line": 271,
     "speaker": "ID_0030",
     "en": "That is about the whole of it.\n",
-    "es": "Eso es básicamente todo.\n"
+    "es": "Eso es todo.\n"
   },
   {
     "id": "S10_DLG_0369",
@@ -6865,7 +6865,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0030",
     "en": "Sorry, but I can't lend\nyou any more storage.\n",
-    "es": "Disculpe, no puedo\nalquilarle más almacén.\n"
+    "es": "Disculpe, no puedo\nalquilarle más almacenes.\n"
   },
   {
     "id": "S10_DLG_0405",
@@ -6882,7 +6882,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0030",
     "en": "Come again.\n",
-    "es": "Vuelva.\n"
+    "es": "Hasta luego.\n"
   },
   {
     "id": "S10_DLG_0406",
@@ -7018,7 +7018,7 @@
     "max_px_per_line": 252,
     "speaker": "Tendero/Herrería",
     "en": "Welcome... Oh? A new face.\n",
-    "es": "Bienvenido... ¿Cara nueva?\n"
+    "es": "Bienvenido. ¿Es nuevo?\n"
   },
   {
     "id": "S10_DLG_0414",

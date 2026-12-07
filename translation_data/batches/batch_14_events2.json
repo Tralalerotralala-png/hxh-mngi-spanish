@@ -473,7 +473,7 @@
     "max_px_per_line": 265,
     "speaker": "Leorio",
     "en": "Hm? A letter. Let us take it.\n Be a pain if it was poisoned\n or had a razor inside.  \n",
-    "es": "¿Mm? Una carta. Tomémosla.\nQué lío si tuviera veneno\no una navaja dentro.\n"
+    "es": "¿Mm? Una carta. Tomémosla.\nEspero que no tenga veneno\nni una navaja dentro.\n"
   },
   {
     "id": "EV903_0003",
@@ -881,7 +881,7 @@
     "max_px_per_line": 258,
     "speaker": "Kurapika",
     "en": "It seems the ruins on this\nisland hold traps no one can\nhandle alone.\n",
-    "es": "Parece que las ruinas de\nesta isla guardan trampas\nimposibles para uno solo.\n"
+    "es": "Parece que hay trampas\nen las ruinas que nadie\npuede superar solo.\n"
   },
   {
     "id": "EV906_0006",
@@ -1748,7 +1748,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0023",
     "en": "...Not that I know...\n",
-    "es": "...No que yo sepa...\n"
+    "es": "...Que yo sepa, no...\n"
   },
   {
     "id": "EV907_0039",
@@ -1782,7 +1782,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0023",
     "en": "...Not that I know...\n",
-    "es": "...No que yo sepa...\n"
+    "es": "...Que yo sepa, no...\n"
   },
   {
     "id": "EV907_0041",
@@ -1884,7 +1884,7 @@
     "max_px_per_line": 226,
     "speaker": "ID_0043",
     "en": "Find it and defuse it and\nyou win. How about it?\nSimple, no?\n",
-    "es": "Hállala y desactívala\npara ganar. ¿Qué tal?\n¿Simple, no?\n"
+    "es": "Si la encuentras\ny la desactivas,\nganas. Suena fácil, ¿no?\n"
   },
   {
     "id": "EV908_0004",
@@ -2513,7 +2513,7 @@
     "max_px_per_line": 255,
     "speaker": "ID_0041",
     "en": "I am not asking to join your\nparty. I will just walk along.\nGood luck out there.\n",
-    "es": "No pido unirme a tu equipo.\nSolo caminaré por ahí.\nBuena suerte.\n"
+    "es": "No te pido que me\nunas al grupo. Solo iré\na tu lado. Que te vaya bien.\n"
   },
   {
     "id": "EV912_0006",
@@ -2632,7 +2632,7 @@
     "max_px_per_line": 250,
     "speaker": "ID_0041",
     "en": "This switch is dangerous.\nYou had better stand back.\n",
-    "es": "Esta palanca es peligrosa.\nMejor hazte a un lado.\n"
+    "es": "Esta palanca es\npeligrosa. Mejor aléjate.\n"
   },
   {
     "id": "EV914_0005",
@@ -2802,7 +2802,7 @@
     "max_px_per_line": 260,
     "speaker": "Pokkle",
     "en": "I guess it's suspicious. But\nstart doubting things here\nand everything's suspicious.\n",
-    "es": "Supongo que es sospechoso.\nPero si empiezas a dudar,\naquí todo es sospechoso.\n"
+    "es": "Sí, es raro. Pero si te\npones a dudar, aquí todo\nparece sospechoso.\n"
   },
   {
     "id": "EV915_0007",
@@ -3295,7 +3295,7 @@
     "max_px_per_line": 224,
     "speaker": "Hisoka",
     "en": "Still, with you around...\nI'm in no mood to hunt\nas friends♠\n",
-    "es": "Aun así, contigo cerca...\nNo estoy de humor para\ncazar como amigos♠\n"
+    "es": "Pero contigo cerca...\nNo tengo ganas de cazar\nen equipo♠\n"
   },
   {
     "id": "EV919_0007",
@@ -3567,7 +3567,7 @@
     "max_px_per_line": 239,
     "speaker": "Hisoka",
     "en": "It feels strange to me,\nand that is exactly why it\nis so thrilling♠\n",
-    "es": "Se siente extraño, y justo\npor eso resulta tan\nemocionante♠\n"
+    "es": "Todo esto me resulta\nextraño. Por eso mismo\nme emociona tanto♠\n"
   },
   {
     "id": "EV919_0023",

@@ -269,7 +269,7 @@
     "max_px_per_line": 252,
     "speaker": "Tabernero",
     "en": "Welcome... Oh? A new face.\n",
-    "es": "Bienvenido... ¿Cara nueva?\n"
+    "es": "Bienvenido. ¿Es nuevo?\n"
   },
   {
     "id": "S10_DLG_0452",
@@ -388,7 +388,7 @@
     "max_px_per_line": 224,
     "speaker": "Tabernero",
     "en": "Oh? You don't seem to\nhave any Jenny on you.\n",
-    "es": "¿Oh? Parece que no\ntrae Jenny encima.\n"
+    "es": "¿Eh? Parece\nque no trae Jenny.\n"
   },
   {
     "id": "S10_DLG_0459",
@@ -2615,7 +2615,7 @@
     "max_px_per_line": 225,
     "speaker": "ID_0036",
     "en": "Oh? A new face. This is\nthe Nen dojo.\n",
-    "es": "¿Oh? Cara nueva. Es\nel dojo de Nen.\n"
+    "es": "¿Eres nuevo?\nEste es el Dojo de Nen."
   },
   {
     "id": "S10_DLG_0590",
@@ -2632,7 +2632,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0036",
     "en": "Here's how Nen\ntraining works.\n",
-    "es": "Así es el entreno\nde Nen.\n"
+    "es": "Así funciona el\nentrenamiento."
   },
   {
     "id": "S10_DLG_0591",
@@ -2649,7 +2649,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0036",
     "en": "Learning Nen takes NP.\n",
-    "es": "Aprender Nen pide PN.\n"
+    "es": "Aprender Nen exige PN."
   },
   {
     "id": "S10_DLG_0592",
@@ -2666,7 +2666,7 @@
     "max_px_per_line": 237,
     "speaker": "ID_0036",
     "en": "NP builds as you use Nen.\n",
-    "es": "Ganas PN al usar el Nen.\n"
+    "es": "Ganas PN al usar Nen."
   },
   {
     "id": "S10_DLG_0593",
@@ -2683,7 +2683,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0036",
     "en": "The cost varies by\nperson,\n",
-    "es": "El costo varía\npor persona,\n"
+    "es": "El costo depende"
   },
   {
     "id": "S10_DLG_0594",
@@ -2700,7 +2700,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0036",
     "en": "by Nen affinity.\n",
-    "es": "por tu afinidad.\n"
+    "es": "de tu afinidad."
   },
   {
     "id": "S10_DLG_0595",
@@ -2717,7 +2717,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0036",
     "en": "Same affinity is cheap.\nFurther round the chart,\n",
-    "es": "Tu afinidad sale barata.\nAl alejarte en la tabla,\n"
+    "es": "Las de tu tipo cuestan\nmenos. A mayor distancia"
   },
   {
     "id": "S10_DLG_0596",
@@ -2734,7 +2734,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0036",
     "en": "the more NP it costs.\n",
-    "es": "cuesta más PN.\n"
+    "es": "en la tabla, más PN."
   },
   {
     "id": "S10_DLG_0597",
@@ -2751,7 +2751,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0036",
     "en": "Specialist Nen needs a\nSpecialist.\n",
-    "es": "Solo un Especialista\nusa ese Nen.\n"
+    "es": "Especialización:\nsolo especialistas"
   },
   {
     "id": "S10_DLG_0598",
@@ -2768,7 +2768,7 @@
     "max_px_per_line": 238,
     "speaker": "ID_0036",
     "en": "Short on NP? No learning.\n",
-    "es": "¿Sin PN? No hay técnica.\n"
+    "es": "Sin PN no se aprende."
   },
   {
     "id": "S10_DLG_0599",
@@ -2802,7 +2802,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0036",
     "en": "Train more?\n",
-    "es": "¿Seguir?\n"
+    "es": "¿Seguimos?"
   },
   {
     "id": "S10_DLG_0601",
@@ -2819,7 +2819,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0036",
     "en": "Who trains?\n",
-    "es": "¿Quién?\n"
+    "es": "¿Quién va?"
   },
   {
     "id": "S10_DLG_0602",
@@ -2836,7 +2836,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0036",
     "en": "Nothing more to learn\nhere...\n",
-    "es": "Nada más que\naprender aquí...\n"
+    "es": "Ya aprendiste todo\naquí."
   },
   {
     "id": "S10_DLG_0603",
@@ -2853,7 +2853,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0036",
     "en": "Learn which Nen?\n",
-    "es": "¿Qué Nen?\n"
+    "es": "¿Qué técnica?"
   },
   {
     "id": "S10_DLG_0604",
@@ -2870,7 +2870,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0036",
     "en": "Short on NP.\n",
-    "es": "Faltan PN.\n"
+    "es": "Faltan PN."
   },
   {
     "id": "S10_DLG_0605",
@@ -3142,7 +3142,7 @@
     "max_px_per_line": 228,
     "speaker": "Maestro de Dojo",
     "en": "Osu! A new face. This is\nthe Nen dojo.\n",
-    "es": "¡Osu! Cara nueva. Es\nel dojo de Nen.\n"
+    "es": "¡Osu! ¿Nuevo?\nEste es el Dojo de Nen."
   },
   {
     "id": "S10_DLG_0621",
@@ -3159,7 +3159,7 @@
     "max_px_per_line": 224,
     "speaker": "Maestro de Dojo",
     "en": "Here's how Nen\ntraining works.\n",
-    "es": "Así es el entreno\nde Nen.\n"
+    "es": "Así funciona el\nentrenamiento."
   },
   {
     "id": "S10_DLG_0622",
@@ -3176,7 +3176,7 @@
     "max_px_per_line": 224,
     "speaker": "Maestro de Dojo",
     "en": "Learning Nen takes NP.\n",
-    "es": "Aprender Nen pide PN.\n"
+    "es": "Aprender Nen exige PN."
   },
   {
     "id": "S10_DLG_0623",
@@ -3193,7 +3193,7 @@
     "max_px_per_line": 237,
     "speaker": "Maestro de Dojo",
     "en": "NP builds as you use Nen.\n",
-    "es": "Ganas PN al usar el Nen.\n"
+    "es": "Ganas PN al usar Nen."
   },
   {
     "id": "S10_DLG_0624",
@@ -3210,7 +3210,7 @@
     "max_px_per_line": 224,
     "speaker": "Maestro de Dojo",
     "en": "The cost varies by\nperson,\n",
-    "es": "El costo varía\npor persona,\n"
+    "es": "El costo depende"
   },
   {
     "id": "S10_DLG_0625",
@@ -3227,7 +3227,7 @@
     "max_px_per_line": 224,
     "speaker": "Maestro de Dojo",
     "en": "by Nen affinity.\n",
-    "es": "por tu afinidad.\n"
+    "es": "de tu afinidad."
   },
   {
     "id": "S10_DLG_0626",
@@ -3244,7 +3244,7 @@
     "max_px_per_line": 224,
     "speaker": "Maestro de Dojo",
     "en": "Same affinity is cheap.\nFurther round the chart,\n",
-    "es": "Tu afinidad sale barata.\nAl alejarte en la tabla,\n"
+    "es": "Las de tu tipo cuestan\nmenos. A mayor distancia"
   },
   {
     "id": "S10_DLG_0627",
@@ -3261,7 +3261,7 @@
     "max_px_per_line": 224,
     "speaker": "Maestro de Dojo",
     "en": "the more NP it costs.\n",
-    "es": "cuesta más PN.\n"
+    "es": "en la tabla, más PN."
   },
   {
     "id": "S10_DLG_0628",
@@ -3278,7 +3278,7 @@
     "max_px_per_line": 224,
     "speaker": "Maestro de Dojo",
     "en": "Specialist Nen needs a\nSpecialist.\n",
-    "es": "Solo un Especialista\nusa ese Nen.\n"
+    "es": "Especialización:\nsolo especialistas"
   },
   {
     "id": "S10_DLG_0629",
@@ -3295,7 +3295,7 @@
     "max_px_per_line": 238,
     "speaker": "Maestro de Dojo",
     "en": "Short on NP? No learning.\n",
-    "es": "¿Sin PN? No hay técnica.\n"
+    "es": "Sin PN no se aprende."
   },
   {
     "id": "S10_DLG_0630",
@@ -3329,7 +3329,7 @@
     "max_px_per_line": 224,
     "speaker": "Maestro de Dojo",
     "en": "Train more?\n",
-    "es": "¿Seguir?\n"
+    "es": "¿Seguimos?"
   },
   {
     "id": "S10_DLG_0632",
@@ -3346,7 +3346,7 @@
     "max_px_per_line": 224,
     "speaker": "Maestro de Dojo",
     "en": "Who trains?\n",
-    "es": "¿Quién?\n"
+    "es": "¿Quién va?"
   },
   {
     "id": "S10_DLG_0633",
@@ -3363,7 +3363,7 @@
     "max_px_per_line": 224,
     "speaker": "Maestro de Dojo",
     "en": "Nothing more to learn\nhere...\n",
-    "es": "Nada más que\naprender aquí...\n"
+    "es": "Ya aprendiste todo\naquí."
   },
   {
     "id": "S10_DLG_0634",
@@ -3380,7 +3380,7 @@
     "max_px_per_line": 224,
     "speaker": "Maestro de Dojo",
     "en": "Learn which Nen?\n",
-    "es": "¿Qué Nen?\n"
+    "es": "¿Qué técnica?"
   },
   {
     "id": "S10_DLG_0635",
@@ -3397,7 +3397,7 @@
     "max_px_per_line": 224,
     "speaker": "Maestro de Dojo",
     "en": "Short on NP.\n",
-    "es": "Faltan PN.\n"
+    "es": "Faltan PN."
   },
   {
     "id": "S10_DLG_0636",
@@ -3686,7 +3686,7 @@
     "max_px_per_line": 267,
     "speaker": "ID_0033",
     "en": "Oh? A new face.\nLet me run through what you\ncan do at the tavern.\n",
-    "es": "¿Oh? Una cara nueva.\nTe explico lo que puedes\nhacer en la taberna.\n"
+    "es": "¿Eres nuevo por aquí?\nTe explico lo que puedes\nhacer en la taberna.\n"
   },
   {
     "id": "S10_DLG_0653",
@@ -4536,7 +4536,7 @@
     "max_px_per_line": 246,
     "speaker": "ID_0033",
     "en": "Looks like there is nobody\nhere to take along.\n",
-    "es": "Parece que no hay nadie\npara llevarte ahora.\n"
+    "es": "Parece que no hay nadie\nque pueda acompañarte.\n"
   },
   {
     "id": "S10_DLG_0703",
@@ -4570,7 +4570,7 @@
     "max_px_per_line": 232,
     "speaker": "ID_0031",
     "en": "Welcome...\nOh? A new face.\nI will run through it, then.\n",
-    "es": "Bienvenido...\n¿Oh? Una cara nueva.\nTe lo explicaré.\n"
+    "es": "Bienvenido...\n¿Eres nuevo por aquí?\nTe lo explicaré.\n"
   },
   {
     "id": "S10_DLG_0705",
@@ -5199,7 +5199,7 @@
     "max_px_per_line": 243,
     "speaker": "ID_0031",
     "en": "I will throw in one storage\nfree this time.\n",
-    "es": "Esta vez te regalo un\nalmacén gratis.\n"
+    "es": "Esta vez te presto\nun almacén sin costo.\n"
   },
   {
     "id": "S10_DLG_0742",
@@ -5981,7 +5981,7 @@
     "max_px_per_line": 267,
     "speaker": "ID_0034",
     "en": "Oh? A new face, I think.\nLet me run through what you\ncan do at the tavern.\n",
-    "es": "¿Oh? Una cara nueva.\nPermítame explicarle qué\npuede hacer en la taberna.\n"
+    "es": "¿Es nuevo por aquí?\nPermítame explicarle qué\npuede hacer en la taberna.\n"
   },
   {
     "id": "S10_DLG_0788",
@@ -6423,7 +6423,7 @@
     "max_px_per_line": 241,
     "speaker": "ID_0034",
     "en": "Oh? It seems you have no\nJenny with you.\n",
-    "es": "¿Oh? Parece que no trae\nJenny consigo.\n"
+    "es": "¿Eh? Parece\nque no trae Jenny.\n"
   },
   {
     "id": "S10_DLG_0814",
@@ -6610,7 +6610,7 @@
     "max_px_per_line": 265,
     "speaker": "ID_0034",
     "en": "I recall a regular, an\napothecary, posting a job to\nlook into someone missing.\n",
-    "es": "Recuerdo que un habitual,\nboticario, pidió indagar\npor alguien perdido.\n"
+    "es": "Un cliente habitual,\nel boticario, pidió\nque buscaran a alguien.\n"
   },
   {
     "id": "S10_DLG_0825",
@@ -6899,7 +6899,7 @@
     "max_px_per_line": 233,
     "speaker": "Killua",
     "en": "Hah. No good. You've got\nthat same clueless look\nI do.\n",
-    "es": "Ja. Ni modo. Tienes esa\nmisma cara de perdido\nque yo.\n"
+    "es": "Ja. Se te ve tan\nperdido como a mí.\n"
   },
   {
     "id": "S10_DLG_0842",
@@ -7018,7 +7018,7 @@
     "max_px_per_line": 248,
     "speaker": "Posadero/Aguas Termales",
     "en": "By the way, how you came\nto this island... Haa,\nyou don't recall either?\n",
-    "es": "Por cierto, cómo llegó a\nesta isla... Ajá, usted\ntampoco lo recuerda.\n"
+    "es": "Por cierto, ¿recuerda cómo\nllegó a la isla?...\nAh, usted tampoco.\n"
   },
   {
     "id": "S10_DLG_0849",
@@ -7035,7 +7035,7 @@
     "max_px_per_line": 230,
     "speaker": "Posadero/Aguas Termales",
     "en": "Truth is, lately a lot of\npeople who arrive here\nhave lost their memories.\n",
-    "es": "La verdad, últimamente\nmuchos de los que llegan\npierden la memoria.\n"
+    "es": "La verdad es que muchos\nllegan aquí sin memoria.\n"
   },
   {
     "id": "S10_DLG_0850",
@@ -7171,7 +7171,7 @@
     "max_px_per_line": 266,
     "speaker": "Posadero/Aguas Termales",
     "en": "Honestly, we know next to\nnothing. What we understand\nis by far the smaller part.\n",
-    "es": "La verdad, casi no sabemos\nnada. Lo que entendemos es\napenas una mínima parte.\n"
+    "es": "La verdad es que apenas\nsabemos una mínima parte.\n"
   },
   {
     "id": "S10_DLG_0858",
@@ -7256,7 +7256,7 @@
     "max_px_per_line": 224,
     "speaker": "Posadero/Aguas Termales",
     "en": "Please clear the Yuni\nPlains first. Our advice\ncomes after that.\n",
-    "es": "Supere primero las\nLlanuras de Yuni. Luego\nle daremos consejos.\n"
+    "es": "Supere primero las\nLlanuras de Yuni. Luego\nle daremos asesoría.\n"
   },
   {
     "id": "S10_DLG_0863",
@@ -7290,7 +7290,7 @@
     "max_px_per_line": 224,
     "speaker": "Posadero/Aguas Termales",
     "en": "Please clear the Yuni\nPlains first. Our advice\ncomes after that.\n",
-    "es": "Supere primero las\nLlanuras de Yuni. Luego\nle daremos consejos.\n"
+    "es": "Supere primero las\nLlanuras de Yuni. Luego\nle daremos asesoría.\n"
   },
   {
     "id": "S10_DLG_0865",

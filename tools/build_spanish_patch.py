@@ -34,6 +34,7 @@ if str(TOOLS_DIR) not in sys.path:
 
 import extract_iso
 import patch_spanish_font as psf
+from patch_title_menu import ATLASES, patch_title_menu
 import rebuild_iso
 import record_codec as rc
 import reinsert_all_text as rein
@@ -358,14 +359,16 @@ def build_and_verify(args: argparse.Namespace) -> dict:
     arc_font_patched = bytearray(arc_eng)
     arc_font_patched[s2_off : s2_off + s2_sz] = slot2_patched
 
+    patch_title_menu(arc_font_patched, eng_members[32], args.preview_dir)
+
     # Step 2: Reinsert all 17 Spanish translation batches
     exe_final, arc_final, stats = rein.apply_batches(
         exe_font_patched, bytes(arc_font_patched), args.batches_dir, use_english=False
     )
     if stats["overflows"]:
         raise RuntimeError(f"Reinsertion overflows: {stats['overflows'][:10]}")
-    if stats["patched"] != stats["total"] or stats["total"] != 5579:
-        raise RuntimeError(f"Expected 5579/5579 patched, got {stats['patched']}/{stats['total']}")
+    if stats["patched"] != stats["total"] or stats["total"] != 5582:
+        raise RuntimeError(f"Expected 5582/5582 patched, got {stats['patched']}/{stats['total']}")
     print(
         f"[BUILD] Reinserted {stats['patched']}/{stats['total']} entries "
         f"(overflows=0, max_pad_words={stats['max_pad_words']})"
@@ -431,6 +434,13 @@ def build_and_verify(args: argparse.Namespace) -> dict:
         if rt_members != eng_members:
             raise AssertionError("FILE.ARC directory table changed vs English v1.1 baseline!")
         print(f"[VERIFY] FILE.ARC directory intact ({len(rt_members)} members)")
+        title_offset = rt_members[32][0]
+        for offset, size, _, _ in ATLASES:
+            start = title_offset + offset
+            end = start + size
+            if rt_arc[start:end] != arc_final[start:end] or rt_arc[start:end] == arc_eng[start:end]:
+                raise AssertionError(f"Title texture did not survive rebuild at Slot 32 +0x{offset:X}")
+        print("[VERIFY] Both Spanish title textures survived the disc round-trip")
 
         orig_members = rein.load_arc_members(arc_orig)
         os2_off, os2_sz = orig_members[2]

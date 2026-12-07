@@ -74,7 +74,7 @@
     "offset": 3174,
     "cap_bytes": 38,
     "orig_mode": "single-16bit",
-    "allow_packed": false,
+    "allow_packed": true,
     "trailing_nl": false,
     "is_choice": false,
     "max_lines": 2,
@@ -82,7 +82,7 @@
     "max_px_per_line": 160,
     "speaker": "",
     "en": "Lastly\nNen affinity",
-    "es": "Al fin\nAfinidad"
+    "es": "Por último,\nAfinidad de Nen"
   },
   {
     "id": "S8_UI_0006",
@@ -244,7 +244,7 @@
     "offset": 18748,
     "cap_bytes": 42,
     "orig_mode": "single-16bit",
-    "allow_packed": false,
+    "allow_packed": true,
     "trailing_nl": false,
     "is_choice": false,
     "max_lines": 2,
@@ -252,7 +252,7 @@
     "max_px_per_line": 160,
     "speaker": "",
     "en": "Lastly,\nNen affinity",
-    "es": "Al final,\nTipo de Nen"
+    "es": "Por último,\nAfinidad de Nen"
   },
   {
     "id": "S8_END_0008",
@@ -847,7 +847,7 @@
     "max_px_per_line": 224,
     "speaker": "",
     "en": "What matters is building\nstrength. \n",
-    "es": "Lo vital es ganar\nfuerza."
+    "es": "Lo que importa\nes ganar fuerza."
   },
   {
     "id": "S9_R6_0018",
@@ -881,7 +881,7 @@
     "max_px_per_line": 250,
     "speaker": "",
     "en": "But in straining for realism,\nhe never wholly replaced\ntheir true selves.     \n",
-    "es": "Pero al forzar el realismo,\nno reemplazó del todo sus\nverdaderos seres."
+    "es": "Pero por más que intentó\nimitarlos, nunca logró\nborrar del todo quiénes eran."
   },
   {
     "id": "S9_R6_0020",
@@ -1238,7 +1238,7 @@
     "max_px_per_line": 240,
     "speaker": "",
     "en": "What? I can't move...?\nIs the magnetic field bad?\n",
-    "es": "¿Qué? ¿No me muevo...?\n¿Es el campo magnético?"
+    "es": "¿No puedo moverme...?\n¿El campo magnético?"
   },
   {
     "id": "S9_R6_0041",

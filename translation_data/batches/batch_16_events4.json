@@ -14,7 +14,7 @@
     "max_px_per_line": 224,
     "speaker": "Pokkle",
     "en": "This room is covered in\nvines, it seems...\n",
-    "es": "Esta sala se ve cubierta\nde lianas...\n"
+    "es": "Parece que hay lianas\npor toda la sala...\n"
   },
   {
     "id": "EV951_0002",
@@ -31,7 +31,7 @@
     "max_px_per_line": 224,
     "speaker": "Narrador/Otro",
     "en": "This room is covered in\nvines, it seems...\n",
-    "es": "Esta sala se ve cubierta\nde lianas...\n"
+    "es": "Parece que hay lianas\npor toda la sala...\n"
   },
   {
     "id": "EV951_0003",
@@ -337,7 +337,7 @@
     "max_px_per_line": 271,
     "speaker": "Menchi",
     "en": "I'm Menchi. A Gourmet Hunter.\n",
-    "es": "Soy Menchi, Hunter Gourmet.\n"
+    "es": "Soy Menchi, cazadora gourmet.\n"
   },
   {
     "id": "EV952_0008",
@@ -694,7 +694,7 @@
     "max_px_per_line": 267,
     "speaker": "Menchi",
     "en": "Right? Right? So now I want\nit so bad I can't stand it...\n",
-    "es": "¿Verdad? ¿Verdad? Y ahora\nla quiero tanto que no me\naguanto...\n"
+    "es": "¿A que sí? Ahora\nse me antoja tanto\nque ya no aguanto...\n"
   },
   {
     "id": "EV953_0005",
@@ -830,7 +830,7 @@
     "max_px_per_line": 237,
     "speaker": "Menchi",
     "en": "Well, this is goodbye. I've\ngot to hurry and make my\ntempura!\n",
-    "es": "Bueno, me despido. ¡Debo\napurarme a preparar mi\ntempura!\n"
+    "es": "Bueno, me voy.\n¡Tengo que preparar mi\ntempura cuanto antes!\n"
   },
   {
     "id": "EV954_0004",
@@ -864,7 +864,7 @@
     "max_px_per_line": 224,
     "speaker": "Menchi",
     "en": "Ah... I've finally found it!\nThis is it, this is what I\nwanted!\n",
-    "es": "Ah... ¡Al fin la encontré!\n¡Es esta, justo lo que\nbuscaba!\n"
+    "es": "Ah... ¡Finalmente\nla encontré!\n¡Es esta, justo lo que\nbuscaba!\n"
   },
   {
     "id": "EV954_0006",
@@ -1289,7 +1289,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0020",
     "en": "Like I said, there are\nplaces you can't reach\nalone.\n",
-    "es": "Como dije, hay lugares a\nlos que no se puede\nllegar solo.\n"
+    "es": "Ya te dije que hay\nlugares a los que no\npuedes llegar solo.\n"
   },
   {
     "id": "EV960_0010",
@@ -1340,7 +1340,7 @@
     "max_px_per_line": 244,
     "speaker": "ID_0020",
     "en": "Ah, good. I was wondering\nwhat I'd do if you said no.\n",
-    "es": "Ah, qué bien. Pensaba qué\nharía si decías que no.\n"
+    "es": "Qué bien. Me preguntaba\nqué haría si decías que no.\n"
   },
   {
     "id": "EV960_0013",
@@ -1544,7 +1544,7 @@
     "max_px_per_line": 244,
     "speaker": "Hisoka",
     "en": "Stepping on this one does\nnot seem to do anything.\n",
-    "es": "Parece que pisar este\nno hace nada.\n"
+    "es": "Pisar este no parece\nactivar nada.\n"
   },
   {
     "id": "EV962_0004",
@@ -2326,7 +2326,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0023",
     "en": "...Not that I know...\n",
-    "es": "...No que yo sepa...\n"
+    "es": "...Que yo sepa, no...\n"
   },
   {
     "id": "EV967_0018",
@@ -2734,7 +2734,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_0023",
     "en": "...Not that I know...\n",
-    "es": "...No que yo sepa...\n"
+    "es": "...Que yo sepa, no...\n"
   },
   {
     "id": "EV967_0042",

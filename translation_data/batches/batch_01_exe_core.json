@@ -547,15 +547,15 @@
     "offset": 213616,
     "cap_bytes": 12,
     "orig_mode": "single-16bit",
-    "allow_packed": false,
+    "allow_packed": true,
     "trailing_nl": false,
     "is_choice": false,
     "max_lines": 1,
-    "max_chars_per_line": 6,
+    "max_chars_per_line": 7,
     "max_px_per_line": 160,
     "speaker": "",
     "en": "Tavern",
-    "es": "Taber."
+    "es": "Taberna"
   },
   {
     "id": "EXE_POOL_0015",
@@ -776,7 +776,7 @@
     "max_px_per_line": 232,
     "speaker": "Kastro",
     "en": "Solving this island seems\nbeyond a single man.\n",
-    "es": "Esta isla parece ser\ndemasiado para un solo\nhombre."
+    "es": "Resolver el misterio de\nesta isla parece demasiado\npara una sola persona."
   },
   {
     "id": "EXE_POOL_0028",
@@ -844,7 +844,7 @@
     "max_px_per_line": 191,
     "speaker": "Kastro",
     "en": "Nothing but riddles I\ncan't solve...\n",
-    "es": "Solo acertijos sin\nsolución..."
+    "es": "Solo acertijos\nque no resuelvo..."
   },
   {
     "id": "EXE_POOL_0032",
@@ -980,7 +980,7 @@
     "max_px_per_line": 225,
     "speaker": "Killua",
     "en": "If Gon's out, I'm out too.\nI'll be at the port town\ntavern. Ask me again.      \n",
-    "es": "Si Gon se va, yo también\nme voy. ¡Nos vemos!"
+    "es": "Si Gon se va, yo también.\nBúscame en la taberna\ndel puerto."
   },
   {
     "id": "EXE_ALLY_0008",
@@ -1762,7 +1762,7 @@
     "max_px_per_line": 250,
     "speaker": "Squala",
     "en": "The child's name is Mayu. If\nyou find her, will you bring\nher back here to me?  \n",
-    "es": "Se llama Mayu. Si la\nencuentras, ¿podrías\ntraerla de vuelta aquí?"
+    "es": "La niña se llama Mayu.\nSi la encuentras,\n¿podrías traérmela aquí?"
   },
   {
     "id": "EXE_SQUALA_0007",
@@ -2102,7 +2102,7 @@
     "max_px_per_line": 224,
     "speaker": "Mayu",
     "en": "Mayu wants to go home\nsoon...    \n",
-    "es": "Mayu ya se quiere ir a\ncasa..."
+    "es": "Mayu quiere irse\na casa pronto..."
   },
   {
     "id": "EXE_SQUALA_0027",
@@ -2136,7 +2136,7 @@
     "max_px_per_line": 245,
     "speaker": "Squala",
     "en": "Still no sign of Mayu?\nShe must be somewhere in\nthe Ruined City.  \n",
-    "es": "¿Sin rastro de Mayu?\nDebe estar en la Ciudad\nen Ruinas."
+    "es": "¿Sigues sin encontrar\na Mayu? Debe estar\nen la Ciudad en Ruinas."
   },
   {
     "id": "EXE_SQUALA_0029",

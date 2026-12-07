@@ -1017,7 +1017,7 @@
     "max_px_per_line": 224,
     "speaker": "Gon",
     "en": "Something's definitely\nwrong...\n",
-    "es": "Definitivamente algo\nanda mal...\n"
+    "es": "Algo anda muy mal...\n"
   },
   {
     "id": "EV973_0004",
@@ -1969,7 +1969,7 @@
     "max_px_per_line": 224,
     "speaker": "Zushi",
     "en": "I've had enough, sir...\n",
-    "es": "Ya tuve suficiente,\nseñor...\n"
+    "es": "Ya no aguanto\nmás, señor...\n"
   },
   {
     "id": "EV976_0001",
@@ -2445,7 +2445,7 @@
     "max_px_per_line": 225,
     "speaker": "Killua",
     "en": "Man, this makes me sick.\n",
-    "es": "Uf, esto me da náuseas.\n"
+    "es": "Uf, esto me da asco.\n"
   },
   {
     "id": "EV977_0007",
@@ -2462,7 +2462,7 @@
     "max_px_per_line": 225,
     "speaker": "Pokkle",
     "en": "Man, this makes me sick.\n",
-    "es": "Uf, esto me da náuseas.\n"
+    "es": "Uf, esto me da asco.\n"
   },
   {
     "id": "EV977_0008",
@@ -2479,7 +2479,7 @@
     "max_px_per_line": 225,
     "speaker": "Hanzo",
     "en": "Man, this makes me sick.\n",
-    "es": "Uf, esto me da náuseas.\n"
+    "es": "Uf, esto me da asco.\n"
   },
   {
     "id": "EV977_0009",
@@ -2802,7 +2802,7 @@
     "max_px_per_line": 272,
     "speaker": "ID_003F",
     "en": "Of course, my company going\nunder was a miscalculation.\nSo I built this place...\n",
-    "es": "Claro, la quiebra de mi\nempresa fue un mal cálculo.\nAsí que creé este lugar...\n"
+    "es": "No contaba con que mi\nempresa quebrara. Así\nque construí este lugar...\n"
   },
   {
     "id": "EV978_0005",
@@ -2819,7 +2819,7 @@
     "max_px_per_line": 249,
     "speaker": "ID_003F",
     "en": "The idea came from Greed\nIsland, the talk of the day...\n",
-    "es": "La idea vino de Greed\nIsland, en boca de todos...\n"
+    "es": "Me inspiré en Greed Island,\nen boca de todos...\n"
   },
   {
     "id": "EV978_0006",
@@ -2853,7 +2853,7 @@
     "max_px_per_line": 231,
     "speaker": "ID_003F",
     "en": "But it is such fun... Nen\nusers of every kind are\nfooled into coming here...\n",
-    "es": "Pero es tan divertido...\nUsuarios de Nen de todo\ntipo caen y vienen aquí...\n"
+    "es": "Pero es divertido...\nUsuarios de Nen de todo\ntipo caen en la trampa...\n"
   },
   {
     "id": "EV978_0008",
@@ -2870,7 +2870,7 @@
     "max_px_per_line": 244,
     "speaker": "ID_003F",
     "en": "They would be trouble if\nthey ran wild, so as I draw\nthem in...\n",
-    "es": "Serían un problema si se\ndescontrolan, así que al\natraerlos...\n"
+    "es": "Si se descontrolaran, darían\nproblemas.\nPor eso, al atraerlos...\n"
   },
   {
     "id": "EV978_0009",
@@ -2887,7 +2887,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_003F",
     "en": "I adjust their memories\na little...\n",
-    "es": "Les ajusto un poco\nlos recuerdos...\n"
+    "es": "Les altero un poco\nlos recuerdos...\n"
   },
   {
     "id": "EV978_0010",
@@ -2904,7 +2904,7 @@
     "max_px_per_line": 246,
     "speaker": "ID_003F",
     "en": "And from those memories I\nrebuild all sorts of people\nas well...\n",
-    "es": "Y con esos recuerdos\nreconstruyo además a\ntoda clase de gente...\n"
+    "es": "También uso sus recuerdos\npara recrear a toda\nclase de gente...\n"
   },
   {
     "id": "EV978_0011",
@@ -2921,7 +2921,7 @@
     "max_px_per_line": 256,
     "speaker": "ID_003F",
     "en": "Keeps it fresh, does it not?\nThe island is always full\nof newcomers...\n",
-    "es": "No aburre, ¿verdad?\nLa isla siempre está\nllena de caras nuevas...\n"
+    "es": "Así no me aburro, ¿verdad?\nSiempre llegan jugadores\nnuevos a la isla...\n"
   },
   {
     "id": "EV978_0012",
@@ -2972,7 +2972,7 @@
     "max_px_per_line": 236,
     "speaker": "Narrador/Otro",
     "en": "So it was a fake after all.\n",
-    "es": "Al final sí era una farsa.\n"
+    "es": "Así que sí era una farsa.\n"
   },
   {
     "id": "EV978_0015",
@@ -3040,7 +3040,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_003F",
     "en": "First I shall defeat you,\nand then adjust your\nmemories once more...\n",
-    "es": "Primero los derrotaré\ny luego ajustaré sus\nrecuerdos otra vez...\n"
+    "es": "Primero los derrotaré.\nLuego volveré a alterar\nsus recuerdos...\n"
   },
   {
     "id": "EV978_0019",
@@ -3057,7 +3057,7 @@
     "max_px_per_line": 231,
     "speaker": "ID_003F",
     "en": "And you will serve as my\npawns on this island!\n",
-    "es": "¡Y servirán como mis\npeones en esta isla!\n"
+    "es": "¡Y serán mis peones\nen esta isla!\n"
   },
   {
     "id": "EV978_0020",
@@ -3091,7 +3091,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_003F",
     "en": "Unforeseen, but... I have\nnot lost...\n",
-    "es": "Imprevisto, pero...\nno he perdido...\n"
+    "es": "No lo esperaba,\npero... no he perdido.\n"
   },
   {
     "id": "EV978_0022",
@@ -3159,7 +3159,7 @@
     "max_px_per_line": 231,
     "speaker": "ID_003F",
     "en": "Back again, and none the\nwiser...\n",
-    "es": "De vuelta y sin\naprender nada...\n"
+    "es": "Y volverán\nsin recordar nada...\n"
   },
   {
     "id": "EV978_0026",
@@ -3176,7 +3176,7 @@
     "max_px_per_line": 253,
     "speaker": "ID_003F",
     "en": "Some strange power seems\nto be at work in you...\n",
-    "es": "Un poder extraño parece\nactuar en ustedes...\n"
+    "es": "Parece que un poder\nextraño actúa en ustedes...\n"
   },
   {
     "id": "EV978_0027",
@@ -3295,7 +3295,7 @@
     "max_px_per_line": 269,
     "speaker": "ID_003F",
     "en": "Heh heh heh... Now then,\nlet me adjust your memories...\n",
-    "es": "Je, je, je... Ahora bien,\najustaré sus recuerdos...\n"
+    "es": "Je, je, je... Ahora voy\na alterar sus recuerdos...\n"
   },
   {
     "id": "EV978_0034",
@@ -3363,7 +3363,7 @@
     "max_px_per_line": 224,
     "speaker": "Ponzu",
     "en": "Edmond?! Not Kleido?\n",
-    "es": "¿Edmond? ¿No Kleido?\n"
+    "es": "¿Edmond? ¿Y Kleido?\n"
   },
   {
     "id": "EV978_0038",
@@ -3431,7 +3431,7 @@
     "max_px_per_line": 224,
     "speaker": "Narrador/Otro",
     "en": "Edmond?! Not Kleido?\n",
-    "es": "¿Edmond? ¿No Kleido?\n"
+    "es": "¿Edmond? ¿Y Kleido?\n"
   },
   {
     "id": "EV978_0042",

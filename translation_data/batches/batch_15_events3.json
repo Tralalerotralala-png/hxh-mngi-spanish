@@ -116,7 +116,7 @@
     "max_px_per_line": 224,
     "speaker": "Leorio",
     "en": "I-I will pass on that.\n",
-    "es": "Y-Yo paso de eso.\n"
+    "es": "Y-yo paso.\n"
   },
   {
     "id": "EV919_0033",
@@ -218,7 +218,7 @@
     "max_px_per_line": 265,
     "speaker": "Kastro",
     "en": "Take care! There may be\nsomething waiting to attack.\n",
-    "es": "¡Cuidado! Podría haber algo\nesperando para atacar.\n"
+    "es": "¡Cuidado! Algo podría\nestar al acecho.\n"
   },
   {
     "id": "EV922_0002",
@@ -1272,7 +1272,7 @@
     "max_px_per_line": 259,
     "speaker": "Satotz",
     "en": "...I do. What puzzles me is\nnot knowing of a place with\nso many ruins gathered...\n",
-    "es": "...Así es. Lo que me intriga\nes no conocer un lugar con\ntantas ruinas reunidas...\n"
+    "es": "...Sí. Lo que me intriga es\nque no conozco otro lugar\ncon tantas ruinas juntas...\n"
   },
   {
     "id": "EV933_0011",
@@ -1408,7 +1408,7 @@
     "max_px_per_line": 249,
     "speaker": "Satotz",
     "en": "We meet again. Off to hunt\nbeasts once more? Then I\nshall come with you.\n",
-    "es": "Nos vemos otra vez. ¿Va a\ncazar bestias? Entonces\nlo acompañaré.\n"
+    "es": "Nos vemos otra vez.\n¿Va a cazar bestias?\nEntonces lo acompañaré.\n"
   },
   {
     "id": "EV933_0019",
@@ -1510,7 +1510,7 @@
     "max_px_per_line": 270,
     "speaker": "Kurapika",
     "en": "Tripping that easily? You are\nnot paying enough attention.\n",
-    "es": "¿Tropezar tan fácil? No\nprestas suficiente atención.\n"
+    "es": "¿Ya activaste una trampa?\nPon más atención.\n"
   },
   {
     "id": "EV934_0003",
@@ -1646,7 +1646,7 @@
     "max_px_per_line": 224,
     "speaker": "Narrador/Otro",
     "en": "The smoke... I can't see\nahead...\n",
-    "es": "El humo... No se ve\nadelante...\n"
+    "es": "El humo...\nNo veo por dónde ir...\n"
   },
   {
     "id": "EV936_0005",
@@ -1697,7 +1697,7 @@
     "max_px_per_line": 224,
     "speaker": "Killua",
     "en": "Don't drag your feet!\n",
-    "es": "¡No te quedes atrás!\n"
+    "es": "¡Date prisa!\n"
   },
   {
     "id": "EV936_0008",
@@ -1935,7 +1935,7 @@
     "max_px_per_line": 228,
     "speaker": "Hisoka",
     "en": "How cute. Shall we kill it\nquickly? Such a waste◆\n",
-    "es": "Qué lindo. ¿Lo matamos\npronto? Qué lástima◆\n"
+    "es": "Qué lindo. ¿Lo matamos\nde una vez? Qué lástima◆\n"
   },
   {
     "id": "EV940_0003",
@@ -2241,7 +2241,7 @@
     "max_px_per_line": 224,
     "speaker": "Leorio",
     "en": "Hey, look at this! We're\ngonna be rich!\n",
-    "es": "¡Oye, mira esto! ¡Nos\nharemos ricos!\n"
+    "es": "¡Mira eso! ¡Vamos\na ser ricos!\n"
   },
   {
     "id": "EV942_0005",
@@ -3346,7 +3346,7 @@
     "max_px_per_line": 259,
     "speaker": "Satotz",
     "en": "How does it work? It seems\nto be the ordinary way to\ntravel in this civilization...\n",
-    "es": "¿Cómo funciona? Parece ser\nel medio común de viaje en\nesta civilización...\n"
+    "es": "¿Cómo funciona?\nParece que aquí lo usan\npara viajar normalmente...\n"
   },
   {
     "id": "EV947_0002",

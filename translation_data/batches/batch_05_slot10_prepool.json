@@ -2134,14 +2134,14 @@
     "offset": 100,
     "cap_bytes": 12,
     "orig_mode": "single-16bit",
-    "allow_packed": false,
+    "allow_packed": true,
     "fixed_pad_lines": false,
     "max_lines": 1,
-    "max_chars_per_line": 6,
+    "max_chars_per_line": 7,
     "max_px_per_line": 83,
     "speaker": "",
     "en": "Tavern",
-    "es": "Taber."
+    "es": "Taberna"
   },
   {
     "id": "S10_TAB_DOJO",
@@ -2867,7 +2867,7 @@
     "max_px_per_line": 175,
     "speaker": "",
     "en": "Accessing. Do not\nremove the card.",
-    "es": "Accediendo.\nNo retires tarjeta."
+    "es": "Accediendo. No\nretires la tarjeta."
   },
   {
     "id": "S10_MC_0010",
@@ -2884,7 +2884,7 @@
     "max_px_per_line": 160,
     "speaker": "",
     "en": "Saving. Do not\nremove the card.",
-    "es": "Guardando.\nNo retires tarjeta."
+    "es": "Guardando. No\nretires la tarjeta."
   },
   {
     "id": "S10_MC_0011",
@@ -2901,7 +2901,7 @@
     "max_px_per_line": 160,
     "speaker": "",
     "en": "Loading. Do not\nremove the card.",
-    "es": "Cargando.\nNo retires tarjeta."
+    "es": "Cargando. No\nretires la tarjeta."
   },
   {
     "id": "S10_MC_0012",
@@ -3369,15 +3369,15 @@
     "offset": 88226,
     "cap_bytes": 22,
     "orig_mode": "single-16bit",
-    "allow_packed": false,
+    "allow_packed": true,
     "trailing_nl": false,
     "is_choice": false,
     "max_lines": 1,
-    "max_chars_per_line": 11,
+    "max_chars_per_line": 14,
     "max_px_per_line": 160,
     "speaker": "Tabernero",
     "en": "Come again.",
-    "es": "Vuelve."
+    "es": "Vuelva pronto."
   },
   {
     "id": "S10_SH2_0015",
@@ -3386,15 +3386,15 @@
     "offset": 88250,
     "cap_bytes": 22,
     "orig_mode": "single-16bit",
-    "allow_packed": false,
+    "allow_packed": true,
     "trailing_nl": false,
     "is_choice": false,
     "max_lines": 1,
-    "max_chars_per_line": 11,
+    "max_chars_per_line": 14,
     "max_px_per_line": 160,
     "speaker": "Tabernero",
     "en": "Come again.",
-    "es": "Vuelve."
+    "es": "Vuelva pronto."
   },
   {
     "id": "S10_SH2_0016",
@@ -3403,15 +3403,15 @@
     "offset": 88274,
     "cap_bytes": 22,
     "orig_mode": "single-16bit",
-    "allow_packed": false,
+    "allow_packed": true,
     "trailing_nl": false,
     "is_choice": false,
     "max_lines": 1,
-    "max_chars_per_line": 11,
+    "max_chars_per_line": 14,
     "max_px_per_line": 160,
     "speaker": "Tabernero",
     "en": "Come again.",
-    "es": "Vuelve."
+    "es": "Vuelva pronto."
   },
   {
     "id": "S10_SH2_0017",
@@ -3428,7 +3428,7 @@
     "max_px_per_line": 160,
     "speaker": "Tabernero",
     "en": "Which source?",
-    "es": "¿Qué fuente?"
+    "es": "¿Qué buscas?"
   },
   {
     "id": "S10_SH2_0018",
@@ -3445,7 +3445,7 @@
     "max_px_per_line": 160,
     "speaker": "Tabernero",
     "en": "Which source?",
-    "es": "¿Qué fuente?"
+    "es": "¿Qué buscas?"
   },
   {
     "id": "S10_SH2_0019",
@@ -3462,7 +3462,7 @@
     "max_px_per_line": 160,
     "speaker": "Tabernero",
     "en": "Which source?",
-    "es": "¿Qué fuente?"
+    "es": "¿Qué buscas?"
   },
   {
     "id": "S10_SH2_0020",
@@ -3683,7 +3683,7 @@
     "max_px_per_line": 160,
     "speaker": "Mil Oídos / Informante",
     "en": "Which source?",
-    "es": "¿Qué fuente?"
+    "es": "¿Qué buscas?"
   },
   {
     "id": "S10_SH2_0033",
@@ -3700,7 +3700,7 @@
     "max_px_per_line": 160,
     "speaker": "Mil Oídos / Informante",
     "en": "Which source?",
-    "es": "¿Qué fuente?"
+    "es": "¿Qué buscas?"
   },
   {
     "id": "S10_SH2_0034",
@@ -3717,7 +3717,7 @@
     "max_px_per_line": 160,
     "speaker": "Mil Oídos / Informante",
     "en": "Which source?",
-    "es": "¿Qué fuente?"
+    "es": "¿Qué buscas?"
   },
   {
     "id": "S10_SH2_0035",
@@ -3904,7 +3904,7 @@
     "max_px_per_line": 160,
     "speaker": "Recepcionista Gremio",
     "en": "Come again.",
-    "es": "Vuelve."
+    "es": "Hasta luego"
   },
   {
     "id": "S10_SH2_0046",
@@ -4142,7 +4142,7 @@
     "max_px_per_line": 160,
     "speaker": "Tendero/Herrería",
     "en": "Anything else\nyou want?",
-    "es": "¿Algo más que\ndesees?"
+    "es": "¿Algo más?"
   },
   {
     "id": "S10_SH2_0060",
@@ -7373,5 +7373,50 @@
     "speaker": "",
     "en": "Already set.\nReplace?\n  OK No \n",
     "es": "Ya hay una.\n¿Cambiar?\n  Sí No \n"
+  },
+  {
+    "id": "S10_TAVERN_SOURCE_01",
+    "target": "SLOT_010",
+    "region": "slot10_tavern_source",
+    "offset": 102308,
+    "cap_bytes": 14,
+    "orig_mode": "single-16bit",
+    "allow_packed": false,
+    "max_lines": 1,
+    "max_chars_per_line": 7,
+    "max_px_per_line": 83,
+    "speaker": "",
+    "en": "Tavern",
+    "es": "Taberna"
+  },
+  {
+    "id": "S10_TAVERN_SOURCE_02",
+    "target": "SLOT_010",
+    "region": "slot10_tavern_source",
+    "offset": 102556,
+    "cap_bytes": 14,
+    "orig_mode": "single-16bit",
+    "allow_packed": false,
+    "max_lines": 1,
+    "max_chars_per_line": 7,
+    "max_px_per_line": 83,
+    "speaker": "",
+    "en": "Tavern",
+    "es": "Taberna"
+  },
+  {
+    "id": "S10_TAVERN_SOURCE_03",
+    "target": "SLOT_010",
+    "region": "slot10_tavern_source",
+    "offset": 102740,
+    "cap_bytes": 14,
+    "orig_mode": "single-16bit",
+    "allow_packed": false,
+    "max_lines": 1,
+    "max_chars_per_line": 7,
+    "max_px_per_line": 83,
+    "speaker": "",
+    "en": "Tavern",
+    "es": "Taberna"
   }
 ]

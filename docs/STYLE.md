@@ -11,11 +11,14 @@ Guide for **Hunter × Hunter: Maboroshi no Greed Island** (**neutral Latin Ameri
 
 ## 2. Localization choices
 
+- For dialogue and narration passes, consult the [Spanish wiki language reference](REFERENCIA_ESTILO_WIKI_ES.md), including terminology variants and original phrasing examples.
+
 - Preserve character names, `Greed Island`, and core Nen terms (`Nen`, `Ten`, `Zetsu`, `Ren`, `Hatsu`, `Gyo`, `In`, `En`, `Shu`, `Ko`, `Ken`, `Ryu`, `Idaten`, `BungeeGum`, `BigBang`).
 - Follow [`GLOSSARY.md`](GLOSSARY.md) consistently across prose, UI menus, item/skill names, dungeons, and quest titles (sentence-case generic labels, `Accesorios` for equipment menu, `joyería` for craft quest text, `Banda de herrero` / `BndHerr` for `SmithBnd`, `Lente oscuro` / `LntOscur` for `DarkLens`, `OrbeTele` for `WarpBall`, `Devorasangre` for `Blood Eater`).
 - Preserve control placeholders and inline UI symbols (`<PLAYER>`, `<VAR>`, `<FFF0>`, `<FFF1>`, `<TAG_FFF7>`, `♥♠♣◆◯~`) and exact leading cursor spaces on choice menus.
 - Do not use ASCII `;` (not present in the 103-glyph font table); punctuate cleanly with `.`, `,`, or `:`.
 - Always use paired Spanish punctuation (`¿... ?`, `¡... !`).
+- Translate connective adverbs by function, not word-for-word: `finally` in a discovery or realization is `finalmente` (or `por fin` only when the character voice calls for it); `lastly` in a list is `por último`; `at the end` remains `al final`; and `after all` is rendered as `así que sí...` when it marks a conclusion.
 
 ## 3. Stat abbreviations
 

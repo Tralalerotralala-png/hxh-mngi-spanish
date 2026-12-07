@@ -320,7 +320,7 @@
     "max_px_per_line": 269,
     "speaker": "Kite",
     "en": "I watched you fight.     \n How about it? Want to fight \n beside me? \n",
-    "es": "Vi cómo peleas.\n¿Qué dices? ¿Quieres\npelear junto a mí?"
+    "es": "Te vi pelear.\n¿Qué dices?\n¿Peleamos juntos?"
   },
   {
     "id": "S10_DLG_1325",
@@ -405,7 +405,7 @@
     "max_px_per_line": 267,
     "speaker": "Kite",
     "en": "Gathered in one room, a band\nof Hunters led by Robinson,\na Hunter of rare skill...\n",
-    "es": "Reunidos en una sala, un\ngrupo de cazadores guiado\npor el hábil Robinson..."
+    "es": "En la sala se reúnen\nvarios cazadores. Al mando,\nRobinson, de talento singular..."
   },
   {
     "id": "S10_DLG_1330",
@@ -422,7 +422,7 @@
     "max_px_per_line": 226,
     "speaker": "Kite",
     "en": "Into the room comes the\nmaster of the house,\nJack Cameri.\n",
-    "es": "Entra en la sala el\ndueño de la casa,\nJack Cameri."
+    "es": "Jack Cameri, el dueño\nde la mansión, entra\nen la sala."
   },
   {
     "id": "S10_DLG_1331",
@@ -456,7 +456,7 @@
     "max_px_per_line": 242,
     "speaker": "ID_003A",
     "en": "The game is for Nen users\nonly, so I can't even\nstart it...\n",
-    "es": "Es solo para usuarios de\nNen. Ni siquiera puedo\niniciarlo..."
+    "es": "El juego exige Nen.\nNi siquiera puedo entrar..."
   },
   {
     "id": "S10_DLG_1333",
@@ -473,7 +473,7 @@
     "max_px_per_line": 259,
     "speaker": "ID_003A",
     "en": "And just any Nen user could\nnever solve it...\n",
-    "es": "Y no cualquiera con Nen\npodría resolverlo..."
+    "es": "Y saber usar Nen\nno basta para resolverlo..."
   },
   {
     "id": "S10_DLG_1334",
@@ -490,7 +490,7 @@
     "max_px_per_line": 231,
     "speaker": "ID_003A",
     "en": "So I gathered none other\nthan true, licensed\nHunters...\n",
-    "es": "Por eso reuní a\nverdaderos cazadores con\nlicencia..."
+    "es": "Por eso los reuní.\nSon cazadores con\nlicencia..."
   },
   {
     "id": "S10_DLG_1335",
@@ -507,7 +507,7 @@
     "max_px_per_line": 247,
     "speaker": "ID_003B",
     "en": "I know what you're asking.\nLeave it to us.\n",
-    "es": "Sabemos lo que pide.\nDéjenoslo a nosotros."
+    "es": "Entiendo lo que pide.\nNos encargaremos."
   },
   {
     "id": "S10_DLG_1336",
@@ -524,7 +524,7 @@
     "max_px_per_line": 244,
     "speaker": "ID_003C",
     "en": "Agreed. Though there's no\ntelling how long it'll take.\n",
-    "es": "De acuerdo. Aunque no se\nsabe cuánto tomará."
+    "es": "Sí. Aunque no hay forma\nde saber cuánto tardará."
   },
   {
     "id": "S10_DLG_1337",
@@ -575,7 +575,7 @@
     "max_px_per_line": 237,
     "speaker": "ID_003A",
     "en": "Mm. The game is set up in\nthe next room. Let's go.\n",
-    "es": "Mm. El juego está en la\nsala contigua. Vamos."
+    "es": "El juego está listo en\nla sala de al lado. Vamos."
   },
   {
     "id": "S10_DLG_1340",
@@ -592,7 +592,7 @@
     "max_px_per_line": 254,
     "speaker": "ID_003D",
     "en": "Right then, I'm throwing the\nswitch. Everyone ready?\n",
-    "es": "Bien, acciono el\ninterruptor. ¿Todos listos?"
+    "es": "Bien, accionaré el\ninterruptor. ¿Todos listos?"
   },
   {
     "id": "S10_DLG_1341",
@@ -677,7 +677,7 @@
     "max_px_per_line": 236,
     "speaker": "Narrador/Otro",
     "en": "Where is this...? Ngh...\nMy head's in a fog. I can't\nthink straight...\n",
-    "es": "¿Dónde estoy...? Ngh...\nMi mente está nublada.\nNo logro pensar bien..."
+    "es": "¿Dónde estoy...? Ngh...\nTengo la mente nublada.\nMe cuesta pensar..."
   },
   {
     "id": "S10_DLG_1346",
@@ -694,7 +694,7 @@
     "max_px_per_line": 229,
     "speaker": "Narrador/Otro",
     "en": "No use standing here\nthinking. I'll try that port\ntown I can see nearby...\n",
-    "es": "No sirve quedarse aquí\npensando. Iré a ese puerto\nque se ve cerca..."
+    "es": "De nada sirve quedarme\naquí pensando. Iré a ese\npueblo junto al puerto..."
   },
   {
     "id": "S10_DLG_1347",
@@ -762,7 +762,7 @@
     "max_px_per_line": 240,
     "speaker": "ID_003B",
     "en": "Hm? His Nen is steadying.\nHe's coming round.\n",
-    "es": "¿Mm? Su Nen se estabiliza.\nYa vuelve en sí."
+    "es": "Su Nen se estabiliza.\nEstá volviendo en sí."
   },
   {
     "id": "S10_DLG_1351",
@@ -813,7 +813,7 @@
     "max_px_per_line": 229,
     "speaker": "ID_003B",
     "en": "Never thought I'd be Nen\ntracing from outside the\ngame, mind you.\n",
-    "es": "Aunque jamás pensé\nrastrear Nen desde fuera\ndel juego, la verdad."
+    "es": "Nunca pensé que acabaría\nrastreando el Nen desde\nfuera del juego."
   },
   {
     "id": "S10_DLG_1354",
@@ -830,7 +830,7 @@
     "max_px_per_line": 224,
     "speaker": "ID_003A",
     "en": "So? What is the result?\n",
-    "es": "¿Y bien? ¿Qué resultó?"
+    "es": "¿Y bien? ¿Cómo salió?"
   },
   {
     "id": "S10_DLG_1355",
@@ -966,7 +966,7 @@
     "max_px_per_line": 224,
     "speaker": "Narrador/Otro",
     "en": "Ah, yes... It's coming\nback to me...\n",
-    "es": "Ah, sí... Ya lo estoy\nrecordando..."
+    "es": "Ah, sí... Ya me acuerdo..."
   },
   {
     "id": "S10_DLG_1363",
@@ -983,7 +983,7 @@
     "max_px_per_line": 250,
     "speaker": "ID_003D",
     "en": "Shim's Nen tracking told us\nmost of it.\n",
-    "es": "El rastreo de Shim nos\ncontó casi todo."
+    "es": "Con el rastreo de Shim\nsupimos casi todo."
   },
   {
     "id": "S10_DLG_1364",
@@ -1000,7 +1000,7 @@
     "max_px_per_line": 260,
     "speaker": "ID_003D",
     "en": "Feeding you information in\nthe game was my projection\nability.\n",
-    "es": "Enviarte datos en el\njuego fue mi habilidad\nde proyección."
+    "es": "Te envié información\ncon mi habilidad\nde proyección."
   },
   {
     "id": "S10_DLG_1365",
@@ -1051,7 +1051,7 @@
     "max_px_per_line": 266,
     "speaker": "ID_003D",
     "en": "You're a Hunter too. Can you\nreport? Just the end of it\nwill do.\n",
-    "es": "También eres Hunter.\n¿Puedes informar? Solo\nel final bastará."
+    "es": "También eres cazador.\nCuéntanos qué pasó.\nCon el final basta."
   },
   {
     "id": "S10_DLG_1368",
@@ -1204,7 +1204,7 @@
     "max_px_per_line": 263,
     "speaker": "ID_003B",
     "en": "Ah... His Nen must have been\nthe only one to sync.\n",
-    "es": "Ah... Quizá solo su Nen\nlogró sincronizarse."
+    "es": "Ah... Debe ser que solo su Nen\nlogró sincronizarse."
   },
   {
     "id": "S10_DLG_1377",
@@ -1340,7 +1340,7 @@
     "max_px_per_line": 259,
     "speaker": "ID_003B",
     "en": "Ah, I see. Making copies and\nsetting Nen in them...\nThis Jel is really something.\n",
-    "es": "Ah, ya veo. Crear copias y\nfijarles Nen... Ese Jel\nsí que es temible."
+    "es": "Ya veo. Hace copias\ny les imbuye Nen...\nEse Jel es de cuidado."
   },
   {
     "id": "S10_DLG_1385",
@@ -1442,7 +1442,7 @@
     "max_px_per_line": 233,
     "speaker": "Narrador/Otro",
     "en": "Ah... About my payment...\n",
-    "es": "Ah... Sobre mi pago..."
+    "es": "Ah... Lo de mi pago..."
   },
   {
     "id": "S10_DLG_1391",
@@ -1544,7 +1544,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "Come ask again. I'll have\nfresh information in.\n",
-    "es": "Vuelve a preguntar.\nTendré datos frescos."
+    "es": "Vuelve más tarde. Tendré\ninformación nueva."
   },
   {
     "id": "S10_DLG_1397",
@@ -2020,7 +2020,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1425",
@@ -2173,7 +2173,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1434",
@@ -2224,7 +2224,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1437",
@@ -2326,7 +2326,7 @@
     "max_px_per_line": 249,
     "speaker": "Mil Oídos / Informante",
     "en": "Some power is at work on\nthis island, for certain. You\nwill have felt it.       \n",
-    "es": "Cierto poder actúa en esta\nisla, sin duda. Seguro ya\nlo sentiste."
+    "es": "Sin duda hay una fuerza\nextraña en esta isla.\nSeguro ya la sentiste."
   },
   {
     "id": "S10_DLG_1443",
@@ -2615,7 +2615,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1460",
@@ -2683,7 +2683,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1464",
@@ -2734,7 +2734,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1467",
@@ -2785,7 +2785,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1470",
@@ -2836,7 +2836,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1473",
@@ -2938,7 +2938,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1479",
@@ -2989,7 +2989,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1482",
@@ -3091,7 +3091,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1488",
@@ -3142,7 +3142,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1491",
@@ -3227,7 +3227,7 @@
     "max_px_per_line": 252,
     "speaker": "Mil Oídos / Informante",
     "en": "Kiriko have been seen here,\nso take care they don't\nsteal from you.     \n",
-    "es": "Se han visto kiriko aquí.\nCuida que no te roben."
+    "es": "Se han visto kiriko aquí.\nCuidado, podrían robarte."
   },
   {
     "id": "S10_DLG_1496",
@@ -3244,7 +3244,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1497",
@@ -3295,7 +3295,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1500",
@@ -3363,7 +3363,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1504",
@@ -3414,7 +3414,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1507",
@@ -3465,7 +3465,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1510",
@@ -3516,7 +3516,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1513",
@@ -3567,7 +3567,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1516",
@@ -3618,7 +3618,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1519",
@@ -3686,7 +3686,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1523",
@@ -3958,7 +3958,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1539",
@@ -4043,7 +4043,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1544",
@@ -4094,7 +4094,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1547",
@@ -4196,7 +4196,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1553",
@@ -4247,7 +4247,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1556",
@@ -4332,7 +4332,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1561",
@@ -4383,7 +4383,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1564",
@@ -4468,7 +4468,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1569",
@@ -4519,7 +4519,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1572",
@@ -4604,7 +4604,7 @@
     "max_px_per_line": 229,
     "speaker": "Mil Oídos / Informante",
     "en": "Kiriko have been sighted\nhere, so take care they\ndon't steal from you. \n",
-    "es": "Se han visto kiriko por\naquí. Cuida que no te\nroben."
+    "es": "Se han visto kiriko\npor aquí. Cuidado,\npodrían robarte."
   },
   {
     "id": "S10_DLG_1577",
@@ -4621,7 +4621,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1578",
@@ -4672,7 +4672,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1581",
@@ -4723,7 +4723,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1584",
@@ -4774,7 +4774,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1587",
@@ -4825,7 +4825,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1590",
@@ -4876,7 +4876,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1593",
@@ -4944,7 +4944,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1597",
@@ -4995,7 +4995,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1600",
@@ -5063,7 +5063,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1604",
@@ -5335,7 +5335,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1620",
@@ -5454,7 +5454,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1627",
@@ -5505,7 +5505,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1630",
@@ -5607,7 +5607,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1636",
@@ -5658,7 +5658,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1639",
@@ -5760,7 +5760,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1645",
@@ -5811,7 +5811,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1648",
@@ -5930,7 +5930,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1655",
@@ -5981,7 +5981,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1658",
@@ -6100,7 +6100,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1665",
@@ -6151,7 +6151,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1668",
@@ -6219,7 +6219,7 @@
     "max_px_per_line": 252,
     "speaker": "Mil Oídos / Informante",
     "en": "Kiriko have been seen here,\nso take care they don't\nsteal from you.     \n",
-    "es": "Se han visto kiriko aquí.\nCuida que no te roben."
+    "es": "Se han visto kiriko aquí.\nCuidado, podrían robarte."
   },
   {
     "id": "S10_DLG_1672",
@@ -6287,7 +6287,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1676",
@@ -6338,7 +6338,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1679",
@@ -6406,7 +6406,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1683",
@@ -6457,7 +6457,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1686",
@@ -6542,7 +6542,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1691",
@@ -6593,7 +6593,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1694",
@@ -6661,7 +6661,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1698",
@@ -6933,7 +6933,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1714",
@@ -6984,7 +6984,7 @@
     "max_px_per_line": 252,
     "speaker": "Mil Oídos / Informante",
     "en": "Kiriko have been seen here,\nso take care they don't\nsteal from you.     \n",
-    "es": "Se han visto kiriko aquí.\nCuida que no te roben."
+    "es": "Se han visto kiriko aquí.\nCuidado, podrían robarte."
   },
   {
     "id": "S10_DLG_1717",
@@ -7035,7 +7035,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1720",
@@ -7086,7 +7086,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1723",
@@ -7137,7 +7137,7 @@
     "max_px_per_line": 252,
     "speaker": "Mil Oídos / Informante",
     "en": "Kiriko have been seen here,\nso take care they don't\nsteal from you.     \n",
-    "es": "Se han visto kiriko aquí.\nCuida que no te roben."
+    "es": "Se han visto kiriko aquí.\nCuidado, podrían robarte."
   },
   {
     "id": "S10_DLG_1726",
@@ -7188,7 +7188,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1729",
@@ -7239,7 +7239,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1732",
@@ -7324,7 +7324,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "That's about all.   \n",
-    "es": "Eso sería todo."
+    "es": "Eso es todo."
   },
   {
     "id": "S10_DLG_1737",
@@ -7375,7 +7375,7 @@
     "max_px_per_line": 224,
     "speaker": "Mil Oídos / Informante",
     "en": "OK, listen up then.    \n",
-    "es": "Bueno, escucha entonces."
+    "es": "Bien, escucha."
   },
   {
     "id": "S10_DLG_1740",
