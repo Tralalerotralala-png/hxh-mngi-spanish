@@ -1,6 +1,6 @@
-# Hunter × Hunter: Maboroshi no Greed Island — Spanish Translation (v1.0.14)
+# Hunter × Hunter: Maboroshi no Greed Island — Spanish Translation (v1.0.15)
 
-Patch-only neutral Latin American **Spanish translation (`v1.0.14`)** and full localization toolchain for *Hunter × Hunter: Maboroshi no Greed Island* (PlayStation NTSC-J, serial `SLPM-86651`), built on top of the [`hxh-mngi`](https://github.com/zerohash/hxh-mngi) v1.1 English baseline.
+Patch-only neutral Latin American **Spanish translation (`v1.0.15`)** and full localization toolchain for *Hunter × Hunter: Maboroshi no Greed Island* (PlayStation NTSC-J, serial `SLPM-86651`), built on top of the [`hxh-mngi`](https://github.com/zerohash/hxh-mngi) v1.1 English baseline.
 
 > [!IMPORTANT]
 > **Clean-Room & Patch-Only Distribution:** This repository contains **only** the `xdelta3` binary patch, translation text batches, font/codec/ISO tools, unit tests, and documentation. Copyrighted disc images, extracted game binaries (`SLPM_866.51`, `FILE.ARC`, `3MIN.DAT`), and personal saves are strictly excluded. You must supply your own legally dumped Redump Japanese retail disc image (`SLPM-86651`).
@@ -13,20 +13,20 @@ Patch-only neutral Latin American **Spanish translation (`v1.0.14`)** and full l
 
 ## Quick Start (Patching)
 
-Download [`patch/hxh-mngi-esp-v1.0.14.xdelta`](patch/hxh-mngi-esp-v1.0.14.xdelta) (or grab it from the [v1.0.14 Release](https://github.com/Tralalerotralala-png/hxh-mngi-spanish/releases/tag/v1.0.14)) and apply it to a clean Redump `SLPM-86651` single-track `.bin` (`129,124,800` bytes, SHA-256 `5cfd55a181fa9a453039487a244c8937f6c348b230c14d9b74eec5373195a87b`).
+Download [`patch/hxh-mngi-esp-v1.0.15.xdelta`](patch/hxh-mngi-esp-v1.0.15.xdelta) (or grab it from the [v1.0.15 Release](https://github.com/Tralalerotralala-png/hxh-mngi-spanish/releases/tag/v1.0.15)) and apply it to a clean Redump `SLPM-86651` single-track `.bin` (`129,124,800` bytes, SHA-256 `5cfd55a181fa9a453039487a244c8937f6c348b230c14d9b74eec5373195a87b`).
 
 See [`patch/README_PATCH.md`](patch/README_PATCH.md) for full Spanish patching instructions, Delta Patcher steps, `.cue` sheet creation, and checksums.
 
 ```powershell
 # PowerShell 5.1+ (with xdelta3.exe in PATH or current directory)
-xdelta3 -d -s .\original.bin .\patch\hxh-mngi-esp-v1.0.14.xdelta .\hxh-mngi-esp-v1.0.14.bin
-(Get-FileHash .\hxh-mngi-esp-v1.0.14.bin).Hash
+xdelta3 -d -s .\original.bin .\patch\hxh-mngi-esp-v1.0.15.xdelta .\hxh-mngi-esp-v1.0.15.bin
+(Get-FileHash .\hxh-mngi-esp-v1.0.15.bin).Hash
 # Expected SHA-256: BD26C3E4AA2411FDB94668989315D43AFBE5D26675B777F45801DBF98A08ECC3
 ```
 
 ## Repository Layout
 
-- [`patch/`](patch/) — Standalone `hxh-mngi-esp-v1.0.14.xdelta` patch (`214,341` bytes) and patching guide (`README_PATCH.md`).
+- [`patch/`](patch/) — Standalone `hxh-mngi-esp-v1.0.15.xdelta` patch (`214,327` bytes) and patching guide (`README_PATCH.md`).
 - [`translation_data/batches/`](translation_data/batches/) — Translated JSON batches (`batch_01`–`batch_17`, `5,582` entries).
 - [`tools/`](tools/) — `MODE2/2352` extractor/rebuilder, Form 1 EDC/ECC generator, dual-mode codec, Slot 2 font patcher, reinserter, QA validators, and end-to-end patch builder.
 - [`tests/`](tests/) — Deterministic `unittest` suite (`python -m unittest discover -s tests`).

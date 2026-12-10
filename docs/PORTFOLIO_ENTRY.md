@@ -18,13 +18,16 @@ Complete, patch-only neutral Latin American **Spanish translation (`v1.0`)** for
 
 All binary, sector EDC/ECC, `xdelta3` round-trip, codec, font rendering, and `unittest` checks are automated and 100% passing. Live interactive gameplay testing inside DuckStation on the patched `.bin`/`.cue` remains for end-user verification.
 
+## Context-aware revision (v1.0.1)
+
+The follow-up pass standardized connective adverbs by scene function: `Finalmente` for Menchi's discovery, `Último / Tipo de Nen` for the fixed final affinity row, `Por último` for narrated list endings, `al final` for temporal position, and `Así que sí...` / `Después de todo` for concluding realizations. The separate title-screen labels (`Presiona START`, `Nueva partida`, `Continuar`, `Configuración`) are specified in `MENU_RESOURCE_REVIEW.md` and remain a distinct resource-identification task rather than being falsely counted as patched text.
+
 ## Deliverable set
 
 - Standalone patch (`patch/hxh-mngi-esp-v1.0.xdelta` + `patch/README_PATCH.md`), translation batches (`translation_data/batches/batch_01..17.json`), exported catalog (`analysis/SPANISH_TRANSLATION_CATALOG.tsv`), toolchain (`tools/`), tests (`tests/`), and documentation (`docs/`). Copyrighted disc images and game binaries remain strictly excluded.
 
 ## Sources
 
-- [GitHub repository (`hxh-mngi-spanish`)](https://github.com/Tralalerotralala-png/hxh-mngi-spanish) ([v1.0 Release](https://github.com/Tralalerotralala-png/hxh-mngi-spanish/releases/tag/v1.0))
 - [Upstream English patch (`hxh-mngi`)](https://github.com/zerohash/hxh-mngi)
 - [RIBAIAN Japanese walkthrough](https://gaming.main.jp/hxhmaborosi/)
 - [ZeroHash game guide](https://www.zerohash.net/hunter-x-hunter/hunter-x-hunter-maboroshi-no-greed-island-dungeons/)

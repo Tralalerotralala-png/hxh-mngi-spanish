@@ -1,5 +1,9 @@
 # Spanish translation — project status
 
+El submenú de datos conserva «Graba / Lee» porque su bloque reserva 18 bytes. «Guardar / Cargar» supera ese espacio y ocuparía el comienzo del menú siguiente.
+
+En v1.0.15 se restaura la línea de Killua «Ja. Tienes esa misma cara de perdido que yo».
+
 En v1.0.14, el representante de la Asociación de Cazadores ofrece «asesoría» después de superar las Llanuras de Yuni. Al sugerir que se hable con la gente del puerto, dice «Quizá lo orienten».
 
 En v1.0.13, la advertencia de Tonpa dice «Ojo con los espías o te apuñalarán por detrás.». Para encajar en los 48 bytes de `S10_DLG_1102`, se sustituyó el salto al final del texto por el punto. Se conservan el salto entre las dos líneas visibles y el comando de espera de la escena.

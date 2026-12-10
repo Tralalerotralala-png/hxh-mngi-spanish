@@ -2,9 +2,6 @@
 
 Shareable release patch, documentation, tooling, translation batches, and source mirror for *Hunter × Hunter: Maboroshi no Greed Island* (`SLPM-86651`, neutral Latin American Spanish `v1.0`).
 
-- **GitHub Repository:** [Tralalerotralala-png/hxh-mngi-spanish](https://github.com/Tralalerotralala-png/hxh-mngi-spanish) ([v1.0 Release](https://github.com/Tralalerotralala-png/hxh-mngi-spanish/releases/tag/v1.0))
-- **Root Documentation:** `README.md` (clean-room patch overview, checksums, test instructions, and Ko-fi support link)
-
 ## Top-level Drive deliverables (`1dY8o30Mnroh6vWrx_TlyN0NOlhnHOvuo`)
 
 - `hxh-mngi-esp-v1.0.xdelta` (`210,031` B, SHA-256 `c539030d1c5305577ed15986d8f630a15df0307d4b2948853f112254fbca863b`) — standalone patch against clean Redump `SLPM-86651` `original.bin`.

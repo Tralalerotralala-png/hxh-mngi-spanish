@@ -1,6 +1,6 @@
-# Hunter × Hunter: Maboroshi no Greed Island — Parche al español v1.0.14
+# Hunter × Hunter: Maboroshi no Greed Island — Parche al español v1.0.15
 
-Parche completo al **español neutro latinoamericano** (`v1.0.14`, basado en el parche inglés `hxh-mngi` v1.1) para **ハンター×ハンター 幻のグリードアイランド** (*Hunter × Hunter: Maboroshi no Greed Island*, PlayStation NTSC-J `SLPM-86651`).
+Parche completo al **español neutro latinoamericano** (`v1.0.15`, basado en el parche inglés `hxh-mngi` v1.1) para **ハンター×ハンター 幻のグリードアイランド** (*Hunter × Hunter: Maboroshi no Greed Island*, PlayStation NTSC-J `SLPM-86651`).
 
 ## Qué incluye este lanzamiento
 
@@ -32,8 +32,8 @@ No se distribuyen imágenes de disco ni binarios con derechos de autor; solo el 
 
 | Archivo | Tamaño | CRC32 | MD5 | SHA-1 | SHA-256 |
 | --- | --- | --- | --- | --- | --- |
-| `patch/hxh-mngi-esp-v1.0.14.xdelta` | `214,341` B | `D2EBC979` | `f5de53905e8166ce48f18d311f17ac28` | `143abcc40f7b8dea0f7cb972af7e0d46ab6a236d` | `bd773192de99f18a770986e09a4f29a132747ea01ad987cc1dd1d05af5586231` |
-| `hxh-mngi-esp-v1.0.14.bin` | `129,124,800` B | `30ECE74E` | `531d03c70f385a603fe7d00de6078328` | `87586f50e51cf47c4c9268d2b40bb88375a51264` | `bd26c3e4aa2411fdb94668989315d43afbe5d26675b777f45801dbf98a08ecc3` |
+| `patch/hxh-mngi-esp-v1.0.15.xdelta` | `214,327` B | `1B4110F4` | `8ebcd0edaf526362c2c1e60cefe28566` | `5b26d7573025152beb7250df855f9bf5386c53df` | `eae1caf24b2b2b38f418f8569b64d102d7da60254c1ac2be9de65d839eef27e0` |
+| `hxh-mngi-esp-v1.0.15.bin` | `129,124,800` B | `89D1D953` | `d5a399350389b0d7684f1833e198c532` | `f07e45ecee13c32b84e16c2c4ae4c5af93288165` | `5f1f56d9baa0d39845439125ec9f347c2790eb61605d90c9f71b0fe1594dc883` |
 
 ---
 
@@ -43,34 +43,34 @@ No se distribuyen imágenes de disco ni binarios con derechos de autor; solo el 
 
 1. Descarga **Delta Patcher** (o cualquier cliente compatible con **xdelta3**).
 2. En **Original file**, selecciona tu volcado japonés Redump `SLPM-86651` (`.bin` de `129,124,800` bytes).
-3. En **XDelta patch**, selecciona `hxh-mngi-esp-v1.0.14.xdelta`.
-4. Haz clic en **Apply patch** para generar `hxh-mngi-esp-v1.0.14.bin`.
+3. En **XDelta patch**, selecciona `hxh-mngi-esp-v1.0.15.xdelta`.
+4. Haz clic en **Apply patch** para generar `hxh-mngi-esp-v1.0.15.bin`.
 
 ### Windows (PowerShell 5.1+, una sola línea)
 
 Con `xdelta3.exe` en tu `PATH` o en la carpeta actual:
 
 ```powershell
-if(Test-Path '.\original.bin'){xdelta3 -d -s '.\original.bin' '.\patch\hxh-mngi-esp-v1.0.14.xdelta' '.\hxh-mngi-esp-v1.0.14.bin';(Get-FileHash '.\hxh-mngi-esp-v1.0.14.bin').Hash}
+if(Test-Path '.\original.bin'){xdelta3 -d -s '.\original.bin' '.\patch\hxh-mngi-esp-v1.0.15.xdelta' '.\hxh-mngi-esp-v1.0.15.bin';(Get-FileHash '.\hxh-mngi-esp-v1.0.15.bin').Hash}
 ```
 
-El hash SHA-256 impreso debe coincidir exactamente con `BD26C3E4AA2411FDB94668989315D43AFBE5D26675B777F45801DBF98A08ECC3`.
+El hash SHA-256 impreso debe coincidir exactamente con `5F1F56D9BAA0D39845439125EC9F347C2790EB61605D90C9F71B0FE1594DC883`.
 
 ### Linux / macOS (`xdelta3`)
 
 ```bash
-xdelta3 -d -s "original.bin" patch/hxh-mngi-esp-v1.0.14.xdelta hxh-mngi-esp-v1.0.14.bin
-sha256sum hxh-mngi-esp-v1.0.14.bin
+xdelta3 -d -s "original.bin" patch/hxh-mngi-esp-v1.0.15.xdelta hxh-mngi-esp-v1.0.15.bin
+sha256sum hxh-mngi-esp-v1.0.15.bin
 ```
 
 ---
 
 ## Archivo `.cue` para emulador
 
-Crea un archivo de texto llamado `hxh-mngi-esp-v1.0.14.cue` en la misma carpeta que `hxh-mngi-esp-v1.0.14.bin`:
+Crea un archivo de texto llamado `hxh-mngi-esp-v1.0.15.cue` en la misma carpeta que `hxh-mngi-esp-v1.0.15.bin`:
 
 ```text
-FILE "hxh-mngi-esp-v1.0.14.bin" BINARY
+FILE "hxh-mngi-esp-v1.0.15.bin" BINARY
   TRACK 01 MODE2/2352
     INDEX 01 00:00:00
 ```
@@ -83,7 +83,7 @@ Abre el archivo **`.cue`** en tu emulador (por ejemplo, DuckStation), no el `.bi
 
 - **Verificado de forma determinista y automatizada:**
   - `validate_batch.py` y `qa_translation.py` sobre los `5,582` registros en los `17` lotes (`0` errores; `1` advertencia benigna por marcador `<PLAYER> Jenny`).
-  - Reconstrucción de ida y vuelta `xdelta3 -d` idéntica bit a bit en SHA-256 (`bd26c3e4aa2411fdb94668989315d43afbe5d26675b777f45801dbf98a08ecc3`).
+  - Reconstrucción de ida y vuelta `xdelta3 -d` idéntica bit a bit en SHA-256 (`5f1f56d9baa0d39845439125ec9f347c2790eb61605d90c9f71b0fe1594dc883`).
   - Integridad `MODE2/2352` Form 1 y regeneración EDC/ECC válida en los `396` sectores modificados de `54,900`; `SYSTEM.CNF` y `3MIN.DAT` idénticos a `original.bin`; directorio `FILE.ARC` intacto (`866` miembros); `0/100,352` bytes alterados en el plano alto kanji del Slot 2.
   - Redecodificación binaria directa desde `roundtrip.bin`: `5,582/5,582` registros exactos con `0` discrepancias y `0` palabras desconocidas.
   - Inspección visual de vistas PNG renderizadas directamente con la fuente y tabla VWF (`0x033918`) de `roundtrip.bin`, más `9/9` pruebas unitarias en `tests/test_pipeline.py`.
