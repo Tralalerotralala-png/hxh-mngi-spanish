@@ -1,0 +1,22 @@
+MIT License
+
+Copyright (c) 2026 Tralalerotralala-png
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the project-original tooling and documentation in this repository, subject
+to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the project-original material.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Component terms are preserved: `tools/unecm.py` is GPL-2.0-or-later and the
+material under `upstream/` remains under its included CC BY-NC 4.0 license.
+Patch/data files are not granted any additional rights by this notice.

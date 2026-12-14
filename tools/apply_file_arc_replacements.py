@@ -22,6 +22,18 @@ ALIGNMENT = 0x800
 DEFAULT_MEMBER = 0x141000
 
 
+def parse_offset(value: str) -> int:
+    try:
+        offset = int(value, 0)
+    except ValueError as exc:
+        raise argparse.ArgumentTypeError(f"invalid member offset: {value!r}") from exc
+    if offset < TABLE_LIMIT or offset % ALIGNMENT:
+        raise argparse.ArgumentTypeError(
+            f"member offset must be an aligned value at or above 0x{TABLE_LIMIT:X}"
+        )
+    return offset
+
+
 @dataclass(frozen=True)
 class Entry:
     table_offset: int
@@ -137,23 +149,33 @@ def main() -> None:
     ap.add_argument("--input", type=Path, required=True)
     ap.add_argument("--output", type=Path, required=True)
     ap.add_argument("--manifest", type=Path, required=True)
-    ap.add_argument("--member-offset", type=lambda value: int(value, 0),
+    ap.add_argument("--member-offset", type=parse_offset,
                     default=DEFAULT_MEMBER)
     args = ap.parse_args()
 
-    blob = args.input.read_bytes()
-    entries = parse_entries(blob)
-    target_size = next((entry.size for entry in entries
-                        if entry.start == args.member_offset), None)
-    if target_size is None:
-        raise SystemExit(f"target member 0x{args.member_offset:X} not found")
-    replacements = read_replacements(args.manifest)
-    member_end = args.member_offset + target_size
-    member = blob[args.member_offset:member_end]
-    new_member = apply_member_replacements(member, args.member_offset, replacements)
-    rebuilt, delta, old_size = rebuild_member(blob, entries, args.member_offset, new_member)
-    args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_bytes(rebuilt)
+    if not args.input.is_file():
+        ap.error(f"input file not found: {args.input}")
+    if not args.manifest.is_file():
+        ap.error(f"replacement manifest not found: {args.manifest}")
+    if args.output.resolve() == args.input.resolve():
+        ap.error("output must be different from input")
+
+    try:
+        blob = args.input.read_bytes()
+        entries = parse_entries(blob)
+        target_size = next((entry.size for entry in entries
+                            if entry.start == args.member_offset), None)
+        if target_size is None:
+            raise ValueError(f"target member 0x{args.member_offset:X} not found")
+        replacements = read_replacements(args.manifest)
+        member_end = args.member_offset + target_size
+        member = blob[args.member_offset:member_end]
+        new_member = apply_member_replacements(member, args.member_offset, replacements)
+        rebuilt, delta, old_size = rebuild_member(blob, entries, args.member_offset, new_member)
+        args.output.parent.mkdir(parents=True, exist_ok=True)
+        args.output.write_bytes(rebuilt)
+    except (OSError, ValueError, struct.error) as exc:
+        ap.error(str(exc))
     print(f"applied replacements: {len(replacements)}")
     print(f"target member: 0x{args.member_offset:X}")
     print(f"member size: {old_size} -> {len(new_member)} bytes")
