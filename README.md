@@ -37,8 +37,13 @@ xdelta3 -d -s .\original.bin .\patch\hxh-mngi-esp-v1.0.15.xdelta .\hxh-mngi-esp-
 ## Running Tests
 
 ```bash
+python -m pip install -r requirements.txt
 python -m unittest discover -s tests
 ```
+
+The pinned dependency file is only for the optional preview and font QA tools;
+the core extraction, patching, and verification helpers use the Python standard
+library and the external tools documented in the patching guide.
 
 ## Documentation & Links
 

@@ -1,0 +1,2 @@
+# Runtime dependency for preview rendering and font QA tools.
+Pillow==13.0.0
