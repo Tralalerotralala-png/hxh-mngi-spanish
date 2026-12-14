@@ -41,6 +41,7 @@ import reinsert_all_text as rein
 import unecm
 
 SECTOR_SIZE = 2352
+VERIFY_CHUNK_SECTORS = 256
 VWF_WIDTH_TABLE_OFFSET = 0x033918
 
 
@@ -67,17 +68,34 @@ def verify_all_modified_sectors_ecc(orig_bin: Path, built_bin: Path) -> tuple[in
     total_sectors = built_size // SECTOR_SIZE
     modified = 0
     with orig_bin.open("rb") as fo, built_bin.open("rb") as fb:
-        for lba in range(total_sectors):
-            so = fo.read(SECTOR_SIZE)
-            sb = fb.read(SECTOR_SIZE)
-            if so == sb:
+        lba = 0
+        while lba < total_sectors:
+            count = min(VERIFY_CHUNK_SECTORS, total_sectors - lba)
+            original_chunk = fo.read(count * SECTOR_SIZE)
+            built_chunk = fb.read(count * SECTOR_SIZE)
+            if original_chunk == built_chunk:
+                lba += count
                 continue
-            modified += 1
-            extract_iso.validate_mode2_form1_sector(sb, lba)
-            recomputed = bytearray(sb)
-            unecm.eccedc_generate(recomputed, 2)
-            if bytes(recomputed) != sb:
-                raise AssertionError(f"MODE2 Form 1 EDC/ECC mismatch at modified LBA {lba}")
+
+            # Only split the relatively rare differing block into sectors.
+            # Unchanged blocks avoid Python-level per-sector work while every
+            # modified sector still receives the same strict ECC validation.
+            for index in range(count):
+                start = index * SECTOR_SIZE
+                so = original_chunk[start : start + SECTOR_SIZE]
+                sb = built_chunk[start : start + SECTOR_SIZE]
+                if so == sb:
+                    continue
+                sector_lba = lba + index
+                modified += 1
+                extract_iso.validate_mode2_form1_sector(sb, sector_lba)
+                recomputed = bytearray(sb)
+                unecm.eccedc_generate(recomputed, 2)
+                if bytes(recomputed) != sb:
+                    raise AssertionError(
+                        f"MODE2 Form 1 EDC/ECC mismatch at modified LBA {sector_lba}"
+                    )
+            lba += count
     return total_sectors, modified
 
 

@@ -16,6 +16,7 @@ if str(TOOLS_DIR) not in sys.path:
     sys.path.insert(0, str(TOOLS_DIR))
 
 import apply_file_arc_replacements  # noqa: E402
+import build_spanish_patch  # noqa: E402
 import encode_translation_review  # noqa: E402
 import extract_font_width_table  # noqa: E402
 import extract_iso  # noqa: E402
@@ -118,6 +119,32 @@ def _build_synthetic_disc(slpm_bytes: bytes, file_arc_bytes: bytes) -> bytearray
 
 
 class PipelineAuditTests(unittest.TestCase):
+    def test_chunked_sector_verification_validates_only_changed_sectors(self) -> None:
+        original = b"".join(
+            bytes(_make_mode2_form1_sector(lba, bytes([lba % 256]) * 2048))
+            for lba in range(build_spanish_patch.VERIFY_CHUNK_SECTORS + 2)
+        )
+        changed = bytearray(original)
+        changed_lba = build_spanish_patch.VERIFY_CHUNK_SECTORS + 1
+        start = changed_lba * 2352
+        changed[start + 24] ^= 0x01
+        changed_sector = bytearray(changed[start : start + 2352])
+        unecm.eccedc_generate(changed_sector, 2)
+        changed[start : start + 2352] = changed_sector
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_dir = Path(tmp)
+            original_path = tmp_dir / "original.bin"
+            changed_path = tmp_dir / "changed.bin"
+            original_path.write_bytes(original)
+            changed_path.write_bytes(changed)
+            self.assertEqual(
+                build_spanish_patch.verify_all_modified_sectors_ecc(
+                    original_path, changed_path
+                ),
+                (build_spanish_patch.VERIFY_CHUNK_SECTORS + 2, 1),
+            )
+
     def test_mode2_extract_and_rebuild_roundtrip_and_ecc(self) -> None:
         slpm = bytes((i * 7 + 3) % 251 for i in range(5000))
         file_arc = bytes((i * 13 + 11) % 249 for i in range(10000))

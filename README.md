@@ -51,6 +51,7 @@ library and the external tools documented in the patching guide.
 - [Status & Release Metrics](docs/STATUS.md)
 - [Spanish Glossary (667 lines)](docs/GLOSSARY.md) & [Style Guide](docs/STYLE.md)
 - [Patching Guide (Español)](patch/README_PATCH.md)
+- [Security Policy](SECURITY.md)
 - [Google Drive Project Folder](https://drive.google.com/drive/folders/1dY8o30Mnroh6vWrx_TlyN0NOlhnHOvuo)
 
 ## Support
@@ -61,3 +62,4 @@ If you find these open-source tools and utilities helpful, voluntary support for
 
 - Upstream English v1.1 baseline: [`zerohash/hxh-mngi`](https://github.com/zerohash/hxh-mngi) (see [`upstream/README.md`](upstream/README.md) and [`upstream/LICENSE`](upstream/LICENSE)).
 - Mode 2 Form 1 EDC/ECC generation in `tools/unecm.py` is derived from `unecm` (`GPL-2.0-or-later`).
+- Project-original tooling is MIT-licensed; see [`LICENSE`](LICENSE) for the component boundaries.
