@@ -2327,7 +2327,7 @@ S10_DLG_0844	SLOT_010	slot10_dialogue	354406	16	Narrador/Otro	Oh, excuse me!\n	�
 S10_DLG_0845	SLOT_010	slot10_dialogue	354434	6	Posadero/Aguas Termales	Yes?\n	¿Sí?\n
 S10_DLG_0846	SLOT_010	slot10_dialogue	354474	54	Posadero/Aguas Termales	Oh, are you a Hunter?\nPlease show me your license.\n	Oh, ¿es usted cazador?\nMuéstreme su licencia.\n
 S10_DLG_0847	SLOT_010	slot10_dialogue	354540	18	Posadero/Aguas Termales	<VAR><PLAYER>-san, is it?\n	¿<VAR><PLAYER>, verdad?\n
-S10_DLG_0848	SLOT_010	slot10_dialogue	354570	76	Posadero/Aguas Termales	By the way, how you came\nto this island... Haa,\nyou don't recall either?\n	Por cierto, ¿recuerda cómo\nllegó a la isla?...\nAh, usted tampoco.\n
+S10_DLG_0848	SLOT_010	slot10_dialogue	354570	76	Posadero/Aguas Termales	By the way, how you came\nto this island... Haa,\nyou don't recall either?\n	Por cierto, ¿recuerda cómo\nllegó a la isla...?\nAh, usted tampoco.\n
 S10_DLG_0849	SLOT_010	slot10_dialogue	354658	80	Posadero/Aguas Termales	Truth is, lately a lot of\npeople who arrive here\nhave lost their memories.\n	La verdad es que muchos\nllegan aquí sin memoria.\n
 S10_DLG_0850	SLOT_010	slot10_dialogue	354750	68	Posadero/Aguas Termales	Nearly every Hunter who\ncomes here has amnesia,\nyou could say.\n	Casi todo cazador que\nllega tiene amnesia, por\nasí decirlo.\n
 S10_DLG_0851	SLOT_010	slot10_dialogue	354830	72	Posadero/Aguas Termales	Since it's your first time,\nlet me start by explaining\nthe island.\n	Ya que es su primera vez,\npermítame explicarle sobre\nla isla.\n
@@ -4544,17 +4544,17 @@ EV883_0007	SLOT_883	event_script	3130	52	Leorio	You're Ogyu, as I recall.\n	Si m
 EV883_0008	SLOT_883	event_script	3196	26	Ogyu	Who are you?\n	¿Y usted quién es?\n
 EV883_0009	SLOT_883	event_script	3236	108	Leorio	Leorio. We met at the\nHunter Exam. Forgotten\nalready?\n	Leorio. Nos vimos en el\nExamen de Cazador. ¿Ya\nlo olvidaste?\n
 EV883_0010	SLOT_883	event_script	3358	142	Ogyu	You don't have any rare\ncards, do you? Then I've\nno business with you.\n	No tiene cartas raras,\n¿verdad? Entonces no\ntengo nada que hablar.\n
-EV883_0011	SLOT_883	event_script	3512	14	Leorio	......\n	......\n
+EV883_0011	SLOT_883	event_script	3512	14	Leorio	......\n	...\n
 EV883_0012	SLOT_883	event_script	3548	56	Killua	Well, if it isn't Ogyu-san.\n	Vaya, si es el señor Ogyu.\n
 EV883_0013	SLOT_883	event_script	3618	48	Ogyu	Ah, Killua-kun, was it.\n	Ah, eras Killua, ¿verdad?\n
 EV883_0014	SLOT_883	event_script	3680	38	Killua	Still after cards?\n	¿Aún buscando cartas?\n
 EV883_0015	SLOT_883	event_script	3732	148	Ogyu	Of course. I'm a card\nhunter. For a card I'd go\nto the ends of the earth.\n	Claro. Soy cazador de\ncartas. Por una iría al\nfin del mundo.\n
-EV883_0016	SLOT_883	event_script	3894	14	Killua	......\n	......\n
+EV883_0016	SLOT_883	event_script	3894	14	Killua	......\n	...\n
 EV883_0017	SLOT_883	event_script	3930	20	Kurapika	Ogyu-san?\n	¿Señor Ogyu?\n
 EV883_0018	SLOT_883	event_script	3964	44	Ogyu	Hm? Kurapika, was it.\n	¿Mm? Kurapika, ¿verdad?\n
 EV883_0019	SLOT_883	event_script	4022	82	Kurapika	Have you lost your memory\ntoo, Ogyu-san?\n	¿Usted también perdió la\nmemoria, señor Ogyu?\n
 EV883_0020	SLOT_883	event_script	4118	120	Ogyu	Yeah, but I've never\nforgotten the cards, not\nfor a moment.\n	Sí, pero jamás olvidé\nlas cartas, ni por un\ninstante.\n
-EV883_0021	SLOT_883	event_script	4252	14	Kurapika	......\n	......\n
+EV883_0021	SLOT_883	event_script	4252	14	Kurapika	......\n	...\n
 EV883_0022	SLOT_883	event_script	4284	134	Ogyu	Hm... I did want that card\nbadly. But so be it.\nI give up for now.\n	Mm... Sí que quería\nesa carta. En fin,\npor ahora lo dejo.\n
 EV883_0023	SLOT_883	event_script	4430	148	Ogyu	Not for good, mind. I hope\nyou've had a change of\nheart by the next time.\n	No para siempre, claro.\nEspero que cambie de idea\npara la próxima vez.\n
 EV883_0024	SLOT_883	event_script	4600	30	Gon	Huh? Ogyu-san?\n	¿Eh? ¿Señor Ogyu?\n
@@ -4840,7 +4840,7 @@ EV907_0039	SLOT_907	event_script	5630	74	Leorio	Hey, granny! Have we not\nmet be
 EV907_0040	SLOT_907	event_script	5718	44	ID_0023	...Not that I know...\n	...Que yo sepa, no...\n
 EV907_0041	SLOT_907	event_script	5776	82	ID_0023	I will ask you one question.\nBy your answer I let you\nthrough, right or left.\n	Te haré una pregunta.\nSegún tu respuesta, pasarás\na la derecha o izquierda.\n
 EV907_0042	SLOT_907	event_script	5862	36	ID_0023	Thump-thump Two-Choice\nQuiiiiiz!\n	¡Quiz palpitante\nde dos opciones!\n
-EV907_0043	SLOT_907	event_script	5906	20	ID_0023	Thump-thump......\n	Pum-pum......\n
+EV907_0043	SLOT_907	event_script	5906	20	ID_0023	Thump-thump......\n	Pum-pum...\n
 EV908_0001	SLOT_908	event_script	4260	56	ID_0043	So, how about it? Fancy a\ngame with me, for a break?\n	¿Qué tal? ¿Quieres jugar\nconmigo para descansar?\n
 EV908_0002	SLOT_908	event_script	4328	84	ID_0043	The rules are simple. I have\nset a time bomb in one of the\nrooms on this floor.\n	Las reglas son simples.\nPuse una bomba de tiempo en\nuna sala de este piso.\n
 EV908_0003	SLOT_908	event_script	4424	66	ID_0043	Find it and defuse it and\nyou win. How about it?\nSimple, no?\n	Si la encuentras\ny la desactivas,\nganas. Suena fácil, ¿no?\n
@@ -4922,7 +4922,7 @@ EV918_0006	SLOT_918	event_script	2826	40	Kastro	No! It is giving off a\nstrange 
 EV918_0007	SLOT_918	event_script	2886	26	Zushi	That was no rabbit, sir.\n	No era un conejo, señor.\n
 EV918_0008	SLOT_918	event_script	2924	12	Narrador/Otro	A rabbit?\n	¿Conejo?\n
 EV919_0001	SLOT_919	event_script	3578	16	Kastro	Hisoka!\n	¡Hisoka!\n
-EV919_0002	SLOT_919	event_script	3608	36	Hisoka	Hm? ......Kastro?\n	¿Mm? ......¿Kastro?\n
+EV919_0002	SLOT_919	event_script	3608	36	Hisoka	Hm? ......Kastro?\n	¿Mm? ...¿Kastro?\n
 EV919_0003	SLOT_919	event_script	3658	76	Kastro	To run into you in a place\nlike this!\n	¡Toparme contigo en un\nlugar como este!\n
 EV919_0004	SLOT_919	event_script	3748	44	Hisoka	Yes... How nostalgic♣\n	Sí... Qué nostalgia♣\n
 EV919_0005	SLOT_919	event_script	3806	10	Kastro	Ngh!\n	¡Ngh!\n
@@ -5322,7 +5322,7 @@ EV967_0040	SLOT_967	event_script	5696	40	Leorio	Hey, granny! Have we not\nmet be
 EV967_0041	SLOT_967	event_script	5750	24	ID_0023	...Not that I know...\n	...Que yo sepa, no...\n
 EV967_0042	SLOT_967	event_script	5788	82	ID_0023	I will ask you one question.\nBy your answer I let you\nthrough, right or left.\n	Te haré una pregunta.\nSegún tu respuesta, pasarás\na la derecha o izquierda.\n
 EV967_0043	SLOT_967	event_script	5874	36	ID_0023	Thump-thump Two-Choice\nQuiiiiiz!\n	¡Quiz palpitante\nde dos opciones!\n
-EV967_0044	SLOT_967	event_script	5918	20	ID_0023	Thump-thump......\n	Pum-pum......\n
+EV967_0044	SLOT_967	event_script	5918	20	ID_0023	Thump-thump......\n	Pum-pum...\n
 EV968_0001	SLOT_968	event_script	1876	56		There is a letter. Take it?\n	Hay una carta.\n¿La tomas?\n
 EV968_0002	SLOT_968	event_script	1946	42		Take? \n YES  \n NO   \n	¿Tomar?\n SÍ\n NO\n
 EV968_0003	SLOT_968	event_script	1998	22		Got Letter 3.   \n	Obtienes Carta 3.\n
