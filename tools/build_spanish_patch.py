@@ -26,8 +26,6 @@ import subprocess
 import sys
 from pathlib import Path
 
-from PIL import Image
-
 TOOLS_DIR = Path(__file__).resolve().parent
 if str(TOOLS_DIR) not in sys.path:
     sys.path.insert(0, str(TOOLS_DIR))
@@ -189,6 +187,8 @@ def render_text_panel(
     box_w: int = 340,
     scale: int = 2,
 ) -> None:
+    from PIL import Image
+
     char_to_gid = {ch: gid for gid, ch in rc.GLYPH_TABLE.items()}
     palette = {
         0: (16, 22, 46),

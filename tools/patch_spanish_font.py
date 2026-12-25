@@ -13,8 +13,6 @@ import struct
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw
-
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import record_codec as rc
 
@@ -240,6 +238,8 @@ def render_verification_images(
     out_cmp: Path,
     out_dlg: Path,
 ) -> None:
+    from PIL import Image, ImageDraw
+
     PALETTE = [
         (18, 16, 36),      # 0: PS1 dialog dark navy background
         (92, 92, 128),     # 1: soft anti-alias halo
