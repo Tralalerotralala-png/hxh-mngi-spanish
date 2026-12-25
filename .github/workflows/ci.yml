@@ -26,3 +26,7 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Compile tool modules
         run: python -m compileall -q tools
+      - name: Run live translation QA
+        run: python tools/qa_translation.py --batches-dir translation_data/batches
+      - name: Validate translation batches
+        run: python tools/validate_batch.py translation_data/batches/batch_*.json
