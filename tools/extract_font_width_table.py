@@ -38,7 +38,7 @@ def load_map(path: Path) -> dict[int, tuple[str, str]]:
     with path.open(encoding="utf-8", newline="") as fh:
         for row in csv.DictReader(fh, delimiter="\t"):
             status = row["status"].strip()
-            if status.startswith("working") or status == "symbol":
+            if status.startswith("working") or status in {"symbol", "spanish-patched"}:
                 result[int(row["source_code"], 16)] = (row["candidate_character"], status)
     return result
 
