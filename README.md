@@ -21,7 +21,7 @@ See [`patch/README_PATCH.md`](patch/README_PATCH.md) for full Spanish patching i
 # PowerShell 5.1+ (with xdelta3.exe in PATH or current directory)
 xdelta3 -d -s .\original.bin .\patch\hxh-mngi-esp-v1.0.15.xdelta .\hxh-mngi-esp-v1.0.15.bin
 (Get-FileHash .\hxh-mngi-esp-v1.0.15.bin).Hash
-# Expected SHA-256: BD26C3E4AA2411FDB94668989315D43AFBE5D26675B777F45801DBF98A08ECC3
+# Expected SHA-256: 5F1F56D9BAA0D39845439125EC9F347C2790EB61605D90C9F71B0FE1594DC883
 ```
 
 ## Repository Layout
