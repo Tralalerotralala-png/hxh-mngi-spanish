@@ -93,7 +93,7 @@ source_code	candidate_character	status	evidence
 00AA	¡	spanish-patched	Spanish glyph '¡'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 5 px; valid in single-16bit and packed-8bit
 00AD	◯	symbol	PlayStation Circle confirm button icon ◯; width 16 px; hardcoded in MIPS 0x80043304 (do not overwrite)
 00AE	'	working	apostrophe '; width 4 px
-00AF	""	working	quotation mark "; width 7 px
+00AF	""""	working	quotation mark "; width 7 px
 00B0	Á	spanish-patched	Spanish glyph 'Á'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 14 px; valid in single-16bit and packed-8bit
 00B1	É	spanish-patched	Spanish glyph 'É'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 11 px; valid in single-16bit and packed-8bit
 00B2	Í	spanish-patched	Spanish glyph 'Í'; injected in Slot 2 low-2bpp (high-2bpp kanji plane preserved); width 6 px; valid in single-16bit and packed-8bit
