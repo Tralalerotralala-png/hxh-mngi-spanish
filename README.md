@@ -9,7 +9,7 @@ Patch-only neutral Latin American **Spanish translation (`v1.0.15`)** and full l
 
 - **100% Translated (`5,582 / 5,582` strings):** Neutral Latin American Spanish (`tú` / `usted` / `ustedes`; no `vosotros` or *voseo*) covering `SLPM_866.51`, `FILE.ARC` `Slots 8/9/10`, and `85` event scripts (`Slots 882..978`), including all `67` dungeons, `66` quest titles, `65` Nen skills, and `365` items/equipment.
 - **Dual-Plane PS1 VWF Font Extension:** Injects `16` Spanish glyphs (`Á É Í Ó Ú Ü Ñ á é í ó ú ü ñ ¿ ¡`) into collision-free low-2bpp slots (`0x001A..0x00B7`) of `FILE.ARC` Slot 2 and updates the 256-slot advance table at `SLPM_866.51 + 0x033918` while leaving `0 / 100,352` high-2bpp kanji bytes altered (`103` total mapped glyphs).
-- **Deterministic Verification (`9 / 9` unit tests passing):** Verified bit-identical `xdelta3 -d` round-trip reconstruction, `MODE2/2352` Form 1 EDC/ECC integrity across all `396 / 54,900` modified sectors, intact `FILE.ARC` (`866` members), direct binary re-decoding of all `5,582` records (`0` mismatches, `0` overflows, `0` unknown words), and `qa_translation.py` (`0` errors).
+- **Deterministic Verification (`10 / 10` unit tests passing):** Verified bit-identical `xdelta3 -d` round-trip reconstruction, `MODE2/2352` Form 1 EDC/ECC integrity across all `396 / 54,900` modified sectors, intact `FILE.ARC` (`866` members), direct binary re-decoding of all `5,582` records (`0` mismatches, `0` overflows, `0` unknown words), and `qa_translation.py` (`0` errors).
 
 ## Quick Start (Patching)
 

@@ -29,7 +29,7 @@ Canonical, non-proprietary source mirror and release patch repository for the ne
 - `inventory_text.py`, `export_text_catalog.py`, `validate_glyph_anchors.py`, `validate_translation_review.py`, `encode_translation_review.py`, and historical audit scripts + seed fixture TSVs.
 
 ### `04-tests-and-fixtures/`
-- `test_pipeline.py` — Deterministic `unittest` suite (`9/9` tests passing: MODE2 extract/rebuild/ECC, 103-glyph codec + fail-closed checks, Slot 2 kanji-plane preservation, reinserter slack/padding order, validator rules, `FILE.ARC` shifts, width alignment, inventory merge).
+- `test_pipeline.py` — Deterministic `unittest` suite (`10/10` tests passing: MODE2 extract/rebuild/ECC, 103-glyph codec + fail-closed checks, Slot 2 kanji-plane preservation, reinserter slack/padding order, validator rules, `FILE.ARC` shifts, width alignment, inventory merge).
 - `roundtrip_fixture.py`, `record_replace_fixture.py`, `ENCODED_PREVIEW_REBUILD.tsv`, `REBUILD_TEST.tsv`.
 
 ### `05-docs-and-governance/` & `patch/`
