@@ -29,7 +29,7 @@ def load_reverse_map(path: Path) -> dict[str, int]:
     with path.open(encoding="utf-8", newline="") as fh:
         for row in csv.DictReader(fh, delimiter="\t"):
             status = row["status"].strip()
-            if status.startswith("working") or status == "symbol":
+            if status.startswith("working") or status in {"symbol", "spanish-patched"}:
                 char = row["candidate_character"]
                 code = int(row["source_code"], 16)
                 if char in result and result[char] != code:

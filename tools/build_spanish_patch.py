@@ -26,8 +26,6 @@ import subprocess
 import sys
 from pathlib import Path
 
-from PIL import Image
-
 TOOLS_DIR = Path(__file__).resolve().parent
 if str(TOOLS_DIR) not in sys.path:
     sys.path.insert(0, str(TOOLS_DIR))
@@ -44,6 +42,9 @@ SECTOR_SIZE = 2352
 VERIFY_CHUNK_SECTORS = 256
 VWF_WIDTH_TABLE_OFFSET = 0x033918
 EXTRACT_STAMP_NAME = ".source_sha256"
+# Published Redump identity for SLPM-86651 original.bin (README / patch/README_PATCH.md).
+REDUMP_ORIGINAL_SIZE = 129_124_800
+REDUMP_ORIGINAL_SHA256 = "5cfd55a181fa9a453039487a244c8937f6c348b230c14d9b74eec5373195a87b"
 
 
 def sha256_file(path: Path) -> str:
@@ -52,6 +53,28 @@ def sha256_file(path: Path) -> str:
         for chunk in iter(lambda: fh.read(1 << 20), b""):
             h.update(chunk)
     return h.hexdigest()
+
+
+def verify_original_dump(
+    path: Path,
+    *,
+    expected_size: int = REDUMP_ORIGINAL_SIZE,
+    expected_sha256: str = REDUMP_ORIGINAL_SHA256,
+) -> str:
+    """Refuse to proceed unless `path` matches the published Redump size and SHA-256."""
+    if not path.is_file():
+        raise FileNotFoundError(f"original.bin not found: {path}")
+    size = path.stat().st_size
+    if size != expected_size:
+        raise ValueError(
+            f"{path} size {size} does not match published Redump size {expected_size}"
+        )
+    digest = sha256_file(path)
+    if digest.lower() != expected_sha256.lower():
+        raise ValueError(
+            f"{path} SHA-256 {digest} does not match published Redump SHA-256 {expected_sha256}"
+        )
+    return digest
 
 
 def ensure_extracted(bin_path: Path, out_dir: Path) -> dict[str, Path]:
@@ -173,6 +196,8 @@ def render_text_panel(
     box_w: int = 340,
     scale: int = 2,
 ) -> None:
+    from PIL import Image
+
     char_to_gid = {ch: gid for gid, ch in rc.GLYPH_TABLE.items()}
     palette = {
         0: (16, 22, 46),
@@ -369,6 +394,8 @@ def render_game_previews(
 
 
 def build_and_verify(args: argparse.Namespace) -> dict:
+    orig_sha = verify_original_dump(args.original_bin)
+
     work_dir: Path = args.work_dir
     work_dir.mkdir(parents=True, exist_ok=True)
 
@@ -410,7 +437,6 @@ def build_and_verify(args: argparse.Namespace) -> dict:
     args.out_iso.parent.mkdir(parents=True, exist_ok=True)
     rebuild_iso.rebuild(args.english_bin, args.out_iso, files_dir)
     built_sha = sha256_file(args.out_iso)
-    orig_sha = sha256_file(args.original_bin)
     print(f"[BUILD] Original JP BIN SHA-256 : {orig_sha}")
     print(f"[BUILD] Spanish ISO SHA-256     : {built_sha}")
 

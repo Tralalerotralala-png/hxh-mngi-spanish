@@ -9,6 +9,7 @@ EDC/ECC and sync/subheader bytes.
 from __future__ import annotations
 
 import argparse
+import re
 from pathlib import Path
 
 
@@ -16,6 +17,36 @@ SECTOR_SIZE = 2352
 DATA_OFFSET = 24
 DATA_SIZE = 2048
 SYNC_PATTERN = b"\x00" + (b"\xff" * 10) + b"\x00"
+# Conservative ISO9660-style root filename: letters, digits, dot, underscore, hyphen.
+# Rejects empty names, ".", "..", separators, and any other punctuation.
+_SAFE_ISO_FILENAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
+
+
+def validate_iso_filename(name: str) -> str:
+    """Return `name` if it is a single safe path component; otherwise fail closed."""
+    if not isinstance(name, str) or not name or name in {".", ".."}:
+        raise ValueError(f"Unsafe ISO filename: {name!r}")
+    if "/" in name or "\\" in name or "\x00" in name or ".." in name:
+        raise ValueError(f"Unsafe ISO filename: {name!r}")
+    if Path(name).is_absolute() or not _SAFE_ISO_FILENAME.fullmatch(name):
+        raise ValueError(f"Unsafe ISO filename: {name!r}")
+    return name
+
+
+def confined_child_path(root: Path, name: str) -> Path:
+    """Join `name` under `root` and require the resolved path to stay inside `root`."""
+    safe_name = validate_iso_filename(name)
+    root_resolved = root.resolve()
+    resolved = (root_resolved / safe_name).resolve()
+    try:
+        resolved.relative_to(root_resolved)
+    except ValueError as exc:
+        raise ValueError(
+            f"Resolved path {resolved} escapes directory {root_resolved}"
+        ) from exc
+    if resolved == root_resolved:
+        raise ValueError(f"Resolved path {resolved} is not a file inside {root_resolved}")
+    return resolved
 
 
 def u32le(data: bytes) -> int:
@@ -81,7 +112,7 @@ def extract(image_path: Path, output_dir: Path) -> None:
             name = entry["name"].split(";", 1)[0]
             if name in ("", "\x00", "\x01") or entry["flags"] & 2:
                 continue
-            destination = output_dir / name
+            destination = confined_child_path(output_dir, name)
             remaining = entry["size"]
             sector_count = (remaining + DATA_SIZE - 1) // DATA_SIZE
             image.seek(entry["lba"] * SECTOR_SIZE)

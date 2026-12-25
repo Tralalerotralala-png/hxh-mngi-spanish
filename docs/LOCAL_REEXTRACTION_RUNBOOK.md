@@ -96,7 +96,7 @@ Compare hashes (`Get-FileHash` or `sha256sum`) — they must match identically (
 
 ## 6. Run automated test suite & locate font bitmap
 
-Run the unit test suite (`6/6` must pass):
+Run the unit test suite (`10/10` must pass):
 ```sh
 python3 -m unittest discover -s tests -v
 ```

@@ -20,7 +20,7 @@ In v1.0.6 the menu labels share a font size, a baseline and a horizontal scale. 
 
 ## Audit result
 
-The 5,579-entry text catalog and the English-baseline encoded text pools contain the in-game menus and file-management labels, but no encoded `Press Start`, `New Game`, `Continue`, or `Configuration` records. `3MIN.DAT` is bit-identical between the Japanese source and the English v1.1 baseline. The valid `FILE.ARC` TIM resources inspected so far are font, sprite, portrait, and map assets; none contains these title labels as editable text.
+The 5,582-entry text catalog and the English-baseline encoded text pools contain the in-game menus and file-management labels, but no encoded `Press Start`, `New Game`, `Continue`, or `Configuration` records. `3MIN.DAT` is bit-identical between the Japanese source and the English v1.1 baseline. The valid `FILE.ARC` TIM resources inspected so far are font, sprite, portrait, and map assets; none contains these title labels as editable text.
 
 The v1.0.1 context pass recorded the title-screen targets. The subsequent DuckStation VRAM dumps identified the raw Slot 32 container used by the v1.0.4 patch.
 

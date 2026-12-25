@@ -623,7 +623,7 @@
     "max_px_per_line": 166,
     "speaker": "",
     "en": "Slow Normal Fast\n",
-    "es": "Lento Norm. Rápi"
+    "es": "Lento Norm. Ráp."
   },
   {
     "id": "EXE_POOL_0019",
@@ -742,7 +742,7 @@
     "max_px_per_line": 160,
     "speaker": "",
     "en": "Ally Ctrl\nAutoTurn\nVibrate\nSound\n",
-    "es": "CtrlAlia\nAutoTurn\nVibr.\nSonido"
+    "es": "CtrlAlia\nTurno auto\nVibr.\nSonido"
   },
   {
     "id": "EXE_POOL_0026",
@@ -759,7 +759,7 @@
     "max_px_per_line": 160,
     "speaker": "",
     "en": "<PLAYER> was stolen!",
-    "es": "<PLAYER> rob."
+    "es": "¡<PLAYER> robado!"
   },
   {
     "id": "EXE_POOL_0027",
@@ -929,7 +929,7 @@
     "max_px_per_line": 224,
     "speaker": "",
     "en": "?\nAre you sure?  \n",
-    "es": "?\n¿Seguro?"
+    "es": "¿?\n¿Seguro?"
   },
   {
     "id": "EXE_ALLY_0005",

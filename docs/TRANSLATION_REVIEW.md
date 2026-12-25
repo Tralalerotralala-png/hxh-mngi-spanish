@@ -1,10 +1,10 @@
 # Translation review & full release summary
 
-`analysis/TRANSLATION_REVIEW.tsv` and `analysis/TRANSLATION_ENCODED_PREVIEW.tsv` document the **11 audited seed records** fixed during the encoding audit, while **`analysis/SPANISH_TRANSLATION_CATALOG.tsv`** (`5,579` rows) and **`translation_data/batches/batch_01..batch_17.json`** contain the complete, shipped Spanish translation (`v1.0`).
+`analysis/TRANSLATION_REVIEW.tsv` and `analysis/TRANSLATION_ENCODED_PREVIEW.tsv` document the **11 audited seed records** fixed during the encoding audit, while **`analysis/SPANISH_TRANSLATION_CATALOG.tsv`** (`5,582` rows) and **`translation_data/batches/batch_01..batch_17.json`** contain the complete, shipped Spanish translation (`v1.0.15`).
 
-## Audited seed decisions (reconciled with final v1.0 release)
+## Audited seed decisions (encoding audit; forms retained in later releases)
 
-| Legacy offset | Actual decoded token | Decoded game context | Shipped Spanish v1.0 form | Final status |
+| Legacy offset | Actual decoded token | Decoded game context | Shipped Spanish form | Final status |
 | --- | --- | --- | --- | --- |
 | `0x00141022` | `jewelry` | `"bronze / horns for / jewelry."` | `joyería` | **Shipped** (`í` via `0x0036`) |
 | `0x0014104E` | `Gather` | `"Thorn Violet / Gather one thorn / violet for meds."` | `Reúne` | **Shipped** (`ú` via `0x0057`) |
@@ -18,10 +18,10 @@
 | `0x00144B26` | `None` | `"None can join / you yet."` | `Nadie` | **Shipped** |
 | `0x04B55742` | `gone` | `"gone."` | `ido` | **Shipped** |
 
-## Final QA & binary re-decode verification (`5,579 / 5,579` records)
+## Final QA & binary re-decode verification (`5,582 / 5,582` records)
 
-- `tools/validate_batch.py` & `tools/qa_translation.py` across `batch_01..batch_17`: **`5,579 / 5,579` translated, `Errors: 0, Warnings: 1`** (the sole warning is benign `S9_R2_0002: '<PLAYER> Jenny'`).
-- `tools/build_spanish_patch.py --verify`: re-decoded all `5,579 / 5,579` Spanish entries directly from `xdelta3`-reconstructed `roundtrip.bin` (`SLPM_866.51` + `FILE.ARC` Slots `8, 9, 10, 882..978`) with **`0` mismatches** and **`0` unknown words**.
+- `tools/validate_batch.py` & `tools/qa_translation.py` across `batch_01..batch_17`: **`5,582 / 5,582` translated, `Errors: 0, Warnings: 1`** (the sole warning is benign `S9_R2_0002: '<PLAYER> Jenny'`).
+- `tools/build_spanish_patch.py --verify`: re-decoded all `5,582 / 5,582` Spanish entries directly from `xdelta3`-reconstructed `roundtrip.bin` (`SLPM_866.51` + `FILE.ARC` Slots `8, 9, 10, 882..978`) with **`0` mismatches** and **`0` unknown words**.
 - Note: `analysis/TRANSLATION_REVIEW.tsv` and `TRANSLATION_ENCODED_PREVIEW.tsv` remain preserved as regression fixtures for `tests/test_pipeline.py` (`test_review_validator_and_fail_closed_encoder`), while production Spanish encoding across the full game is governed by `translation_data/batches/`, `tools/reinsert_all_text.py`, and `analysis/SPANISH_TRANSLATION_CATALOG.tsv`.
 
-Last updated: 2026-12-07
+Last updated: 2026-12-25

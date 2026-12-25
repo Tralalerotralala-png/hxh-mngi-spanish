@@ -15,6 +15,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: '3.12'
@@ -26,3 +28,55 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Compile tool modules
         run: python -m compileall -q tools
+      - name: Run live translation QA
+        run: python tools/qa_translation.py
+      - name: Validate translation batches
+        run: python tools/validate_batch.py translation_data/batches/batch_*.json
+      - name: Fail if disc images or extracted payloads are tracked
+        run: |
+          python3 - <<'PY'
+          import os
+          import subprocess
+
+          denied_names = {"FILE.ARC", "3MIN.DAT", "SLPM_866.51", "SYSTEM.CNF"}
+          denied_suffixes = (".bin", ".iso")
+          tracked = [
+              path.decode()
+              for path in subprocess.check_output(["git", "ls-files", "-z"]).split(b"\0")
+              if path
+          ]
+          hits = []
+          for path in tracked:
+              base = os.path.basename(path)
+              if base in denied_names or base.lower().endswith(denied_suffixes):
+                  hits.append(path)
+          if hits:
+              print("Tracked disc images or extracted payloads:")
+              for hit in hits:
+                  print(f"  {hit}")
+              raise SystemExit(1)
+          print("No tracked disc images or extracted payloads.")
+          PY
+      - name: Verify v1.0.15 patch SHA-256
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import re
+          from pathlib import Path
+
+          patch_path = Path("patch/hxh-mngi-esp-v1.0.15.xdelta")
+          readme = Path("patch/README_PATCH.md").read_text(encoding="utf-8")
+          match = re.search(
+              r"`patch/hxh-mngi-esp-v1\.0\.15\.xdelta`.*?`([0-9a-fA-F]{64})`",
+              readme,
+              re.S,
+          )
+          if not match:
+              raise SystemExit("Could not find patch SHA-256 in patch/README_PATCH.md")
+          expected = match.group(1).lower()
+          actual = hashlib.sha256(patch_path.read_bytes()).hexdigest()
+          print(f"patch/README_PATCH.md: {expected}")
+          print(f"{patch_path}: {actual}")
+          if actual != expected:
+              raise SystemExit("Patch SHA-256 does not match patch/README_PATCH.md")
+          PY
