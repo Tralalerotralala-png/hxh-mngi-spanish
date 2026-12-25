@@ -52,13 +52,15 @@ if (-not (Test-Path -LiteralPath $Path -PathType Leaf)) {
 $file = Get-Item -LiteralPath $Path
 $md5 = (Get-FileHash -LiteralPath $Path -Algorithm MD5).Hash.ToUpperInvariant()
 $sha1 = (Get-FileHash -LiteralPath $Path -Algorithm SHA1).Hash.ToUpperInvariant()
+$sha256 = (Get-FileHash -LiteralPath $Path -Algorithm SHA256).Hash.ToUpperInvariant()
 $crc32 = [SpanishTranslation.Crc32]::Compute($Path)
 
 $checks = @(
     [pscustomobject]@{ Name = 'Size'; Expected = '129124800'; Actual = [string]$file.Length },
     [pscustomobject]@{ Name = 'CRC32'; Expected = 'AA4F8A5E'; Actual = $crc32 },
     [pscustomobject]@{ Name = 'MD5'; Expected = 'E45F41D921A446D9EEED52C16BBE94E4'; Actual = $md5 },
-    [pscustomobject]@{ Name = 'SHA-1'; Expected = 'AF7F343CB4B2F3F5055CEF78A5238D490C63C7DA'; Actual = $sha1 }
+    [pscustomobject]@{ Name = 'SHA-1'; Expected = 'AF7F343CB4B2F3F5055CEF78A5238D490C63C7DA'; Actual = $sha1 },
+    [pscustomobject]@{ Name = 'SHA-256'; Expected = '5CFD55A181FA9A453039487A244C8937F6C348B230C14D9B74EEC5373195A87B'; Actual = $sha256 }
 )
 
 $checks | Add-Member -MemberType NoteProperty -Name Match -Value $false -PassThru |

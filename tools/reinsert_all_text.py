@@ -162,6 +162,38 @@ def encode_tokens_fitted(
     return best_words, pad_words
 
 
+def require_reinsert_span(buf: bytes | bytearray, offset: int, cap_bytes: int, target: str) -> None:
+    """Fail closed unless the write stays inside `buf` and `cap_bytes` is even."""
+    if not isinstance(offset, int) or isinstance(offset, bool):
+        raise ValueError(f"{target}: offset must be an integer, got {offset!r}")
+    if not isinstance(cap_bytes, int) or isinstance(cap_bytes, bool):
+        raise ValueError(f"{target}: cap_bytes must be an integer, got {cap_bytes!r}")
+    if cap_bytes < 0 or cap_bytes % 2 != 0:
+        raise ValueError(f"{target}: cap_bytes must be a non-negative even integer, got {cap_bytes}")
+    if offset < 0 or offset + cap_bytes > len(buf):
+        raise ValueError(
+            f"{target}: write [{offset}, {offset + cap_bytes}) exceeds buffer size {len(buf)}"
+        )
+
+
+def resolve_reinsert_buffer(
+    target: str,
+    exe_mut: bytearray,
+    slot_bufs: dict[int, bytearray],
+) -> bytearray:
+    if target == "SLPM_866.51":
+        return exe_mut
+    if target.startswith("SLOT_"):
+        try:
+            slot = int(target.split("_")[1])
+        except (IndexError, ValueError) as exc:
+            raise ValueError(f"Unknown target {target}") from exc
+        if slot not in slot_bufs:
+            raise ValueError(f"Missing slot buffer for {target}")
+        return slot_bufs[slot]
+    raise ValueError(f"Unknown target {target}")
+
+
 def load_arc_members(arc: bytes) -> dict[int, tuple[int, int]]:
     members: dict[int, tuple[int, int]] = {}
     for slot in range(1024):
@@ -217,10 +249,15 @@ def apply_batches(
                     text = text + "\n"
 
             tokens = tokenize_text(text, use_english_table=use_english)
+            target = entry["target"]
+            off = entry["offset"]
+            cap_bytes = entry["cap_bytes"]
+            dest = resolve_reinsert_buffer(target, exe_mut, slot_bufs)
+            require_reinsert_span(dest, off, cap_bytes, target)
             try:
                 words, pad_words = encode_tokens_fitted(
                     tokens,
-                    entry["cap_bytes"],
+                    cap_bytes,
                     allow_packed=bool(entry["allow_packed"]),
                     fixed_pad_lines=bool(entry.get("fixed_pad_lines", False)),
                 )
@@ -243,17 +280,9 @@ def apply_batches(
                     f"{entry['id']}: expected {entry['cap_bytes']}B, got {len(out_bytes)}B"
                 )
 
-            target = entry["target"]
-            off = entry["offset"]
             seen_ranges.setdefault(target, []).append((off, off + len(out_bytes), entry["id"]))
 
-            if target == "SLPM_866.51":
-                exe_mut[off : off + len(out_bytes)] = out_bytes
-            elif target.startswith("SLOT_"):
-                slot = int(target.split("_")[1])
-                slot_bufs[slot][off : off + len(out_bytes)] = out_bytes
-            else:
-                raise ValueError(f"Unknown target {target}")
+            dest[off : off + len(out_bytes)] = out_bytes
             stats["patched"] += 1
 
     # Overlap guard

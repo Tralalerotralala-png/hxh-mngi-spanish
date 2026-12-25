@@ -14,8 +14,10 @@ import struct
 from pathlib import Path
 
 try:
+    from .extract_iso import confined_child_path
     from .unecm import eccedc_generate
 except ImportError:
+    from extract_iso import confined_child_path
     from unecm import eccedc_generate
 
 
@@ -124,7 +126,7 @@ def rebuild(source: Path, output: Path, files_dir: Path) -> None:
         for entry in entries:
             if entry["flags"] & 2 or entry["short_name"] in ("", "\x00", "\x01"):
                 continue
-            replacement = files_dir / entry["short_name"]
+            replacement = confined_child_path(files_dir, entry["short_name"])
             if not replacement.is_file():
                 continue
             data = replacement.read_bytes()
