@@ -1,11 +1,10 @@
 """Encode Spanish title labels in the original Slot 32 texture rectangles."""
 
+from __future__ import annotations
+
 from hashlib import sha256
 from math import ceil, floor
 from pathlib import Path
-
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
-
 
 WIDTH = 256
 OVERSAMPLE = 4
@@ -31,6 +30,8 @@ ATLASES = (
 
 
 def load_label_font() -> ImageFont.FreeTypeFont:
+    from PIL import ImageFont
+
     try:
         return ImageFont.truetype("arialbd.ttf", size=13 * OVERSAMPLE)
     except OSError:
@@ -39,6 +40,8 @@ def load_label_font() -> ImageFont.FreeTypeFont:
 
 def encode_label(label: str, width: int, height: int, font: ImageFont.FreeTypeFont,
                  horizontal_scale: float, center: float) -> bytes:
+    from PIL import Image, ImageDraw, ImageFilter
+
     left, top, right, bottom = font.getbbox(label, anchor="ls")
     y_top = floor(top / OVERSAMPLE)
     y_bottom = ceil(bottom / OVERSAMPLE)
@@ -101,6 +104,8 @@ def patch_title_menu(arc: bytearray, member: tuple[int, int], preview_dir: Path 
             low | (high << 4) for low, high in zip(pixels[::2], pixels[1::2])
         )
         if preview_dir is not None:
+            from PIL import Image
+
             preview_dir.mkdir(parents=True, exist_ok=True)
             preview = Image.frombytes("L", (WIDTH, len(pixels) // WIDTH), bytes(i * 17 for i in pixels))
             preview.resize((preview.width * 2, preview.height * 2), Image.Resampling.NEAREST).save(
