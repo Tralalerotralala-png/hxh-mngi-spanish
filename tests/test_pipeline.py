@@ -118,6 +118,46 @@ def _build_synthetic_disc(slpm_bytes: bytes, file_arc_bytes: bytes) -> bytearray
     return image
 
 
+def _build_extract_cache_disc(
+    system_cnf: bytes,
+    slpm_bytes: bytes,
+    file_arc_bytes: bytes,
+    min_dat: bytes,
+) -> bytearray:
+    """Synthetic disc with the four files ensure_extracted() requires."""
+    total_sectors = 32
+    sectors = [bytearray(b"\x00" * 2048) for _ in range(total_sectors)]
+
+    pvd = bytearray(2048)
+    pvd[0] = 1
+    pvd[1:6] = b"CD001"
+    pvd[6] = 1
+    root_rec = _make_iso_dir_record("\x00", 18, 2048, flags=2)
+    pvd[156 : 156 + len(root_rec)] = root_rec
+    sectors[16] = pvd
+
+    root_dir = bytearray(2048)
+    entries = (
+        _make_iso_dir_record("\x00", 18, 2048, flags=2)
+        + _make_iso_dir_record("\x01", 18, 2048, flags=2)
+        + _make_iso_dir_record("SYSTEM.CNF;1", 19, len(system_cnf), flags=0)
+        + _make_iso_dir_record("SLPM_866.51;1", 20, len(slpm_bytes), flags=0)
+        + _make_iso_dir_record("3MIN.DAT;1", 23, len(min_dat), flags=0)
+        + _make_iso_dir_record("FILE.ARC;1", 24, len(file_arc_bytes), flags=0)
+    )
+    root_dir[: len(entries)] = entries
+    sectors[18] = root_dir
+    sectors[19][: len(system_cnf)] = system_cnf
+    sectors[20][: len(slpm_bytes)] = slpm_bytes
+    sectors[23][: len(min_dat)] = min_dat
+    sectors[24][: len(file_arc_bytes)] = file_arc_bytes
+
+    image = bytearray()
+    for lba, payload in enumerate(sectors):
+        image.extend(_make_mode2_form1_sector(lba, bytes(payload)))
+    return image
+
+
 class PipelineAuditTests(unittest.TestCase):
     def test_chunked_sector_verification_validates_only_changed_sectors(self) -> None:
         original = b"".join(
@@ -474,6 +514,47 @@ class PipelineAuditTests(unittest.TestCase):
         bad_over = dict(base_entry, cap_bytes=8)
         errs_o, _ = validate_batch.validate_entry(bad_over, widths)
         self.assertTrue(any("byte overflow" in e for e in errs_o), errs_o)
+
+    def test_ensure_extracted_reuses_cache_only_for_matching_source_hash(self) -> None:
+        system_cnf = b"BOOT=cdrom:\\SLPM_866.51;1\r\n"
+        slpm = b"SLPM-ORIGINAL-BYTES"
+        file_arc = b"FILE-ARC-ORIGINAL"
+        min_dat = b"3MIN-ORIGINAL"
+        disc = _build_extract_cache_disc(system_cnf, slpm, file_arc, min_dat)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_dir = Path(tmp)
+            src_bin = tmp_dir / "source.bin"
+            src_bin.write_bytes(disc)
+            extracted_dir = tmp_dir / "extracted"
+
+            first = build_spanish_patch.ensure_extracted(src_bin, extracted_dir)
+            self.assertEqual(first["SLPM_866.51"].read_bytes(), slpm)
+            stamp = extracted_dir / build_spanish_patch.EXTRACT_STAMP_NAME
+            self.assertEqual(
+                stamp.read_text(encoding="utf-8").strip(),
+                hashlib.sha256(disc).hexdigest(),
+            )
+
+            marker = b"STALE-CACHE-MARKER"
+            (extracted_dir / "SLPM_866.51").write_bytes(marker)
+            reused = build_spanish_patch.ensure_extracted(src_bin, extracted_dir)
+            self.assertEqual(reused["SLPM_866.51"].read_bytes(), marker)
+
+            changed = bytearray(disc)
+            changed[-1] ^= 0x01
+            src_bin.write_bytes(changed)
+            refreshed = build_spanish_patch.ensure_extracted(src_bin, extracted_dir)
+            self.assertEqual(refreshed["SLPM_866.51"].read_bytes(), slpm)
+            self.assertEqual(
+                stamp.read_text(encoding="utf-8").strip(),
+                hashlib.sha256(changed).hexdigest(),
+            )
+
+            stamp.unlink()
+            (extracted_dir / "SLPM_866.51").write_bytes(marker)
+            unstamped = build_spanish_patch.ensure_extracted(src_bin, extracted_dir)
+            self.assertEqual(unstamped["SLPM_866.51"].read_bytes(), slpm)
 
 
 if __name__ == "__main__":

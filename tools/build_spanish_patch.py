@@ -41,6 +41,7 @@ import unecm
 SECTOR_SIZE = 2352
 VERIFY_CHUNK_SECTORS = 256
 VWF_WIDTH_TABLE_OFFSET = 0x033918
+EXTRACT_STAMP_NAME = ".source_sha256"
 # Published Redump identity for SLPM-86651 original.bin (README / patch/README_PATCH.md).
 REDUMP_ORIGINAL_SIZE = 129_124_800
 REDUMP_ORIGINAL_SHA256 = "5cfd55a181fa9a453039487a244c8937f6c348b230c14d9b74eec5373195a87b"
@@ -78,8 +79,16 @@ def verify_original_dump(
 
 def ensure_extracted(bin_path: Path, out_dir: Path) -> dict[str, Path]:
     needed = ("SYSTEM.CNF", "SLPM_866.51", "FILE.ARC", "3MIN.DAT")
-    if not all((out_dir / name).is_file() for name in needed):
+    source_sha = sha256_file(bin_path)
+    stamp_path = out_dir / EXTRACT_STAMP_NAME
+    cached = (
+        all((out_dir / name).is_file() for name in needed)
+        and stamp_path.is_file()
+        and stamp_path.read_text(encoding="utf-8").strip().lower() == source_sha
+    )
+    if not cached:
         extract_iso.extract(bin_path, out_dir)
+        stamp_path.write_text(source_sha + "\n", encoding="utf-8")
     return {name: out_dir / name for name in needed}
 
 
