@@ -62,4 +62,4 @@ If you find these open-source tools and utilities helpful, voluntary support for
 
 - Upstream English v1.1 baseline: [`zerohash/hxh-mngi`](https://github.com/zerohash/hxh-mngi) (see [`upstream/README.md`](upstream/README.md) and [`upstream/LICENSE`](upstream/LICENSE)).
 - Mode 2 Form 1 EDC/ECC generation in `tools/unecm.py` is derived from `unecm` (`GPL-2.0-or-later`).
-- Project-original tooling is MIT-licensed; see [`LICENSE`](LICENSE) for the component boundaries.
+- Project-original tooling is licensed under the MIT + NO CLAUDE License (`MITNC-1.0`); see [`LICENSE`](LICENSE) for the component boundaries.
