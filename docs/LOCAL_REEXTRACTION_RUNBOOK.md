@@ -1,5 +1,7 @@
 # Local Re-Extraction & Verification Runbook
 
+> **Historical procedure (2026-12-06).** This runbook records the original clean re-extraction and font-scan steps. The current release is v1.0.15 with `5,582` translated strings and `10/10` unit tests in `tests/test_pipeline.py`. Apply `patch/hxh-mngi-esp-v1.0.15.xdelta` for the shipped patch. The `6/6` test count and “next reverse-engineering step” below are preserved as historical findings from this procedure.
+
 Run these steps in your local workspace where the owner-supplied `SLPM-86651` `.bin` image and English baseline `.bin` reside. Do not commit or upload disc images or extracted game binaries.
 
 > **PowerShell 5.1 safety note:** Every PowerShell command below is single-line (`<200` chars) with a `Test-Path` guard; never paste multi-line `@' ... '@` here-strings into PowerShell 5.1.

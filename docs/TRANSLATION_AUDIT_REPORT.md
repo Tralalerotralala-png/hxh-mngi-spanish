@@ -1,5 +1,7 @@
 # Translation & Engineering Audit Report — *Hunter × Hunter: Maboroshi no Greed Island* (Spanish)
 
+> **Historical audit (2026-12-06).** The findings, remediations, and `6/6` test results below describe the project at that date, before the full Spanish translation shipped. They are preserved as historical record. The current release is v1.0.15 with `5,582` translated strings, `10/10` unit tests, and `patch/hxh-mngi-esp-v1.0.15.xdelta`. See [`STATUS.md`](STATUS.md).
+
 **Audit date:** 2026-12-06  
 **Target disc:** `SLPM-86651` (*Hunter × Hunter: Maboroshi no Greed Island*, PlayStation NTSC-J, 129,124,800 bytes)  
 **English baseline:** `hxh-mngi` v1.1 (`upstream/hxh-mngi-eng-v1.1.xdelta`)  

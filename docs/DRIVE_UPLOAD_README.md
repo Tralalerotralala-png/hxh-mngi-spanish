@@ -1,5 +1,7 @@
 # Spanish translation — Drive upload manifest
 
+> **Historical snapshot (2026-12-06).** The counts below are the verified Drive package from that date, including `6/6` unit tests. The current release is v1.0.15 with `5,582` translated strings and `10/10` unit tests. Use [`HUNTER_X_HUNTER_SPANISH_TRANSLATION_DRIVE_MANIFEST.md`](HUNTER_X_HUNTER_SPANISH_TRANSLATION_DRIVE_MANIFEST.md) and [`STATUS.md`](STATUS.md) for current deliverables.
+
 Shareable documentation, analysis, and source package for *Hunter × Hunter: Maboroshi no Greed Island* (`SLPM-86651`, neutral Latin American Spanish).
 
 See [`HUNTER_X_HUNTER_SPANISH_TRANSLATION_DRIVE_MANIFEST.md`](HUNTER_X_HUNTER_SPANISH_TRANSLATION_DRIVE_MANIFEST.md) for the canonical top-level and `Source-Library/` inventory.

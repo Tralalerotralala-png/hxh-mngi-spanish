@@ -18,9 +18,9 @@ In v1.0.6 the menu labels share a font size, a baseline and a horizontal scale. 
 | Save Game | Guardar partida | File-management action. |
 | Quit / Leave | Salir | Exit the current menu or location. |
 
-## Audit result
+## Audit result (historical)
 
-The 5,579-entry text catalog and the English-baseline encoded text pools contain the in-game menus and file-management labels, but no encoded `Press Start`, `New Game`, `Continue`, or `Configuration` records. `3MIN.DAT` is bit-identical between the Japanese source and the English v1.1 baseline. The valid `FILE.ARC` TIM resources inspected so far are font, sprite, portrait, and map assets; none contains these title labels as editable text.
+The then-current 5,579-entry text catalog and the English-baseline encoded text pools contained the in-game menus and file-management labels, but no encoded `Press Start`, `New Game`, `Continue`, or `Configuration` records. `3MIN.DAT` is bit-identical between the Japanese source and the English v1.1 baseline. The valid `FILE.ARC` TIM resources inspected at that time were font, sprite, portrait, and map assets; none contained these title labels as editable text. The current shipped catalog has `5,582` entries; the title labels remain texture patches rather than encoded text records.
 
 The v1.0.1 context pass recorded the title-screen targets. The subsequent DuckStation VRAM dumps identified the raw Slot 32 container used by the v1.0.4 patch.
 
@@ -32,4 +32,4 @@ The v1.0.1 context pass recorded the title-screen targets. The subsequent DuckSt
 - `at the end` as temporal position: `al final`.
 - `after all` as a concluding realization: `así que sí...` or `después de todo`, depending on sentence function.
 
-Last updated: 2026-12-07
+Last updated: 2026-12-25

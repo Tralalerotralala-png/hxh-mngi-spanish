@@ -14,7 +14,7 @@ With --verify, reconstructs roundtrip.bin from original.bin + .xdelta and verifi
   - MODE2 Form 1 sync/mode/form + regenerated EDC/ECC on every modified sector.
   - Exact SYSTEM.CNF and 3MIN.DAT parity vs original.bin.
   - Exact FILE.ARC directory parity vs English v1.1 baseline and 0 high-2bpp kanji changes in Slot 2.
-  - Exact binary re-decode parity across all 5,579 translated records directly from roundtrip.bin.
+  - Exact binary re-decode parity across all 5,582 translated records directly from roundtrip.bin.
   - Visual PNG screen previews rendered directly from roundtrip.bin's Slot 2 bitmap font + VWF widths.
 """
 from __future__ import annotations

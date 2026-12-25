@@ -1,5 +1,7 @@
 # Source handoff
 
+> **Historical handoff.** The original next step was to validate the source dump and build a text extractor. That extractor now exists (`tools/extract_iso.py`, `tools/extract_all_text.py`). The current release is v1.0.15: `5,582` translated strings, `10/10` unit tests, and `patch/hxh-mngi-esp-v1.0.15.xdelta`. See [`STATUS.md`](STATUS.md) and [`../README.md`](../README.md).
+
 Place a user-owned dump of the supported Japanese disc here only when it is
 available locally. Do not commit or redistribute it.
 
