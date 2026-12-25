@@ -2,8 +2,9 @@
 """Dual-mode Spanish glyph round-trip fixture using verified GLYPH_TABLE codes.
 
 Verifies mixed-case single-16bit and packed-8bit encode/decode round-trips for
-ASCII-representable neutral Spanish strings and confirms fail-closed rejection
-of unmapped accented Spanish characters (áéíóúüñ¿¡) until font glyphs exist.
+ASCII-representable Spanish strings and mapped Spanish glyphs (áéíóúüñ¿¡ and
+uppercase counterparts), and confirms fail-closed rejection of unmapped
+characters such as semicolon.
 """
 from __future__ import annotations
 
@@ -38,7 +39,8 @@ EXPECTED_PACKED = {
     "Gusano de roca": "Gusano de roca",
 }
 
-UNSUPPORTED_ACCENT_SAMPLES = ("Sueño", "joyería", "¿Hola?")
+SPANISH_ROUNDTRIP_SAMPLES = ("Sueño", "joyería", "¿Hola?")
+UNSUPPORTED_SAMPLES = (";",)
 
 
 def encode(text: str) -> tuple[int, ...]:
@@ -64,13 +66,29 @@ def main() -> None:
             raise SystemExit(f"packed-8bit decode mismatch for {text!r}")
         print(f"packed-8bit  {text}: encode/decode OK ({len(packed_words)} words)")
 
-    for sample in UNSUPPORTED_ACCENT_SAMPLES:
+    for sample in SPANISH_ROUNDTRIP_SAMPLES:
+        single_codes = encode_single_glyph(sample)
+        if decode(single_codes) != sample:
+            raise SystemExit(f"single-16bit Spanish decode mismatch for {sample!r}")
+        print(f"single-16bit {sample}: encode/decode OK")
+        packed_words = encode_packed_dialogue(sample)
+        if decode(packed_words) != sample:
+            raise SystemExit(f"packed-8bit Spanish decode mismatch for {sample!r}")
+        print(f"packed-8bit  {sample}: encode/decode OK ({len(packed_words)} words)")
+
+    for sample in UNSUPPORTED_SAMPLES:
         try:
             encode_single_glyph(sample)
         except ValueError:
-            print(f"fail-closed  {sample}: rejected missing Spanish glyph OK")
+            print(f"fail-closed  {sample}: rejected unmapped glyph OK")
         else:
-            raise SystemExit(f"expected ValueError for unmapped Spanish glyphs in {sample!r}")
+            raise SystemExit(f"expected ValueError for unmapped glyph in {sample!r}")
+        try:
+            encode_packed_dialogue(sample)
+        except ValueError:
+            print(f"fail-closed  packed {sample}: rejected unmapped glyph OK")
+        else:
+            raise SystemExit(f"expected ValueError for unmapped packed glyph in {sample!r}")
 
 
 if __name__ == "__main__":
