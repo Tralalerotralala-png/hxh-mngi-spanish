@@ -1,6 +1,7 @@
 # Copyrighted disc images, extracted game payloads, and personal saves
 *.bin
 *.cue
+!patch/*.cue
 *.iso
 *.img
 *.arc
@@ -9,7 +10,12 @@
 *.7z
 *.ecm
 *.chd
+FILE.ARC
+3MIN.DAT
+SYSTEM.CNF
 SLPM_866.51
+extracted/
+source/
 *.mcr
 *.mcd
 *.srm
