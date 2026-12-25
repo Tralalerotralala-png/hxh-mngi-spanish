@@ -1741,7 +1741,7 @@ S10_DLG_0258	SLOT_010	slot10_dialogue	321068	66	Recepcionista Gremio	A job from 
 S10_DLG_0259	SLOT_010	slot10_dialogue	321144	44	Recepcionista Gremio	This one is rank D.\nIt pays 1500 Jenny.\n	Es de rango D.\nPaga 1500 Jenny.\n
 S10_DLG_0260	SLOT_010	slot10_dialogue	321192	70	Recepcionista Gremio	Red Frog\nCatch the mutant\nred frog.	Rana roja\nAtrapa la rana\nroja mutante.
 S10_DLG_0261	SLOT_010	slot10_dialogue	321272	24	Recepcionista Gremio	This one?  \n	¿Esta?\n
-S10_DLG_0262	SLOT_010	slot10_dialogue	321310	60	Recepcionista Gremio	Take it? \n   Accept\n   Cancel\n	¿Sí?\n   Aceptar\n   Cancelar\n
+S10_DLG_0262	SLOT_010	slot10_dialogue	321310	60	Recepcionista Gremio	Take it? \n   Accept\n   Cancel\n	¿Tomar?\n  Aceptar\n  Cancelar\n
 S10_DLG_0263	SLOT_010	slot10_dialogue	321382	62	Recepcionista Gremio	You can only take one direct \n job from us at a time.  \n	Solo puedes aceptar un\nencargo directo a la vez.\n
 S10_DLG_0264	SLOT_010	slot10_dialogue	321454	78	Recepcionista Gremio	So finish the one you have  \n before you come back for  \n another. \n	Termina el que ya tienes\nantes de volver por otro.\n
 S10_DLG_0265	SLOT_010	slot10_dialogue	321542	26	Recepcionista Gremio	Good luck out there!  \n	¡Mucha suerte!\n
