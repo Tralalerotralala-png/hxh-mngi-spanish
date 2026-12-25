@@ -1,5 +1,7 @@
 # Translation & Engineering Audit Report — *Hunter × Hunter: Maboroshi no Greed Island* (Spanish)
 
+> **Historical snapshot (2026-12-06).** This report records the pre-release engineering audit. The `6/6` test counts and “no Spanish text has been written to a production disc image yet” statements describe that date only. Current release metrics are v1.0.15, `5,582` strings, and `10/10` tests; see [`STATUS.md`](STATUS.md).
+
 **Audit date:** 2026-12-06  
 **Target disc:** `SLPM-86651` (*Hunter × Hunter: Maboroshi no Greed Island*, PlayStation NTSC-J, 129,124,800 bytes)  
 **English baseline:** `hxh-mngi` v1.1 (`upstream/hxh-mngi-eng-v1.1.xdelta`)  
@@ -9,7 +11,7 @@
 
 ## 1. Executive summary
 
-A full end-to-end engineering, encoding, and linguistic audit of the Drive project package (`hxh-mngi-spanish-translation-progress.zip` and standalone Drive documents) uncovered **six systemic engineering/translation defects** plus **glossary and documentation drift**. All pipeline scripts, test suites, catalogs, font-width tables, review sheets, and documentation have now been remediated and verified deterministically (`tests/test_pipeline.py`: 6/6 tests passing).
+A full end-to-end engineering, encoding, and linguistic audit of the Drive project package (`hxh-mngi-spanish-translation-progress.zip` and standalone Drive documents) uncovered **six systemic engineering/translation defects** plus **glossary and documentation drift**. All pipeline scripts, test suites, catalogs, font-width tables, review sheets, and documentation have now been remediated and verified deterministically (`tests/test_pipeline.py`: 6/6 tests passing at this 2026-12-06 snapshot).
 
 **Bottom line:** Every earlier glyph-anchor hypothesis except `Survey` and `jewelry` was decoding the wrong characters because:
 1. `extract_iso.py` and `rebuild_iso.py` read/wrote raw 2352-byte CD-ROM sectors linearly without sector striding, leaking 304 bytes of EDC/ECC + sync/subheader headers every 2,048 bytes into `SLPM_866.51` and `FILE.ARC`.
@@ -95,7 +97,7 @@ All three bugs are now fixed, tested, and documented. No Spanish text has been w
 
 ## 3. Verification summary
 
-- `python3 -m unittest discover -s tests -v`: **6/6 tests passing** (synthesized MODE2/2352 extract + Form 1 EDC/ECC rebuild round-trip, dual-mode codec & fail-closed accent gate, aligned `0x033918` width table check, `FILE.ARC` member shift, duplicate-map fail-closed & offline review validation, inventory gap merge).
+- `python3 -m unittest discover -s tests -v`: **6/6 tests passing** at this 2026-12-06 snapshot (synthesized MODE2/2352 extract + Form 1 EDC/ECC rebuild round-trip, dual-mode codec & fail-closed accent gate, aligned `0x033918` width table check, `FILE.ARC` member shift, duplicate-map fail-closed & offline review validation, inventory gap merge). The current suite has 10 tests.
 - `tools/validate_translation_review.py`: **11/11 rows passing** offline codec decode match (`source_codes_hex` → `source_text`).
 - `tools/roundtrip_fixture.py`: all ASCII single-16bit, packed-8bit, and fail-closed negative accent checks pass.
 - `GLOSSARY.md` validator: **315 active entries**, 0 duplicates, 0 malformed table rows.

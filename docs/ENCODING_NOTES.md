@@ -15,7 +15,7 @@ Text in `SLPM_866.51`, `FILE.ARC` (`Slots 8, 9, 10`), and Event Scripts (`Slots 
 2. **Packed 2-character-per-word dialogue (`0x0600 <= word < 0xFFDC`)**:
    - Two 8-bit glyph codes `(c1, c2)` pack as `word = ((c1 + 6) << 8) | c2`.
    - Because `max(Spanish c1) = 0xB7`, `(0xB7 + 6) = 0xBD < 0xF9`, guaranteeing packed Spanish pairs never reach control space `>= 0xFFDC` or collide with single-16bit words (`0x0000..0x05FF`).
-   - **Hybrid slack absorption (`reinsert_all_text.py`):** When compact packed encoding leaves Slack, `encode_tokens_fitted` keeps leading words single-16bit up to `cap_bytes` (while preserving leading packed spaces and placing any `0x0000` padding *before* trailing `0xFFFE`), achieving `0` overflows and safe line wrapping across all `5,579` records.
+   - **Hybrid slack absorption (`reinsert_all_text.py`):** When compact packed encoding leaves Slack, `encode_tokens_fitted` keeps leading words single-16bit up to `cap_bytes` (while preserving leading packed spaces and placing any `0x0000` padding *before* trailing `0xFFFE`), achieving `0` overflows and safe line wrapping across all `5,582` records.
 
 ## Verified control opcodes and argument lengths
 

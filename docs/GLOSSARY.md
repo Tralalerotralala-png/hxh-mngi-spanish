@@ -190,7 +190,7 @@ Símbolos especiales conservados del original: `0x0000` espacio (`6 px`; `16 px`
 | Kusatsu | `Kusatsu` | Volcán de Kusatsu |
 | C. Horn | `C. Horn` | Central Horn |
 
-## 6. Tablón de Misiones (66 títulos verificados en `Slot 10`)
+## 6. Tablón de Misiones (65 registros / 64 títulos ingleses únicos en `Slot 10`)
 
 | Inglés | Título español (16 car. máx.) |
 | --- | --- |

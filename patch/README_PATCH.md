@@ -86,5 +86,5 @@ Abre el archivo **`.cue`** en tu emulador (por ejemplo, DuckStation), no el `.bi
   - Reconstrucción de ida y vuelta `xdelta3 -d` idéntica bit a bit en SHA-256 (`5f1f56d9baa0d39845439125ec9f347c2790eb61605d90c9f71b0fe1594dc883`).
   - Integridad `MODE2/2352` Form 1 y regeneración EDC/ECC válida en los `396` sectores modificados de `54,900`; `SYSTEM.CNF` y `3MIN.DAT` idénticos a `original.bin`; directorio `FILE.ARC` intacto (`866` miembros); `0/100,352` bytes alterados en el plano alto kanji del Slot 2.
   - Redecodificación binaria directa desde `roundtrip.bin`: `5,582/5,582` registros exactos con `0` discrepancias y `0` palabras desconocidas.
-  - Inspección visual de vistas PNG renderizadas directamente con la fuente y tabla VWF (`0x033918`) de `roundtrip.bin`, más `9/9` pruebas unitarias en `tests/test_pipeline.py`.
+  - Inspección visual de vistas PNG renderizadas directamente con la fuente y tabla VWF (`0x033918`) de `roundtrip.bin`, más `10/10` pruebas unitarias en `tests/test_pipeline.py`.
 - **DuckStation:** arranque confirmado en segundo plano. Queda pendiente una partida completa de verificación.
