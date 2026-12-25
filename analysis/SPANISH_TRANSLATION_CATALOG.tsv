@@ -36,15 +36,15 @@ EXE_POOL_0014	SLPM_866.51	exe_pool	213616	12		Tavern	Taberna
 EXE_POOL_0015	SLPM_866.51	exe_pool	213630	8		Dojo	Dojo
 EXE_POOL_0016	SLPM_866.51	exe_pool	213640	14		Hunters	Hunters
 EXE_POOL_0017	SLPM_866.51	exe_pool	213656	14		Springs	Termas
-EXE_POOL_0018	SLPM_866.51	exe_pool	213672	34		Slow Normal Fast\n	Lento Norm. Rápi
+EXE_POOL_0018	SLPM_866.51	exe_pool	213672	34		Slow Normal Fast\n	Lento Norm. Ráp.
 EXE_POOL_0019	SLPM_866.51	exe_pool	213708	24		Stereo Mono\n	Estér. Mono
 EXE_POOL_0020	SLPM_866.51	exe_pool	213734	14		Yes No\n	Sí No
 EXE_POOL_0021	SLPM_866.51	exe_pool	213750	12		Config	Ajust.
 EXE_POOL_0022	SLPM_866.51	exe_pool	213764	52		Items  Map\nSkills   Config	Obj.   Mapa\nTécn.  Ajust.
 EXE_POOL_0023	SLPM_866.51	exe_pool	213818	28		Use\nThrow\nDrop	Usar\nTira\nDeja
 EXE_POOL_0024	SLPM_866.51	exe_pool	213848	18		Use  Ring	Usar Ani.
-EXE_POOL_0025	SLPM_866.51	exe_pool	213868	66		Ally Ctrl\nAutoTurn\nVibrate\nSound\n	CtrlAlia\nAutoTurn\nVibr.\nSonido
-EXE_POOL_0026	SLPM_866.51	exe_pool	213936	26		<PLAYER> was stolen!	<PLAYER> rob.
+EXE_POOL_0025	SLPM_866.51	exe_pool	213868	66		Ally Ctrl\nAutoTurn\nVibrate\nSound\n	CtrlAlia\nTurno auto\nVibr.\nSonido
+EXE_POOL_0026	SLPM_866.51	exe_pool	213936	26		<PLAYER> was stolen!	¡<PLAYER> robado!
 EXE_POOL_0027	SLPM_866.51	exe_pool	213976	94	Kastro	Solving this island seems\nbeyond a single man.\n	Resolver el misterio de\nesta isla parece demasiado\npara una sola persona.
 EXE_POOL_0028	SLPM_866.51	exe_pool	214082	90	Kastro	You give off a fine aura.  \n What do you say? Shall we  \n form a team?     \n	Tienes un aura excelente.\n¿Qué dices? ¿Formamos un\nequipo?
 EXE_POOL_0029	SLPM_866.51	exe_pool	214186	66	Kastro	Join him? \n  YES     \n  NO      \n	¿Unirte?\n  SÍ\n  NO
@@ -54,7 +54,7 @@ EXE_POOL_0032	SLPM_866.51	exe_pool	214384	28	Hisoka	My my. Splendid, splendid♥
 EXE_ALLY_0001	SLPM_866.51	exe_ally_dismiss	533596	54		Party is full.\n Drop one? \n	El grupo está lleno.\n¿Dejas ir a alguien?
 EXE_ALLY_0002	SLPM_866.51	exe_ally_dismiss	533666	60		Drop one?\n   YES   \n   NO    \n	¿Dejar?\n   SÍ\n   NO
 EXE_ALLY_0003	SLPM_866.51	exe_ally_dismiss	533730	22		Who will leave?  \n	¿Quién se irá?
-EXE_ALLY_0004	SLPM_866.51	exe_ally_dismiss	533764	24		?\nAre you sure?  \n	?\n¿Seguro?
+EXE_ALLY_0004	SLPM_866.51	exe_ally_dismiss	533764	24		?\nAre you sure?  \n	¿?\n¿Seguro?
 EXE_ALLY_0005	SLPM_866.51	exe_ally_dismiss	533810	28	Gon	Yeah... Can't be helped. \n	Sí... No hay remedio.
 EXE_ALLY_0006	SLPM_866.51	exe_ally_dismiss	533840	72	Gon	Ask me again if you like!\nI'll be at the tavern in\nthe port town. \n	Esperaré en la taberna del\npuerto. ¡Invítame otra vez!
 EXE_ALLY_0007	SLPM_866.51	exe_ally_dismiss	533926	90	Killua	If Gon's out, I'm out too.\nI'll be at the port town\ntavern. Ask me again.      \n	Si Gon se va, yo también.\nBúscame en la taberna\ndel puerto.
@@ -457,7 +457,7 @@ EXE_ITEM_157_NAME	SLPM_866.51	item_name	32568	16		MuscleUp	MásFuerz
 EXE_ITEM_157_DESC	SLPM_866.51	item_desc	32588	100	MuscleUp	STR +5\n\n	FUE +5\n\n
 EXE_ITEM_158_NAME	SLPM_866.51	item_name	32732	16		BrainUp	MásSabid
 EXE_ITEM_158_DESC	SLPM_866.51	item_desc	32752	100	BrainUp	CON +5\n\n	CON +5\n\n
-EXE_ITEM_159_NAME	SLPM_866.51	item_name	32896	16		BoostUp	MásAgil
+EXE_ITEM_159_NAME	SLPM_866.51	item_name	32896	16		BoostUp	MásÁgil
 EXE_ITEM_159_DESC	SLPM_866.51	item_desc	32916	100	BoostUp	AGL +5\n\n	AGI +5\n\n
 EXE_ITEM_160_NAME	SLPM_866.51	item_name	33060	16		GuardUp	MásDef.
 EXE_ITEM_160_DESC	SLPM_866.51	item_desc	33080	100	GuardUp	DEX +5\n\n	DES +5\n\n
@@ -991,7 +991,7 @@ S9_R6_0004	SLOT_009	slot9_battle	376968	22		Absolute Time is on!	¡Tiempo Absolu
 S9_R6_0005	SLOT_009	slot9_battle	377024	24		Next floor?\n	¿Otro piso?
 S9_R6_0006	SLOT_009	slot9_battle	377062	72		Next floor?\n    YES    \n    NO     \n	¿Otro piso?\n    SÍ\n    NO
 S9_R6_0007	SLOT_009	slot9_battle	377138	48		You have a Recorder.\nSave your progress?  \n	Tienes una Grabadora.\n¿Guardar progreso?
-S9_R6_0008	SLOT_009	slot9_battle	377204	38		Confirm\nSave    \nDon't save \n	Confirm.\nGuardar\nNo guardar
+S9_R6_0008	SLOT_009	slot9_battle	377204	38		Confirm\nSave    \nDon't save \n	¿Guardar?\nGuardar\nNo guardar
 S9_R6_0009	SLOT_009	slot9_battle	377244	24		Which effect?    \n	¿Qué efecto?
 S9_R6_0010	SLOT_009	slot9_battle	377290	50		Effect \n Sleep\n Palsy\n Poison\n Chaos\n	Efecto\n Sueño\n Parál.\n Veneno\n Confus.
 S9_R6_0011	SLOT_009	slot9_battle	377346	28		 Which element?     \n	¿Qué elemento?
@@ -1224,7 +1224,7 @@ S10_MC_0018	SLOT_010	slot10_mc	3680	80		No files on the\nmemory card.	Sin archiv
 S10_MC_0019	SLOT_010	slot10_mc	3764	70		No memory card.	Sin tarjeta.
 S10_MC_0020	SLOT_010	slot10_mc	3836	26		Password?	¿Contraseña?
 S10_MC_0021	SLOT_010	slot10_mc	3864	8		Camp	Camp
-S10_MC_0022	SLOT_010	slot10_mc	4378	14		has it.	lo llev
+S10_MC_0022	SLOT_010	slot10_mc	4378	14		has it.	lo trae
 S10_MC_0023	SLOT_010	slot10_mc	4396	20		In the bag	En bolsa
 S10_MC_0024	SLOT_010	slot10_mc	4452	18		\n Rings \n	\nAnillos\n
 S10_SH1_0001	SLOT_010	slot10_sh1	87252	88		You can carry\n5 consumables.\nStore or sell.	Llevas hasta\n5 consumibles.\nGuarda o vende.
@@ -1699,7 +1699,7 @@ S10_DLG_0216	SLOT_010	slot10_dialogue	317400	14	Recepcionista Gremio	Banana Croc
 S10_DLG_0217	SLOT_010	slot10_dialogue	317418	14	Recepcionista Gremio	Puffer Hippo\n	Hipo globo\n
 S10_DLG_0218	SLOT_010	slot10_dialogue	317436	16	Recepcionista Gremio	Black Scorpion\n	Escorp. negro\n
 S10_DLG_0219	SLOT_010	slot10_dialogue	317456	14	Recepcionista Gremio	Black Stamp\n	Sello negro\n
-S10_DLG_0220	SLOT_010	slot10_dialogue	317474	14	Recepcionista Gremio	Blood Eater\n	Comesangre\n
+S10_DLG_0220	SLOT_010	slot10_dialogue	317474	14	Recepcionista Gremio	Blood Eater\n	Devorasangre\n
 S10_DLG_0221	SLOT_010	slot10_dialogue	317492	14	Recepcionista Gremio	Blood Slime\n	Limo sangre\n
 S10_DLG_0222	SLOT_010	slot10_dialogue	317510	12	Recepcionista Gremio	Blood Bat\n	Mur. sang.\n
 S10_DLG_0223	SLOT_010	slot10_dialogue	317526	12	Recepcionista Gremio	Frostbear\n	Oso helado\n
@@ -1741,7 +1741,7 @@ S10_DLG_0258	SLOT_010	slot10_dialogue	321068	66	Recepcionista Gremio	A job from 
 S10_DLG_0259	SLOT_010	slot10_dialogue	321144	44	Recepcionista Gremio	This one is rank D.\nIt pays 1500 Jenny.\n	Es de rango D.\nPaga 1500 Jenny.\n
 S10_DLG_0260	SLOT_010	slot10_dialogue	321192	70	Recepcionista Gremio	Red Frog\nCatch the mutant\nred frog.	Rana roja\nAtrapa la rana\nroja mutante.
 S10_DLG_0261	SLOT_010	slot10_dialogue	321272	24	Recepcionista Gremio	This one?  \n	¿Esta?\n
-S10_DLG_0262	SLOT_010	slot10_dialogue	321310	60	Recepcionista Gremio	Take it? \n   Accept\n   Cancel\n	¿Tomar?\n  Aceptar\n  Cancelar\n
+S10_DLG_0262	SLOT_010	slot10_dialogue	321310	60	Recepcionista Gremio	Take it? \n   Accept\n   Cancel\n	¿Sí?\n   Aceptar\n   Cancelar\n
 S10_DLG_0263	SLOT_010	slot10_dialogue	321382	62	Recepcionista Gremio	You can only take one direct \n job from us at a time.  \n	Solo puedes aceptar un\nencargo directo a la vez.\n
 S10_DLG_0264	SLOT_010	slot10_dialogue	321454	78	Recepcionista Gremio	So finish the one you have  \n before you come back for  \n another. \n	Termina el que ya tienes\nantes de volver por otro.\n
 S10_DLG_0265	SLOT_010	slot10_dialogue	321542	26	Recepcionista Gremio	Good luck out there!  \n	¡Mucha suerte!\n

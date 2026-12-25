@@ -79,6 +79,7 @@ Símbolos especiales conservados del original: `0x0000` espacio (`6 px`; `16 px`
 | Thousand Ears | Las Mil Orejas | Las Mil Orejas | red de informantes en Greed Island |
 | Cyber Page | Ciber / Red Hunter | Red Hunter / Página | portal de información y encargos |
 | Accessories / jewelry | Accesorios | accesorios / joyería | menú = `Accesorios`; artesanía en diálogos = `joyería` |
+| Blood Eater | Devorasangre | Devorasangre | criatura; `docs/STYLE.md` exige `Devorasangre` |
 | Ending Score / Quests / Losses | Puntos / Mision: / Derrot: | puntuación final / misiones / derrotas | pantalla de resultados (`Slot 8`) |
 
 ## 4. Personajes, aliados y guía de registro de voz
@@ -490,7 +491,7 @@ Símbolos especiales conservados del original: `0x0000` espacio (`6 px`; `16 px`
 | AuraUp | `MásAura` | PA máx. +10 |
 | MuscleUp | `MásFuerz` | FUE +5 |
 | BrainUp | `MásSabid` | CON +5 |
-| BoostUp | `MásAgil` | AGI +5 |
+| BoostUp | `MásÁgil` | AGI +5 |
 | GuardUp | `MásDef.` | DES +5 |
 | HardCoat | `CapDura` | Mejora el arma / del usuario |
 | YggFruit | `FrutYgg.` | Sube de nivel |

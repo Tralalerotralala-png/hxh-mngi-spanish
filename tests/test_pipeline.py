@@ -443,6 +443,22 @@ class PipelineAuditTests(unittest.TestCase):
         errs_p, _ = validate_batch.validate_entry(bad_punct, widths)
         self.assertTrue(any("¿" in e for e in errs_p), errs_p)
 
+        # Unpaired ASCII '?' even when another question already has '¿'
+        unpaired_q = dict(base_entry, es="?\n¿Seguro?\n")
+        errs_u, _ = validate_batch.validate_entry(unpaired_q, widths)
+        self.assertTrue(any("¿" in e for e in errs_u), errs_u)
+
+        # Unpaired ASCII '!' even when another exclamation already has '¡'
+        unpaired_e = dict(base_entry, es="!\n¡Listo!\n")
+        errs_e, _ = validate_batch.validate_entry(unpaired_e, widths)
+        self.assertTrue(any("¡" in e for e in errs_e), errs_e)
+
+        # Documented short-UI exceptions keep ASCII ! / ?!
+        for short in ("!", "?!", "!?"):
+            short_entry = dict(base_entry, en=short, es=short, cap_bytes=8, max_chars_per_line=8)
+            errs_short, _ = validate_batch.validate_entry(short_entry, widths)
+            self.assertEqual(errs_short, [], short)
+
         # Unsupported semicolon glyph
         bad_semi = dict(base_entry, es="Hola;\n")
         errs_s, _ = validate_batch.validate_entry(bad_semi, widths)

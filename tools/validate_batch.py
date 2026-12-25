@@ -63,18 +63,24 @@ def pixel_width_line(line: str, widths: dict[int, int], menu_mode: bool = False)
     return px
 
 
+# Documented short-UI exceptions that may keep ASCII !/? without inverted marks.
+SHORT_UI_PUNCT_EXCEPTIONS = frozenset({"!", "?!", "!?"})
+
+
 def check_balanced_spanish_punct(text: str) -> list[str]:
     errs: list[str] = []
     # Check per paragraph/chunk separated by \n? Actually sentences span across \n in 3-line boxes!
+    if text.strip() in SHORT_UI_PUNCT_EXCEPTIONS:
+        return errs
     q_open = text.count("¿")
     q_close = text.count("?")
     e_open = text.count("¡")
     e_close = text.count("!")
-    if q_close > 0 and q_open == 0:
+    if q_close > q_open:
         errs.append("missing opening '¿' for '?'")
     if q_open > q_close:
         errs.append("unclosed '¿' without '?'")
-    if e_close > 0 and e_open == 0 and text.strip() not in ("!", "?!", "!?"):
+    if e_close > e_open:
         # Short UI strings like "AP 15!" rarely happen, flag so translator ensures "¡...!"
         errs.append("missing opening '¡' for '!'")
     if e_open > e_close:
