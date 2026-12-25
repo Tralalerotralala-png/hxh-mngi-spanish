@@ -1,0 +1,5 @@
+Package {
+    name: "hxh_text"
+    version: "0.1.0"
+    entry: "hxh_text.main"
+}

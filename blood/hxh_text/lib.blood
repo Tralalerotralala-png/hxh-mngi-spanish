@@ -1,0 +1,90 @@
+namespace hxh_text
+
+// Blood rewrite of the pure Spanish punctuation checks from tools/validate_batch.py
+// (hxh-mngi-spanish). Batch JSON, glyph tables, ISO/patch tooling stay Python.
+
+pub const MSG_MISSING_OPEN_Q: str = "missing opening '¿' for '?'"
+pub const MSG_UNCLOSED_Q: str = "unclosed '¿' without '?'"
+pub const MSG_MISSING_OPEN_E: str = "missing opening '¡' for '!'"
+pub const MSG_UNCLOSED_E: str = "unclosed '¡' without '!'"
+
+fn count_char(s: str, target: u32) -> i64 {
+    let n: i64 = 0
+    for c in s.chars() {
+        if c == target { n = n + 1 }
+    }
+    n
+}
+
+fn exclamation_exempt(text: str) -> bool {
+    let t = text.trim()
+    t == "!" || t == "?!" || t == "!?"
+}
+
+/// Mirrors check_balanced_spanish_punct(text) from tools/validate_batch.py.
+pub fn check_spanish_punct(text: str) -> Vec<str> {
+    let errs = Vec.new<str>()
+    let q_open = count_char(text, 191)   // ¿
+    let q_close = count_char(text, 63)   // ?
+    let e_open = count_char(text, 161)   // ¡
+    let e_close = count_char(text, 33)   // !
+    if q_close > 0 && q_open == 0 {
+        errs.push(MSG_MISSING_OPEN_Q.clone())
+    }
+    if q_open > q_close {
+        errs.push(MSG_UNCLOSED_Q.clone())
+    }
+    if e_close > 0 && e_open == 0 && !exclamation_exempt(text) {
+        errs.push(MSG_MISSING_OPEN_E.clone())
+    }
+    if e_open > e_close {
+        errs.push(MSG_UNCLOSED_E.clone())
+    }
+    errs
+}
+
+pub fn balanced(text: str) -> bool {
+    check_spanish_punct(text).is_empty()
+}
+
+test "valid Spanish punctuation passes" {
+    assert check_spanish_punct("¡Hola, pingüino!").is_empty()
+    assert check_spanish_punct("¿Qué pasa?").is_empty()
+    assert check_spanish_punct("¿De verdad? ¡Increíble!").is_empty()
+    assert check_spanish_punct("Sin signos.").is_empty()
+}
+
+test "missing opening question mark is reported" {
+    let e = check_spanish_punct("Hola?")
+    assert e.len() == 1
+    assert e[0] == MSG_MISSING_OPEN_Q
+}
+
+test "unclosed opening question mark is reported" {
+    let e = check_spanish_punct("¿Hola")
+    assert e.len() == 1
+    assert e[0] == MSG_UNCLOSED_Q
+}
+
+test "missing opening exclamation mark is reported except for short exclamations" {
+    let e = check_spanish_punct("Hola!")
+    assert e.len() == 1
+    assert e[0] == MSG_MISSING_OPEN_E
+    assert check_spanish_punct("!").is_empty()
+    // "?!" still needs "¿" (only the exclamation exemption applies), same as the Python checker.
+    assert check_spanish_punct("?!").len() == 1
+    assert check_spanish_punct("?!")[0] == MSG_MISSING_OPEN_Q
+    assert check_spanish_punct(" !? ").len() == 1
+}
+
+test "unclosed opening exclamation mark is reported" {
+    let e = check_spanish_punct("¡Hola")
+    assert e.len() == 1
+    assert e[0] == MSG_UNCLOSED_E
+}
+
+test "balanced helper matches the validator" {
+    assert balanced("¡Hola! ¿Qué tal?")
+    assert !balanced("Hola?")
+    assert !balanced("¡Hola")
+}

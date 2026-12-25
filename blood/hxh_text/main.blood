@@ -1,0 +1,27 @@
+namespace hxh_text
+
+/// CLI: `hxh_text check <text>` reports Spanish punctuation-balance errors.
+/// Exit output is one error per line; "OK" when balanced.
+pub fn main() fails { std.sys.IoError } {
+    provide { std.sys.Host } {
+        let a = std.os.args()
+        if a.len() < 2 || a[0] != "check" {
+            std.sys.Stdio.eprintln("usage: hxh_text check <text>")
+            return
+        }
+        let errs = check_spanish_punct(a[1])
+        if balanced(a[1]) {
+            std.sys.Stdio.write_out(std.bytes.of_str("OK\n"))?
+            return
+        }
+        for e in errs {
+            std.sys.Stdio.write_out(std.bytes.of_str("${e}\n"))?
+        }
+    }
+}
+
+test "exclamation exemption helper only covers ! ?! !?" {
+    assert exclamation_exempt("!")
+    assert exclamation_exempt(" ?! ")
+    assert !exclamation_exempt("Hola!")
+}
