@@ -56,7 +56,7 @@ library and the external tools documented in the patching guide.
 
 ## Support
 
-If you find these open-source tools and utilities helpful, voluntary support for general open-source development is always appreciated on [Ko-fi](https://ko-fi.com/jukenews). Donations are completely optional and never required to use, build, or contribute to this project.
+If you find these open-source tools and utilities helpful, voluntary support for general open-source development is always appreciated on [Ko-fi](https://ko-fi.com/juke). Donations are completely optional and never required to use, build, or contribute to this project.
 
 - **[GoFundMe](https://gofund.me/267a0abd9)** — help me pay for my medical bills (optional and never required).
 
