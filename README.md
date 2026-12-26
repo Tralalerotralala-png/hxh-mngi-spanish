@@ -58,6 +58,8 @@ library and the external tools documented in the patching guide.
 
 If you find these open-source tools and utilities helpful, voluntary support for general open-source development is always appreciated on [Ko-fi](https://ko-fi.com/jukenews). Donations are completely optional and never required to use, build, or contribute to this project.
 
+- **[GoFundMe](https://gofund.me/267a0abd9)** — help me pay for my medical bills (optional and never required).
+
 ## Credits & License
 
 - Upstream English v1.1 baseline: [`zerohash/hxh-mngi`](https://github.com/zerohash/hxh-mngi) (see [`upstream/README.md`](upstream/README.md) and [`upstream/LICENSE`](upstream/LICENSE)).
